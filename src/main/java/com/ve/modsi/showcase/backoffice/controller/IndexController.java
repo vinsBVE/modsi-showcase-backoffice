@@ -1,0 +1,60 @@
+package com.ve.modsi.showcase.backoffice.controller;
+
+import com.ve.modsi.showcase.backoffice.dto.FilterDto;
+import com.ve.modsi.showcase.backoffice.dto.IndexModel;
+import com.ve.modsi.showcase.backoffice.dto.LazyArticleReadDataModel;
+import jakarta.annotation.PostConstruct;
+import java.io.IOException;
+import java.io.Serializable;
+import java.util.ArrayList;
+import org.springframework.context.annotation.Scope;
+import org.springframework.stereotype.Controller;
+
+/**
+ *
+ * @author alexis.guiberteau
+ */
+@Controller
+@Scope ("view")
+public class IndexController extends CommonController implements Serializable {
+
+    private IndexModel indexModel;
+
+    /**
+     * Le numéro de version de la classe.
+     */
+    private static final long serialVersionUID = 1L;
+
+    @PostConstruct
+    public void postConstruct() {
+        this.indexModel = new IndexModel();
+        this.indexModel.setFilter(new FilterDto());
+        this.indexModel.setCategories(this.getCategoryControllerApi().internalCategoriesGet(null, null));
+        this.indexModel.setArticles(new LazyArticleReadDataModel(new FilterDto(), this.getArticleControllerApi()));
+    }
+
+    public void loadSubCategories() {
+        this.indexModel.setSubCategoryReads(
+                this.getSubCategoryControllerApi().internalSubcategoriesCategoryCategoryidGet(
+                        this.indexModel.getFilter().getCategoryId(), 0, Integer.MAX_VALUE, new ArrayList<>(), null, null).getContent());
+
+    }
+
+    public void deleteArticle(Long articleId) {
+        this.getArticleControllerApi().internalArticlesIdDelete(articleId, null, null);
+
+    }
+
+    public void redirect(Long articleId) throws IOException {
+        this.redirect("articleForm.xhtml?articleId=" + articleId);
+    }
+
+    public IndexModel getIndexModel() {
+        return indexModel;
+    }
+
+    public void setIndexModel(IndexModel indexModel) {
+        this.indexModel = indexModel;
+    }
+
+}

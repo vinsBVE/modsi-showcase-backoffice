@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+                xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+                xmlns:p="http://primefaces.org/ui"
+                xmlns:h="http://xmlns.jcp.org/jsf/html"
+                template="/template.xhtml"
+                xmlns:c="http://xmlns.jcp.org/jsp/jstl/core"
+                xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+    <ui:param name="pageTitle" value="BO INDEX"/>
+
+
+    <ui:define name="breadcrumb">
+        <f:metadata>
+            <f:viewParam name="homeOutcome" value="index.xhtml" />
+            <f:viewParam name="value" value="BO INDEX" />
+            <f:viewParam name="outcome" value="index.xhtml" />
+        </f:metadata>
+    </ui:define>
+    <ui:define name="center">
+
+        <h:form styleClass="p-3" id="index_form">
+            <p:growl id="growl" globalOnly="true" showDetail="true" skipDetailIfEqualsSummary="true" sticky="true"><p:autoUpdate/></p:growl>
+            <p:messages id="messages" globalOnly="true" showDetail="true" skipDetailIfEqualsSummary="true"><p:autoUpdate/></p:messages>
+            <h:panelGroup layout="block" styleClass="grid mt-2">
+                <h:panelGroup layout="block" styleClass="card text-center">
+                    <p:panelGrid columns="5" id="filters" styleClass="ui-noborder">
+                        <p:panel style="box-shadow:none;">
+                            <h:panelGroup styleClass="ui-input-icon-left">
+                                <i class="pi pi-search"/>
+                                <p:inputText placeholder="Search" value="#{indexController.indexModel.filter.searchTerms}">
+                                    <p:ajax event="change" partialSubmit="true" update="articles"/>
+                                </p:inputText>
+                            </h:panelGroup>
+                        </p:panel>
+
+                        <p:panel style="box-shadow:none;">
+                            <p:selectOneMenu  value="#{indexController.indexModel.filter.categoryId}">
+                                <f:selectItem itemLabel="Toutes les catégories" itemValue="#{null}"/>
+                                <f:selectItems value="#{indexController.indexModel.categories}" var="category"
+                                               itemLabel="#{category.label}" itemValue="#{category.id}"/>
+                                <p:ajax event="change" partialSubmit="true" update="articles sub_cat_list" listener="#{indexController.loadSubCategories}"/>
+                            </p:selectOneMenu>
+                        </p:panel>
+
+                        <p:panel style="box-shadow:none;">
+                            <p:selectOneMenu disabled="#{indexController.indexModel.filter.categoryId eq null}"
+                                             value="#{indexController.indexModel.filter.subCategoryId}" id="sub_cat_list">
+                                <f:selectItem itemLabel="Toutes les sous-catégories" itemValue="#{null}"/>
+                                <f:selectItems value="#{indexController.indexModel.subCategoryReads}" var="subCategory"
+                                               itemLabel="#{subCategory.label}" itemValue="#{subCategory.id}"/>
+                                <p:ajax event="change" partialSubmit="true" update="articles"/>
+                            </p:selectOneMenu>
+                        </p:panel>
+
+
+                        <p:panel style="box-shadow:none;">
+                            <p:outputLabel value="Crée du" styleClass="mr-2 mb-2"/>
+                            <p:datePicker showIcon="true" styleClass="mr-2 mb-2" pattern="yyyy-MM-dd"
+                                          value="#{indexController.indexModel.filter.startDate}" >
+                                <p:ajax event="change" partialSubmit="true" update="articles" />
+                            </p:datePicker>
+                            <p:outputLabel value="au" styleClass="mr-2 mb-2"/>
+                            <p:datePicker showIcon="true" styleClass="mr-2 mb-2" pattern="yyyy-MM-dd"
+                                          value="#{indexController.indexModel.filter.endDate}" >
+                                <p:ajax event="change" partialSubmit="true" update="articles"/>
+                            </p:datePicker>
+                        </p:panel>
+                        <p:panel style="box-shadow:none;">
+                            <p:selectOneMenu value="#{indexController.indexModel.filter.active}" >
+                                <f:selectItem itemLabel="Tous actifs" itemValue="#{null}"/>
+                                <f:selectItem itemLabel="oui" itemValue="true"/>
+                                <f:selectItem itemLabel="non" itemValue="false"/>
+                                <p:ajax event="change" partialSubmit="true" update="articles"/>
+                            </p:selectOneMenu>
+                        </p:panel>
+                    </p:panelGrid>
+                    <p:dataGrid var="article" id="articles"
+                                value="#{indexController.indexModel.articles}"
+                                paginator="true" paginatorPosition="bottom"
+                                columns="4" layout="grid" rows="12"
+                                paginatorTemplate="{CurrentPageReport} {FirstPageLink} {PreviousPageLink} {PageLinks} {NextPageLink} {LastPageLink} {RowsPerPageDropdown}"
+                                emptyMessage="Pas d'articles trouvés suite à votre sélection">
+                        <p:panelGrid columns="1">
+                            <h:panelGroup layout="block" id="article_#{article.id}">
+                                <h:panelGroup layout="block" id="article_picture_#{article.id}">
+                                    <p:badge severity="#{article.active ?'success':'danger'}" value="#{article.active?'&#x2713;':'X'}" >
+                                        <p:graphicImage url="#{article.imageUrl}" width="50%" height="50%"/>
+                                    </p:badge>
+                                </h:panelGroup>
+                                <p:outputLabel value="#{article.title}" />
+
+                            </h:panelGroup>
+
+                        </p:panelGrid>
+
+                    </p:dataGrid>
+                    <p:dataView >
+                        <p:dataViewGridItem>
+                        </p:dataViewGridItem>
+                    </p:dataView>
+                    <h:panelGroup >
+                        <p:spacer height="100" />
+                        <p:button  value="Ajouter un article" styleClass="mr-2 mb-2" href="articleForm.xhtml"/>
+                    </h:panelGroup>
+                </h:panelGroup>
+
+
+            </h:panelGroup>
+
+
+            <p:confirmDialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" width="600" closable="false" responsive="true">
+                <f:facet name="header" >Suppression de l'article n° #{indexController.indexModel.selectedArticle.id}</f:facet>
+                <h:panelGroup layout="block" id="delete_article_pg">
+                    <h:panelGroup layout="block" styleClass="text-center">
+                        <p:outputLabel>
+                            Voulez vous vraiment supprimer l'article titré <b>#{indexController.indexModel.selectedArticle.title}</b> ?<br/>
+                        </p:outputLabel>
+                    </h:panelGroup>
+                    <p:spacer height="30" />
+                    <h:panelGroup layout="block" styleClass="text-center">
+                        <p:commandButton value="Annuler" styleClass="ui-button-danger mr-2 mb-2"  onclick="PF('delete_article_dialog').hide()" />
+                        <p:spacer width="20%" />
+                        <p:commandButton value="Confirmer"  styleClass="ui-button-success mr-2 mb-2"
+                                         actionListener="#{indexController.deleteArticle()}" partialSubmit="true" process="delete_article"
+                                         update="articles"
+                                         oncomplete="PF('delete_article_dialog').hide()"/>
+                    </h:panelGroup>
+                </h:panelGroup>
+            </p:confirmDialog>
+        </h:form>
+    </ui:define>
+</ui:composition>
