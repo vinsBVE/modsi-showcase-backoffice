@@ -18,13 +18,13 @@
         </f:metadata>
     </ui:define>
     <ui:define name="center">
-
         <h:form styleClass="p-3" id="index_form">
             <p:growl id="growl" globalOnly="true" showDetail="true" skipDetailIfEqualsSummary="true" sticky="true"><p:autoUpdate/></p:growl>
             <p:messages id="messages" globalOnly="true" showDetail="true" skipDetailIfEqualsSummary="true"><p:autoUpdate/></p:messages>
             <h:panelGroup layout="block" styleClass="grid mt-2">
-                <h:panelGroup layout="block" styleClass="card text-center">
-                    <p:panelGrid columns="5" id="filters" styleClass="ui-noborder">
+                <h:panelGroup layout="block" styleClass="card text-center col-12">
+                    <p:panelGrid columns="6" id="filters" layout="flex" styleClass="text-left"
+                                 columnClasses="col-12 md:col-2,col-12 md:col-2,col-12 md:col-2,col-12 md:col-3,col-12 md:col-2,col-12 md:col-1">
                         <p:panel style="box-shadow:none;">
                             <h:panelGroup styleClass="ui-input-icon-left">
                                 <i class="pi pi-search"/>
@@ -33,7 +33,6 @@
                                 </p:inputText>
                             </h:panelGroup>
                         </p:panel>
-
                         <p:panel style="box-shadow:none;">
                             <p:selectOneMenu  value="#{indexController.indexModel.filter.categoryId}">
                                 <f:selectItem itemLabel="Toutes les catégories" itemValue="#{null}"/>
@@ -42,7 +41,6 @@
                                 <p:ajax event="change" partialSubmit="true" update="articles sub_cat_list" listener="#{indexController.loadSubCategories}"/>
                             </p:selectOneMenu>
                         </p:panel>
-
                         <p:panel style="box-shadow:none;">
                             <p:selectOneMenu disabled="#{indexController.indexModel.filter.categoryId eq null}"
                                              value="#{indexController.indexModel.filter.subCategoryId}" id="sub_cat_list">
@@ -52,14 +50,14 @@
                                 <p:ajax event="change" partialSubmit="true" update="articles"/>
                             </p:selectOneMenu>
                         </p:panel>
-
-
                         <p:panel style="box-shadow:none;">
                             <p:outputLabel value="Crée du" styleClass="mr-2 mb-2"/>
                             <p:datePicker showIcon="true" styleClass="mr-2 mb-2" pattern="yyyy-MM-dd"
                                           value="#{indexController.indexModel.filter.startDate}" >
                                 <p:ajax event="change" partialSubmit="true" update="articles" />
                             </p:datePicker>
+                        </p:panel>
+                        <p:panel style="box-shadow:none;">
                             <p:outputLabel value="au" styleClass="mr-2 mb-2"/>
                             <p:datePicker showIcon="true" styleClass="mr-2 mb-2" pattern="yyyy-MM-dd"
                                           value="#{indexController.indexModel.filter.endDate}" >
@@ -81,34 +79,29 @@
                                 columns="4" layout="grid" rows="12"
                                 paginatorTemplate="{CurrentPageReport} {FirstPageLink} {PreviousPageLink} {PageLinks} {NextPageLink} {LastPageLink} {RowsPerPageDropdown}"
                                 emptyMessage="Pas d'articles trouvés suite à votre sélection">
-                        <p:panelGrid columns="1">
-                            <h:panelGroup layout="block" id="article_#{article.id}">
+                        <p:panelGrid columns="1" styleClass="text-right">
+                            <h:panelGroup id="article_action_#{article.id}" >
+                                <p:commandButton icon="pi pi-pencil" actionListener="#{indexController.redirect(article.id)}" partialSubmit="true" process="@this"/>
+                                <p:commandButton icon="pi pi-trash" partialSubmit="true" actionListener="#{indexController.loadSelectedArticle(article)}"
+                                                 process="@this" update="index_form:delete_article"
+                                                 oncomplete="PF('delete_article_dialog').show()"/>
+                            </h:panelGroup>
+                            <h:panelGroup layout="block" id="article_#{article.id}" styleClass="text-center">
                                 <h:panelGroup layout="block" id="article_picture_#{article.id}">
                                     <p:badge severity="#{article.active ?'success':'danger'}" value="#{article.active?'&#x2713;':'X'}" >
                                         <p:graphicImage url="#{article.imageUrl}" width="50%" height="50%"/>
                                     </p:badge>
                                 </h:panelGroup>
-                                <p:outputLabel value="#{article.title}" />
-
+                                <p:outputLabel value="#{article.title}"  />
                             </h:panelGroup>
-
                         </p:panelGrid>
-
                     </p:dataGrid>
-                    <p:dataView >
-                        <p:dataViewGridItem>
-                        </p:dataViewGridItem>
-                    </p:dataView>
                     <h:panelGroup >
                         <p:spacer height="100" />
                         <p:button  value="Ajouter un article" styleClass="mr-2 mb-2" href="articleForm.xhtml"/>
                     </h:panelGroup>
                 </h:panelGroup>
-
-
             </h:panelGroup>
-
-
             <p:confirmDialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" width="600" closable="false" responsive="true">
                 <f:facet name="header" >Suppression de l'article n° #{indexController.indexModel.selectedArticle.id}</f:facet>
                 <h:panelGroup layout="block" id="delete_article_pg">

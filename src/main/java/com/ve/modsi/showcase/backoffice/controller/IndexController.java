@@ -3,6 +3,7 @@ package com.ve.modsi.showcase.backoffice.controller;
 import com.ve.modsi.showcase.backoffice.dto.FilterDto;
 import com.ve.modsi.showcase.backoffice.dto.IndexModel;
 import com.ve.modsi.showcase.backoffice.dto.LazyArticleReadDataModel;
+import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
 import jakarta.annotation.PostConstruct;
 import java.io.IOException;
 import java.io.Serializable;
@@ -40,8 +41,12 @@ public class IndexController extends CommonController implements Serializable {
 
     }
 
-    public void deleteArticle(Long articleId) {
-        this.getArticleControllerApi().internalArticlesIdDelete(articleId, null, null);
+    public void loadSelectedArticle(ArticleRead selectedArticle) {
+        this.indexModel.setSelectedArticle(selectedArticle);
+    }
+
+    public void deleteArticle() {
+        this.getArticleControllerApi().internalArticlesIdDelete(this.indexModel.getSelectedArticle().getId(), null, null);
 
     }
 
