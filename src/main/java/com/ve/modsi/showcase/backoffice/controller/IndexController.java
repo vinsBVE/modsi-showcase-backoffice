@@ -37,7 +37,7 @@ public class IndexController extends CommonController implements Serializable {
     public void loadSubCategories() {
         this.indexModel.setSubCategoryReads(
                 this.getSubCategoryControllerApi().internalSubcategoriesCategoryCategoryidGet(
-                        this.indexModel.getFilter().getCategoryId(), 0, Integer.MAX_VALUE, new ArrayList<>(), null, null).getContent());
+                        this.indexModel.getFilter().getCategoryId(), null, 0, null, Integer.MAX_VALUE, new ArrayList<>()).getContent());
 
     }
 
