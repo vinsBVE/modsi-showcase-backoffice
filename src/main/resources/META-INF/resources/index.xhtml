@@ -27,7 +27,7 @@
                                  columnClasses="col-12 md:col-2,col-12 md:col-2,col-12 md:col-2,col-12 md:col-3,col-12 md:col-2,col-12 md:col-1">
                         <p:panel style="box-shadow:none;">
                             <h:panelGroup styleClass="ui-input-icon-left">
-                                <i class="pi pi-search"/>
+                                <i class="fa fa-search"/>
                                 <p:inputText placeholder="Search" value="#{indexController.indexModel.filter.searchTerms}">
                                     <p:ajax event="change" partialSubmit="true" update="articles"/>
                                 </p:inputText>
@@ -81,8 +81,8 @@
                                 emptyMessage="Pas d'articles trouvés suite à votre sélection">
                         <p:panelGrid columns="1" styleClass="text-right">
                             <h:panelGroup id="article_action_#{article.id}" >
-                                <p:commandButton icon="pi pi-pencil" actionListener="#{indexController.redirect(article.id)}" partialSubmit="true" process="@this"/>
-                                <p:commandButton icon="pi pi-trash" partialSubmit="true" actionListener="#{indexController.loadSelectedArticle(article)}"
+                                <p:commandButton icon="fa fa-pencil" actionListener="#{indexController.redirect(article.id)}" partialSubmit="true" process="@this"/>
+                                <p:commandButton icon="fa fa-trash" partialSubmit="true" actionListener="#{indexController.loadSelectedArticle(article)}"
                                                  process="@this" update="index_form:delete_article"
                                                  oncomplete="PF('delete_article_dialog').show()"/>
                             </h:panelGroup>

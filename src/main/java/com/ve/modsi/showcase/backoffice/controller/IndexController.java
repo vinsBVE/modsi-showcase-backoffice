@@ -26,6 +26,7 @@ public class IndexController extends CommonController implements Serializable {
      */
     private static final long serialVersionUID = 1L;
 
+    @Override
     @PostConstruct
     public void postConstruct() {
         this.indexModel = new IndexModel();

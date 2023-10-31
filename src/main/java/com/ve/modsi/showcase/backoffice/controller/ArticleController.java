@@ -7,6 +7,7 @@ import com.ve.modsi.showcase.rest.client.api.model.ArticleSave;
 import com.ve.modsi.showcase.rest.client.api.model.SubCategoryTree;
 import jakarta.annotation.PostConstruct;
 import jakarta.faces.application.FacesMessage;
+import jakarta.faces.context.FacesContext;
 import java.io.IOException;
 import java.io.Serializable;
 import java.net.HttpURLConnection;
@@ -36,8 +37,10 @@ public class ArticleController extends CommonController implements Serializable 
      */
     private static final long serialVersionUID = 1L;
 
+    @Override
     @PostConstruct
     public void postConstruct() {
+        super.postConstruct();
         String articleId = (String) this.getRequestParameter("articleId");
         ArticleRead articleRead = StringUtils.isNotBlank(articleId)
                 ? this.getArticleControllerApi().internalArticlesIdGet(Long.valueOf(articleId), null, null) : new ArticleRead();
@@ -54,6 +57,7 @@ public class ArticleController extends CommonController implements Serializable 
                 connection = (HttpURLConnection) url.openConnection();
                 isUrlOk = HttpStatus.OK == HttpStatus.resolve(connection.getResponseCode());
             } catch (IOException e) {
+
             } finally {
                 if (connection != null) {
                     connection.disconnect();
@@ -84,8 +88,12 @@ public class ArticleController extends CommonController implements Serializable 
                 JacksonJsonParser jacksonJsonParser = new JacksonJsonParser(new ObjectMapper());
                 Map<String, Object> map = jacksonJsonParser.parseMap(((HttpClientErrorException) ex).getResponseBodyAsString());
                 for (Map<String, Object> m : ((List<Map<String, Object>>) map.get("errors"))) {
-                    String code = (String) m.get("code");
-                    this.addMessage(FacesMessage.SEVERITY_ERROR, "Error", code);
+                    String code = "message.error." + StringUtils.substringAfter((String) m.get("code"), ".");
+                    String componentId = "article_form:article_" + StringUtils.substringBefore((String) m.get("code"), ".").toLowerCase();
+                    Object[] args = ((List<Object>) m.get("arguments")).toArray();
+
+                    this.addMessage(FacesMessage.SEVERITY_ERROR, "Error", this.getMessageBundle().getMessage(code, args, FacesContext.getCurrentInstance().getExternalContext().getRequestLocale()));
+                    this.addMessage(componentId, FacesMessage.SEVERITY_ERROR, "Error", this.getMessageBundle().getMessage(code, args, FacesContext.getCurrentInstance().getExternalContext().getRequestLocale()));
                 }
             }
         } else {
