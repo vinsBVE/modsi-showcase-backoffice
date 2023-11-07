@@ -17,7 +17,7 @@
         </f:metadata>
     </ui:define>
     <ui:define name="center">
-        <h:form styleClass="p-3" id="article_form">
+        <h:form styleClass="p-3" id="artcile_form" prependId="false">
             <p:messages id="messages" globalOnly="true" showDetail="true" skipDetailIfEqualsSummary="true"><p:autoUpdate/></p:messages>
 
             <h:panelGroup layout="block" styleClass="grid mt-2">
@@ -34,78 +34,80 @@
                             </h5>
                         </h:panelGroup>
 
-                        <h:panelGroup layout="block" styleClass="pl-8 ui-fluid " >
+                        <h:panelGroup layout="block" styleClass="pl-8 ui-fluid" >
                             <!-- Champ Titre-->
                             <h:panelGroup layout="block" class="field grid">
-                                <p:outputLabel id="article_title_label" for="article_title" styleClass="mb-2 md:col-1 mb-md-0"  value="#{msg['article.title']}"/>
+                                <p:outputLabel id="title_label" for="title" styleClass="mb-2 md:col-1 mb-md-0"  value="#{msg['article.title']}"/>
                                 <h:panelGroup layout="block" styleClass="col-12 md:col-4" >
-                                    <p:inputText  id="article_title"  maxlength="100"
+                                    <p:inputText  id="title"  maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
                                                   value="#{articleController.articleModel.articleRead.title}">
-
+                                        <f:validateLength minimum="10" maximum="100" />
                                         <p:keyFilter mask="alphanum"/>
                                     </p:inputText>
-                                    <p:message for="article_title" />
+                                    <p:message for="title" />
                                 </h:panelGroup>
                             </h:panelGroup>
                             <!-- Champ Sous-titre -->
                             <h:panelGroup layout="block" class="field grid" >
-                                <p:outputLabel id="article_subtitle_label" for="article_subtitle" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.subtitle']}"/>
+                                <p:outputLabel id="subtitle_label" for="subtitle" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.subtitle']}"/>
                                 <h:panelGroup layout="block" styleClass="col-12 md:col-4" >
-                                    <p:inputText id="article_subtitle"  maxlength="100"
+                                    <p:inputText id="subtitle"  maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
                                                  value="#{articleController.articleModel.articleRead.subTitle}">
-
+                                        <f:validateLength minimum="10" maximum="100"/>
                                         <p:keyFilter mask="alphanum"/>
                                     </p:inputText>
-                                    <p:message for="article_subtitle"  />
+                                    <p:message for="subtitle"  />
                                 </h:panelGroup>
                             </h:panelGroup>
                             <!-- Description -->
                             <h:panelGroup layout="block" class="field grid" >
-                                <p:outputLabel id="article_description_label" for="article_description" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.description']}"/>
+                                <p:outputLabel id="description_label" for="description" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.description']}"/>
                                 <h:panelGroup layout="block" styleClass="col-12 md:col-4" >
-                                    <p:inputTextarea id="article_description"  rows="10" maxlength="10000"
+                                    <p:inputTextarea id="description"  rows="10" maxlength="10000" required="true" requiredMessage="#{msg['global.error.empty']}"
                                                      value="#{articleController.articleModel.articleRead.description}">
+                                        <f:validateLength minimum="10" maximum="10000" />
                                         <p:keyFilter mask="alphanum"/>
                                     </p:inputTextarea>
-                                    <p:message for="article_description" />
+                                    <p:message for="description" />
                                 </h:panelGroup>
                             </h:panelGroup>
                             <!-- Lien image -->
                             <h:panelGroup layout="block" class="field grid" >
-                                <p:outputLabel id="article_imageurl_label" for="article_imageurl" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.image.url']}"/>
-                                <h:panelGroup layout="block" styleClass="col-12 md:col-4" id="article_imageurl_pg">
-                                    <p:inputText id="article_imageurl"  maxlength="100"
+                                <p:outputLabel id="imageurl_label" for="imageurl" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.image.url']}"/>
+                                <h:panelGroup layout="block" styleClass="col-12 md:col-4" id="imageurl_pg">
+                                    <p:inputText id="imageurl"  maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
                                                  value="#{articleController.articleModel.articleRead.imageUrl}" >
-                                        <p:ajax event="change" partialSubmit="true" update="article_form:article_image_pre_dialog article_form:article_image_pre"/>
+                                        <f:validateRegex pattern="http(s)?://([\w-]+\.)+[\w-]+(/[\w- ./?]*)?(.jpg|.png)+" />
+                                        <p:ajax event="change" partialSubmit="true" update="image_pre_dialog image_pre"/>
                                     </p:inputText>
-                                    <p:message id="article_imageurl_message" for="article_imageurl" />
+                                    <p:message id="imageurl_message" for="imageurl" />
                                 </h:panelGroup>
-                                <h:panelGroup layout="block" id="article_image_pre"  styleClass="col-12 md:col-6">
-                                    <h:panelGroup layout="block" id="article_image_url_gi" rendered="#{not empty articleController.articleModel.articleRead.imageUrl}">
+                                <h:panelGroup layout="block" id="image_pre"  styleClass="col-12 md:col-6">
+                                    <h:panelGroup layout="block" id="image_url_gi" rendered="#{not empty articleController.articleModel.articleRead.imageUrl}">
                                         <p:graphicImage url="#{articleController.articleModel.articleRead.imageUrl}"
                                                         height="20%" width="20%"/>
                                     </h:panelGroup>
-                                    <h:panelGroup layout="block" id="article_image_url_link" rendered="#{not empty articleController.articleModel.articleRead.imageUrl}">
-                                        <p:commandLink value ="#{msg['button.preview']}" onclick="PF('article_image_pre_dialog').show()"/>
+                                    <h:panelGroup layout="block" id="image_url_link" rendered="#{not empty articleController.articleModel.articleRead.imageUrl}">
+                                        <p:commandLink value ="#{msg['button.preview']}" onclick="PF('image_pre_dialog').show()"/>
                                     </h:panelGroup>
                                 </h:panelGroup>
 
                             </h:panelGroup>
                             <!-- Actif -->
                             <h:panelGroup layout="block" class="field grid" >
-                                <p:outputLabel id="article_active_label" for="article_active" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.active']}"/>
+                                <p:outputLabel id="active_label" for="active" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.active']}"/>
                                 <h:panelGroup layout="block" styleClass="col-12 md:col-4" >
-                                    <p:selectBooleanCheckbox  id="article_active" value="#{articleController.articleModel.articleRead.active}"/>
+                                    <p:selectBooleanCheckbox  id="active" value="#{articleController.articleModel.articleRead.active}"/>
                                 </h:panelGroup>
                             </h:panelGroup>
                             <!-- Catégorie -->
                             <h:panelGroup layout="block" class="field grid" >
-                                <p:outputLabel id="article_subcategory_label" for="article_subcategory" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.category']}"/>
+                                <p:outputLabel id="subcategoryid_label" for="subcategoryid" styleClass="mb-2 md:col-1 mb-md-0" value="#{msg['article.category']}"/>
                                 <h:panelGroup layout="block" styleClass="col-12 md:col-4" >
-                                    <p:tree value="#{articleController.articleModel.categories}" var="cat" id="article_subcategory"  cache="false" styleClass="ui-noborder"
+                                    <p:tree value="#{articleController.articleModel.categories}" var="cat" id="subcategoryid"  cache="false" styleClass="ui-noborder"
                                             selection="#{articleController.articleModel.selectedSubCategory}"
                                             selectionMode="single" datakey="#{cat.id}"
-                                            >
+                                            required="true" requiredMessage="#{msg['global.error.empty']}"   >
                                         <p:ajax event="select" partialSubmit="true"/>
                                         <!-- Noeud par défaut -->
                                         <p:treeNode  >
@@ -118,19 +120,19 @@
                                             <p:outputLabel value="#{cat.label}"/>
                                         </p:treeNode>
                                     </p:tree>
-                                    <p:message for="article_subcategory" />
+                                    <p:message for="subcategoryid" />
                                 </h:panelGroup>
                             </h:panelGroup>
                         </h:panelGroup>
-                        <p:dialog id="article_image_pre_dialog" widgetVar="article_image_pre_dialog" showEffect="fade" width="600" closable="true" closeOnEscape="true"
+                        <p:dialog id="image_pre_dialog" widgetVar="image_pre_dialog" showEffect="fade" width="600" closable="true" closeOnEscape="true"
                                   responsive="true">
                             <f:facet name="header" >#{message['article.image.dialog.header']}</f:facet>
-                            <p:graphicImage id="article_image_pre_dialog_url" url="#{articleController.articleModel.articleRead.imageUrl}" rendered="#{not empty articleController.articleModel.articleRead.imageUrl}" />
+                            <p:graphicImage id="image_pre_dialog_url" url="#{articleController.articleModel.articleRead.imageUrl}" rendered="#{not empty articleController.articleModel.articleRead.imageUrl}" />
                         </p:dialog>
                         <!-- Bouton de soumission du formulaire -->
                         <h:panelGroup layout="block" styleClass="col-12 text-center">
                             <p:commandButton  value="#{articleController.articleModel.articleRead.id ne null?msg['button.save']:msg['button.add']}" styleClass="ui-button-success mr-2 mb-2" actionListener="#{articleController.save}"
-                                              update="article_form:article" />
+                                              update="article" />
                         </h:panelGroup>
                     </h:panelGroup>
                 </h:panelGroup>

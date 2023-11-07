@@ -52,7 +52,7 @@ public class IndexController extends CommonController implements Serializable {
     }
 
     public void redirect(Long articleId) throws IOException {
-        this.redirect("articleForm.xhtml?articleId=" + articleId);
+        this.getJsfHelper().redirect("articleForm.xhtml?articleId=" + articleId);
     }
 
     public IndexModel getIndexModel() {

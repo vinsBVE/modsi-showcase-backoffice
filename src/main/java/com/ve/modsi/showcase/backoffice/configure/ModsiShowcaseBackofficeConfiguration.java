@@ -1,5 +1,7 @@
 package com.ve.modsi.showcase.backoffice.configure;
 
+import com.ve.sb.starter.web.helper.ErrorHelper;
+import com.ve.sb.starter.web.helper.impl.ErrorHelperImpl;
 import java.util.Locale;
 import org.joinfaces.i18n.MessageSourceBridge;
 import org.springframework.context.MessageSource;
@@ -50,6 +52,11 @@ public class ModsiShowcaseBackofficeConfiguration implements WebMvcConfigurer {
     @Bean ("msg")
     public MessageSourceBridge messageSourceBridge(MessageSource messageBundle) {
         return new MessageSourceBridge(messageBundle);
+    }
+
+    @Bean
+    public ErrorHelper errorHelper() {
+        return new ErrorHelperImpl(messageBundle());
     }
 
 }
