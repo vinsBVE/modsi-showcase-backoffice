@@ -53,7 +53,7 @@
                                 <h:panelGroup layout="block" styleClass="col-12 md:col-4" >
                                     <p:inputText id="subtitle"  maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
                                                  value="#{articleController.articleModel.articleRead.subTitle}">
-                                        <f:validateLength minimum="10" maximum="100"/>
+                                        <f:validateLength minimum="10" maximum="100" />
                                         <p:keyFilter mask="alphanum"/>
                                     </p:inputText>
                                     <p:message for="subtitle"  />
@@ -78,7 +78,8 @@
                                     <p:inputText id="imageurl"  maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
                                                  value="#{articleController.articleModel.articleRead.imageUrl}" >
                                         <f:validateRegex pattern="http(s)?://([\w-]+\.)+[\w-]+(/[\w- ./?]*)?(.jpg|.png)+" />
-                                        <p:ajax event="change" partialSubmit="true" update="image_pre_dialog image_pre"/>
+                                        <f:validator validatorId="com.ve.modsi.showcase.backoffice.validator.URLValidator"  />
+                                        <p:ajax event="change" partialSubmit="true" update="image_pre_dialog image_pre imageurl_pg"/>
                                     </p:inputText>
                                     <p:message id="imageurl_message" for="imageurl" />
                                 </h:panelGroup>

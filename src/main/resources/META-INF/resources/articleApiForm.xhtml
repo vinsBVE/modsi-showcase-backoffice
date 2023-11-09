@@ -75,7 +75,8 @@
                                 <h:panelGroup layout="block" styleClass="col-12 md:col-4" id="imageurl_pg">
                                     <p:inputText id="imageurl"  maxlength="100"
                                                  value="#{articleController.articleModel.articleRead.imageUrl}" >
-                                        <p:ajax event="change" partialSubmit="true" update="image_pre_dialog image_pre"/>
+                                        <f:validator validatorId="com.ve.modsi.showcase.backoffice.validator.URLValidator" />
+                                        <p:ajax event="change" partialSubmit="true" update="image_pre_dialog image_pre imageurl_pg"/>
                                     </p:inputText>
                                     <p:message id="imageurl_message" for="imageurl" />
                                 </h:panelGroup>
