@@ -10,7 +10,7 @@ import org.springframework.context.annotation.ComponentScan;
 
 @SpringBootApplication (exclude = {DataSourceAutoConfiguration.class, WebSecurityAutoConfiguration.class,
     SecurityAutoConfiguration.class, ManagementWebSecurityAutoConfiguration.class})
-@ComponentScan (basePackages = {"com.ve.modsi.showcase.rest.client", "com.ve.modsi.showcase.backoffice"})
+@ComponentScan (basePackages = {"com.ve.modsi.showcase.rest.client", "com.ve.modsi.showcase.backoffice", "com.ve.sb.starter.layout.bo"})
 public class ModsiShowcaseBackofficeApplication {
 
     public static void main(String[] args) {
