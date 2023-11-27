@@ -8,12 +8,9 @@ import jakarta.faces.context.FacesContext;
 import jakarta.faces.context.Flash;
 import java.io.IOException;
 import java.io.Serializable;
-import java.net.HttpURLConnection;
-import java.net.URL;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.math.NumberUtils;
 import org.springframework.context.annotation.Scope;
-import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Controller;
 
 /**
@@ -55,42 +52,25 @@ public class ArticleController extends CommonController implements Serializable 
      * Sauvegarde de l'article.
      */
     public void save() {
-        boolean isUrlOk = Boolean.FALSE;
-        //Validation de l'url de l'image
-        HttpURLConnection connection = null;
-        try {
-            URL url = new URL(this.articleModel.getArticleRead().getImageUrl());
-            connection = (HttpURLConnection) url.openConnection();
-            isUrlOk = HttpStatus.OK == HttpStatus.resolve(connection.getResponseCode());
-        } catch (IOException e) {
-        } finally {
-            if (connection != null) {
-                connection.disconnect();
-            }
-        }
-        if (isUrlOk) {
-            ArticleSave articleSave = new ArticleSave();
-            articleSave.setActive(this.articleModel.getArticleRead().getActive());
-            articleSave.setImageUrl(this.articleModel.getArticleRead().getImageUrl());
-            articleSave.setSubCategoryId(this.articleModel.getSubCategorySelection());
-            articleSave.setSubTitle(this.articleModel.getArticleRead().getSubTitle());
-            articleSave.setTitle(this.articleModel.getArticleRead().getTitle());
-            articleSave.setDescription(this.articleModel.getArticleRead().getDescription());
-            articleSave.setCreatedBy(this.articleModel.getArticleRead().getCreatedBy());
-            if (this.articleModel.getArticleRead().getId() == null) {
-                articleSave.setCreatedBy("ADMIN");
-                this.getArticleControllerApi().internalArticlesPost(articleSave, null, null);
-                this.articleModel.setArticleRead(new ArticleRead());
-                this.articleModel.setSubCategorySelection(null);
-                this.getJsfHelper().addInfoMessage("Succès", "L'article a été créé avec succès");
-            } else {
-                this.articleModel.setArticleRead(this.getArticleControllerApi().internalArticlesIdPut(articleSave, this.articleModel.getArticleRead().getId(), null, null));
-                this.getJsfHelper().addInfoMessage("Succès", "L'article a été modifié avec succès");
-            }
+        ArticleSave articleSave = new ArticleSave();
+        articleSave.setActive(this.articleModel.getArticleRead().getActive());
+        articleSave.setImageUrl(this.articleModel.getArticleRead().getImageUrl());
+        articleSave.setSubCategoryId(this.articleModel.getSubCategorySelection());
+        articleSave.setSubTitle(this.articleModel.getArticleRead().getSubTitle());
+        articleSave.setTitle(this.articleModel.getArticleRead().getTitle());
+        articleSave.setDescription(this.articleModel.getArticleRead().getDescription());
+        articleSave.setCreatedBy(this.articleModel.getArticleRead().getCreatedBy());
+        if (this.articleModel.getArticleRead().getId() == null) {
+            articleSave.setCreatedBy("ADMIN");
+            this.getArticleControllerApi().internalArticlesPost(articleSave, null, null);
+            this.articleModel.setArticleRead(new ArticleRead());
+            this.articleModel.setSubCategorySelection(null);
+            this.getJsfHelper().addInfoMessage("Succès", "L'article a été créé avec succès");
         } else {
-            this.getJsfHelper().addErrorMessage("Error", "L'url de l'image est invalide. On doit pouvoir voir un aperçu de l'image si l'url répond 200.");
-            this.getJsfHelper().addErrorMessage("article_form:article_image_href", "Error", "L'url de l'image est invalide. On doit pouvoir voir un aperçu de l'image si l'url répond 200.");
+            this.articleModel.setArticleRead(this.getArticleControllerApi().internalArticlesIdPut(articleSave, this.articleModel.getArticleRead().getId(), null, null));
+            this.getJsfHelper().addInfoMessage("Succès", "L'article a été modifié avec succès");
         }
+
     }
 
     /**

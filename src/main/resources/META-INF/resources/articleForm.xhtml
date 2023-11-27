@@ -34,7 +34,7 @@
 
                     <p:panelGrid layout="flex" columns="2" columnClasses="col-4 ms:col-4 lg:col-2 xl:col-2,col-7 ms:col-7 lg:col-9 xl:col-9 flex flex-wrap" contentStyleClass="align-items-baseline ui-fluid">
                         <ui:remove>Champ Titre</ui:remove>
-                        <p:outputLabel id="article_title_label" for="article_title" value="#{msg['article.title']}"/>
+                        <p:outputLabel id="article_title_label" for="article_title" value="#{msg['article.form.title']}"/>
                         <p:column>
                             <p:inputText id="article_title" maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
                                          value="#{articleController.articleModel.articleRead.title}">
@@ -45,7 +45,7 @@
                         </p:column>
 
                         <ui:remove>Champ Sous-titre</ui:remove>
-                        <p:outputLabel id="article_subtitle_label" for="article_subtitle" value="#{msg['article.subtitle']} "/>
+                        <p:outputLabel id="article_subtitle_label" for="article_subtitle" value="#{msg['article.form.subtitle']} "/>
                         <p:column>
                             <p:inputText id="article_subtitle" maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
                                          value="#{articleController.articleModel.articleRead.subTitle}">
@@ -56,7 +56,7 @@
                         </p:column>
 
                         <ui:remove>Description</ui:remove>
-                        <p:outputLabel id="article_description_label" for="article_description" value="#{msg['article.description']} "/>
+                        <p:outputLabel id="article_description_label" for="article_description" value="#{msg['article.form.description']} "/>
                         <p:column>
                             <p:inputTextarea id="article_description" rows="10" maxlength="10000" required="true" requiredMessage="#{msg['global.error.empty']}"
                                              value="#{articleController.articleModel.articleRead.description}">
@@ -67,10 +67,10 @@
                         </p:column>
 
                         <ui:remove>Lien image</ui:remove>
-                        <p:outputLabel id="article_image_href_label" for="article_href" value="#{msg['article.image.url']}"/>
+                        <p:outputLabel id="article_image_href_label" for="article_href" value="#{msg['article.form.image.url']}"/>
                         <p:column id="article_image_href_panel">
                             <p:outputPanel id="article_href_panel" styleClass="#{not empty articleController.articleModel.articleRead.imageUrl ? 'w-8' : 'w-12'}">
-                                <p:inputText id="article_href" maxlength="100" required="true" styleClass="max-h-3rem"
+                                <p:inputText id="article_href" maxlength="100" required="true" styleClass="max-h-3rem"  requiredMessage="#{msg['global.error.empty']}"
                                              value="#{articleController.articleModel.articleRead.imageUrl}">
                                     <f:validateRegex pattern="http(s)?://([\w-]+\.)+[\w-]+(/[\w- ./?]*)?(.jpg|.png)+" />
                                     <p:ajax event="change" partialSubmit="true" update="article_form:article_href_panel article_form:article_image_pre_dialog article_form:article_image_pre"/>
@@ -83,21 +83,21 @@
                                                     styleClass="w-12 cursor-pointer" onclick="PF('article_image_pre_dialog').show()"/>
                                 </p:outputPanel>
                                 <p:outputPanel id="article_image_url_link" rendered="#{not empty articleController.articleModel.articleRead.imageUrl}">
-                                    <p:commandLink value ="#{msg['button.preview']}" onclick="PF('article_image_pre_dialog').show()"/>
+                                    <p:commandLink value ="#{msg['global.button.preview']}" onclick="PF('article_image_pre_dialog').show()"/>
                                 </p:outputPanel>
                             </p:outputPanel>
                         </p:column>
 
                         <ui:remove>Actif</ui:remove>
-                        <p:outputLabel id="article_active_label" for="article_active" value="#{msg['article.active']}"/>
+                        <p:outputLabel id="article_active_label" for="article_active" value="#{msg['article.form.active']}"/>
                         <p:selectBooleanCheckbox id="article_active" value="#{articleController.articleModel.articleRead.active}"/>
 
                         <ui:remove>Catégorie</ui:remove>
-                        <p:outputLabel id="article_category_label" for="article_category" value="#{msg['article.subcategory']}"/>
+                        <p:outputLabel id="article_category_label" for="article_category" value="#{msg['article.form.subcategory']}"/>
                         <p:column>
                             <p:cascadeSelect id="article_category" required="true" requiredMessage="#{msg['global.error.unselected']}"
                                              value="#{articleController.articleModel.subCategorySelection}"
-                                             placeholder="#{index.filter.selection.default.placeholder}">
+                                             placeholder="#{msg['index.filter.selection.default.placeholder']}">
                                 <f:selectItems value="#{articleController.articleModel.categories}"/>
                             </p:cascadeSelect>
                             <p:message for="article_category" />
@@ -106,7 +106,7 @@
 
                     <p:dialog id="article_image_pre_dialog" widgetVar="article_image_pre_dialog" showEffect="fade" closable="true" closeOnEscape="true"
                               responsive="true" styleClass="w-4 text-center">
-                        <f:facet name="header">#{msg['article.image.dialog.header']}</f:facet>
+                        <f:facet name="header">#{msg['article.form.image.dialog.header']}</f:facet>
                         <p:graphicImage id="article_image_pre_dialog_url" url="#{articleController.articleModel.articleRead.imageUrl}"
                                         rendered="#{not empty articleController.articleModel.articleRead.imageUrl}" styleClass="w-12" />
                     </p:dialog>
@@ -114,14 +114,14 @@
 
                     <ui:remove>Bouton de soumission du formulaire</ui:remove>
                     <p:outputPanel styleClass="col-12 text-center">
-                        <p:commandButton value="Supprimer"
+                        <p:commandButton value="#{msg['global.button.delete']}"
                                          rendered="#{articleController.articleModel.articleRead.id ne null}"
                                          oncomplete="PF('delete_article_dialog').show()"
                                          icon="fa fa-trash"
                                          styleClass="ui-button-danger mr-2 mb-2" />
 
                         <p:spacer styleClass="w-2" />
-                        <p:commandButton  value="#{articleController.articleModel.articleRead.id ne null?msg['button.save']:msg['button.add']}"
+                        <p:commandButton  value="#{articleController.articleModel.articleRead.id ne null?msg['global.button.save']:msg['global.button.add']}"
                                           actionListener="#{articleController.save}"
                                           update="article_form:article"
                                           icon="fa fa-save"
@@ -133,26 +133,26 @@
 
         <p:dialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" closable="true" responsive="true" modal="true">
             <f:facet name="header" >
-                <h:outputText value="Suppression de l'article"/>
+                <h:outputText value="#{msg['index.delete.dialog.header']}"/>
             </f:facet>
             <h:form id="delete_article_form" prependId="false">
-
                 <p:outputPanel id="delete_article_pg" styleClass="text-center">
-                    <p:outputPanel>
-                        Voulez vous vraiment supprimer l'article  n° #{articleController.articleModel.articleRead.id}
-                    </p:outputPanel>
+                    <h:outputFormat escape="false" value="#{msg['article.form.delete.dialog.label']}" id="delete_article_pg_label" >
+                        <f:param value="#{articleController.articleModel.articleRead.id}" />
+                    </h:outputFormat>
 
-                    <p:spacer styleClass="h-3rem"/>
+                    <p:spacer styleClass="h-3rem" width="100%" />
 
-                    <p:commandButton value="Annuler"
+                    <p:commandButton value="#{msg['global.button.cancel']}"
                                      onclick="PF('delete_article_dialog').hide()"
                                      styleClass="ui-button-danger mr-2 mb-2" />
 
                     <p:spacer styleClass="w-2" />
 
-                    <p:commandButton value="Confirmer"
+                    <p:commandButton value="#{msg['global.button.confirm']}"
                                      actionListener="#{articleController.deleteArticle(articleController.articleModel.articleRead.id)}"
                                      oncomplete="PF('delete_article_dialog').hide()"
+                                     process="delete_article"
                                      partialSubmit="true"
                                      styleClass="ui-button-success mr-2 mb-2"/>
                 </p:outputPanel>
