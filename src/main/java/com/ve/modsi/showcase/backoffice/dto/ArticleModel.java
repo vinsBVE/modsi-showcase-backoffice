@@ -1,7 +1,11 @@
 package com.ve.modsi.showcase.backoffice.dto;
 
 import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
-import org.primefaces.model.TreeNode;
+import com.ve.modsi.showcase.rest.client.api.model.CategoryTree;
+import jakarta.faces.model.SelectItem;
+import jakarta.faces.model.SelectItemGroup;
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  *
@@ -11,15 +15,14 @@ public class ArticleModel {
 
     private ArticleRead articleRead;
 
-    private final TreeNode categories;
+    private List<SelectItem> categories;
 
-    private TreeNode selectedSubCategory;
+    private Long subCategorySelection;
 
     private final StringBuilder errorFileContent;
 
-    public ArticleModel(ArticleRead articleRead, TreeNode categories) {
+    public ArticleModel(ArticleRead articleRead) {
         this.articleRead = articleRead;
-        this.categories = categories;
         this.errorFileContent = new StringBuilder();
     }
 
@@ -31,20 +34,65 @@ public class ArticleModel {
         this.articleRead = articleRead;
     }
 
-    public TreeNode getSelectedSubCategory() {
-        return selectedSubCategory;
-    }
-
-    public void setSelectedSubCategory(TreeNode selectedSubCategory) {
-        this.selectedSubCategory = selectedSubCategory;
-    }
-
     public StringBuilder getErrorFileContent() {
         return errorFileContent;
     }
 
-    public TreeNode getCategories() {
-        return categories;
+    /**
+     * Définit la propriété categories.
+     *
+     * @param categories la propriété categories à définir.
+     */
+    public void setCategories(List<SelectItem> categories) {
+        this.categories = categories;
+    }
+
+    /**
+     * Définit la propriété categories.
+     *
+     * @param categoryTrees
+     */
+    public void setCategoriesAndTransform(List<CategoryTree> categoryTrees) {
+        this.categories = new ArrayList<>();
+        categoryTrees.stream().forEach(category -> {
+
+            List<SelectItem> subCats = new ArrayList();
+            category.getSubCategoryTreeDto().stream().forEach(subCategory -> {
+                SelectItem subCat = new SelectItem(subCategory.getId(), subCategory.getLabel());
+                subCats.add(subCat);
+            });
+
+            SelectItemGroup cat = new SelectItemGroup(category.getLabel());
+            cat.setSelectItems(subCats);
+            this.categories.add(cat);
+        });
+    }
+
+    /**
+     * Retourne la propriété categories.
+     *
+     * @return la propriété categories
+     */
+    public List<SelectItem> getCategories() {
+        return this.categories;
+    }
+
+    /**
+     * Définit la propriété subCategorySelection.
+     *
+     * @param subCategorySelection la propriété subCategorySelection à définir.
+     */
+    public void setSubCategorySelection(Long subCategorySelection) {
+        this.subCategorySelection = subCategorySelection;
+    }
+
+    /**
+     * Retourne la propriété subCategorySelection.
+     *
+     * @return la propriété subCategorySelection
+     */
+    public Long getSubCategorySelection() {
+        return this.subCategorySelection;
     }
 
 }

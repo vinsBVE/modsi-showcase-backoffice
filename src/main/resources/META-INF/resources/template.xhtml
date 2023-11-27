@@ -6,6 +6,7 @@
         xmlns:f="http://xmlns.jcp.org/jsf/core"
         xmlns:c="http://xmlns.jcp.org/jsp/jstl/core"
         xmlns:p="http://primefaces.org/ui"
+        xmlns:pu="http://primefaces.org/ultima"
         contentType="text/html"
         encoding="UTF-8">
 
@@ -14,7 +15,7 @@
     <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
         <h:head>
             <f:facet name="first">
-                <!-- META -->
+                <ui:remove>META</ui:remove>
                 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
                 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
                 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
@@ -29,46 +30,48 @@
                 <title>#{pageTitle}</title>
             </f:facet>
 
-
-            <!-- **JS** -->
-            <!-- OPTIONAL DEPENDENCIES -->
-            <!-- When enabled, ripple animation is activated. -->
+            <ui:remove>**JS**</ui:remove>
+            <ui:remove>OPTIONAL DEPENDENCIES</ui:remove>
+            <ui:remove>When enabled, ripple animation is activated.</ui:remove>
             <h:outputScript name="ripple/ripple.js" library="layout" rendered="true" />
 
-            <!-- LAYOUT DEPENDENCIES -->
-            <!-- The menu widget dependencies are loaded by UltimaMenu. @see UltimaMenu.java -->
+            <ui:remove>LAYOUT DEPENDENCIES</ui:remove>
+            <ui:remove>The menu widget dependencies are loaded by UltimaMenu. @see UltimaMenu.java</ui:remove>
             <h:outputScript name="js/layout.js" library="layout" />
 
-            <!-- **CSS** -->
-            <!-- LAYOUT DEPENDENCIES -->
+            <ui:remove>**CSS**</ui:remove>
+            <ui:remove>LAYOUT DEPENDENCIES</ui:remove>
             <h:outputStylesheet name="styles/layout-light.css" library="layout" />
 
-            <!-- OPTIONAL DEPENDENCIES -->
-            <!-- PrimeFlex is a lightweight responsive CSS utility library. This app contains two seperate packages; primeflex.min.css(v3.x) and primeflex-v2.min.css(v2.x) -->
+            <ui:remove>OPTIONAL DEPENDENCIES</ui:remove>
+            <ui:remove>PrimeFlex is a lightweight responsive CSS utility library. This app contains two seperate packages; primeflex.min.css(v3.x) and primeflex-v2.min.css(v2.x)</ui:remove>
             <h:outputStylesheet name="primeflex/primeflex.min.css" library="layout"/>
-            <!-- When enabled, ripple animation is activated. -->
+
+            <ui:remove>When enabled, ripple animation is activated.</ui:remove>
             <h:outputStylesheet name="ripple/ripple.css" library="layout" rendered="true" />
 
             <ui:insert name="head" />
 
         </h:head>
+
         <h:body styleClass="ui-input-filled">
             <f:view>
-                <h:panelGroup layout="block" id="wrapper">
-
-                    <!-- HEADER -->
-
-                    <h:panelGroup layout="block" id="main">
-
+                <p:outputPanel id="wrapper" styleClass="layout-wrapper">
+                    <ui:remove>HEADER</ui:remove>
+                    <ui:remove>MAIN CONTENT</ui:remove>
+                    <p:outputPanel id="main" styleClass="layout-content">
 
                         <ui:include src="./breadcrumb.xhtml" />
-                        <!--PAGE CENTER-->
-                        <ui:insert name="center" />
-                    </h:panelGroup>
-                    <!-- FOOTER -->
-                </h:panelGroup>
-            </f:view>
 
+                        <ui:remove>PAGE CENTER</ui:remove>
+                        <ui:insert name="center" />
+                    </p:outputPanel>
+
+                    <ui:remove>FOOTER</ui:remove>
+
+                    <p:outputPanel id="layout_mask" styleClass="layout-mask"/>
+                </p:outputPanel>
+            </f:view>
         </h:body>
     </html>
 </f:view>
