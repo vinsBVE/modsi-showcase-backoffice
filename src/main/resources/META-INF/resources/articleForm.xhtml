@@ -97,7 +97,7 @@
                         <p:column>
                             <p:cascadeSelect id="article_category" required="true" requiredMessage="#{msg['global.error.unselected']}"
                                              value="#{articleController.articleModel.subCategorySelection}"
-                                             placeholder="#{msg['index.filter.selection.default.placeholder']}">
+                                             placeholder="#{msg['global.input.selection.placeholder']}">
                                 <f:selectItems value="#{articleController.articleModel.categories}"/>
                             </p:cascadeSelect>
                             <p:message for="article_category" />
@@ -133,7 +133,7 @@
 
         <p:dialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" closable="true" responsive="true" modal="true">
             <f:facet name="header" >
-                <h:outputText value="#{msg['index.delete.dialog.header']}"/>
+                <h:outputText value="#{msg['article.form.image.dialog.header']}"/>
             </f:facet>
             <h:form id="delete_article_form" prependId="false">
                 <p:outputPanel id="delete_article_pg" styleClass="text-center">
