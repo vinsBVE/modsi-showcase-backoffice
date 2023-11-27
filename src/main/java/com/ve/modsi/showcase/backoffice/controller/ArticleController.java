@@ -3,15 +3,18 @@ package com.ve.modsi.showcase.backoffice.controller;
 import com.ve.modsi.showcase.backoffice.dto.ArticleModel;
 import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
 import com.ve.modsi.showcase.rest.client.api.model.ArticleSave;
-import com.ve.modsi.showcase.rest.client.api.model.SubCategoryTree;
 import jakarta.annotation.PostConstruct;
-import jakarta.faces.application.FacesMessage;
+import jakarta.faces.context.FacesContext;
+import jakarta.faces.context.Flash;
+import java.io.IOException;
 import java.io.Serializable;
 import org.apache.commons.lang3.StringUtils;
+import org.apache.commons.lang3.math.NumberUtils;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Controller;
 
 /**
+ * Page d'un article.
  *
  * @author alexis.guiberteau
  */
@@ -19,50 +22,88 @@ import org.springframework.stereotype.Controller;
 @Scope ("view")
 public class ArticleController extends CommonController implements Serializable {
 
-    private ArticleModel articleModel;
-
     /**
      * Le numéro de version de la classe.
      */
-    private static final long serialVersionUID = 1L;
+    private static final long serialVersionUID = 5415300056459702419L;
 
-    @Override
+    private ArticleModel articleModel;
+
+    /**
+     * Le {@link PostConstruct}.
+     */
     @PostConstruct
+    @Override
     public void postConstruct() {
-        super.postConstruct();
+        // Récupération des paramètres en entrée
         String articleId = (String) this.getJsfHelper().getRequestParameter("articleId");
+        String subCategoryId = (String) this.getJsfHelper().getRequestParameter("subCategoryId");
+        // Récupération de l'article associé
         ArticleRead articleRead = StringUtils.isNotBlank(articleId)
                 ? this.getArticleControllerApi().internalArticlesIdGet(Long.valueOf(articleId), null, null) : new ArticleRead();
-        this.articleModel = new ArticleModel(articleRead, this.getCategoryService().getCategories(articleRead.getSubCategoryId()));
+
+        // Initialisation du model
+        this.articleModel = new ArticleModel(articleRead);
+        this.articleModel.setCategoriesAndTransform(this.getCategoryControllerApi().internalCategoriesGet(null, null));
+        this.articleModel.setSubCategorySelection(articleRead.getSubCategoryId() == null ? NumberUtils.createLong(subCategoryId) : articleRead.getSubCategoryId());
     }
 
+    /**
+     * Sauvegarde de l'article.
+     */
     public void save() {
         ArticleSave articleSave = new ArticleSave();
         articleSave.setActive(this.articleModel.getArticleRead().getActive());
         articleSave.setImageUrl(this.articleModel.getArticleRead().getImageUrl());
-        articleSave.setSubCategoryId(this.articleModel.getSelectedSubCategory() != null ? ((SubCategoryTree) this.articleModel.getSelectedSubCategory().getData()).getId() : null);
+        articleSave.setSubCategoryId(this.articleModel.getSubCategorySelection());
         articleSave.setSubTitle(this.articleModel.getArticleRead().getSubTitle());
         articleSave.setTitle(this.articleModel.getArticleRead().getTitle());
         articleSave.setDescription(this.articleModel.getArticleRead().getDescription());
         articleSave.setCreatedBy(this.articleModel.getArticleRead().getCreatedBy());
         if (this.articleModel.getArticleRead().getId() == null) {
-            articleSave.setCreatedBy("BO");
+            articleSave.setCreatedBy("ADMIN");
             this.getArticleControllerApi().internalArticlesPost(articleSave, null, null);
             this.articleModel.setArticleRead(new ArticleRead());
-            this.articleModel.setSelectedSubCategory(null);
-            this.getJsfHelper().addMessage(null, FacesMessage.SEVERITY_INFO, "Succès", "L'article a été créé avec succès");
+            this.articleModel.setSubCategorySelection(null);
+            this.getJsfHelper().addInfoMessage("Succès", "L'article a été créé avec succès");
         } else {
             this.articleModel.setArticleRead(this.getArticleControllerApi().internalArticlesIdPut(articleSave, this.articleModel.getArticleRead().getId(), null, null));
-            this.getJsfHelper().addMessage(FacesMessage.SEVERITY_INFO, "Succès", "L'article a été modifié avec succès");
+            this.getJsfHelper().addInfoMessage("Succès", "L'article a été modifié avec succès");
         }
+
     }
 
-    public ArticleModel getArticleModel() {
-        return articleModel;
+    /**
+     * Suppression d'un article.
+     *
+     * @param id
+     *
+     * @throws IOException
+     */
+    public void deleteArticle(Long id) throws IOException {
+        this.getArticleControllerApi().internalArticlesIdDelete(id, null, null);
+        final Flash flash = FacesContext.getCurrentInstance().getExternalContext().getFlash();
+        flash.setKeepMessages(true);
+        this.getJsfHelper().addInfoMessage("Succès", "L'article à été supprimé avec succés");
+        this.getJsfHelper().redirect("index.xhtml?faces-redirect=true");
     }
 
+    /**
+     * Définit la propriété articleModel.
+     *
+     * @param articleModel la propriété articleModel à définir.
+     */
     public void setArticleModel(ArticleModel articleModel) {
         this.articleModel = articleModel;
+    }
+
+    /**
+     * Retourne la propriété articleModel.
+     *
+     * @return la propriété articleModel
+     */
+    public ArticleModel getArticleModel() {
+        return this.articleModel;
     }
 
 }

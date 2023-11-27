@@ -3,24 +3,27 @@ package com.ve.modsi.showcase.backoffice.dto;
 import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
 import com.ve.modsi.showcase.rest.client.api.model.CategoryTree;
 import com.ve.modsi.showcase.rest.client.api.model.SubCategoryRead;
+import java.io.Serializable;
 import java.util.List;
 import java.util.Objects;
 
 /**
  *
- * @author alexis.guiberteau
+ * @author thibaud.bioulac
  */
-public class IndexModel {
+public class IndexModel implements Serializable {
+
+    private static final long serialVersionUID = 6798795895522999953L;
 
     private LazyArticleReadDataModel articles;
 
-    private FilterDto filter;
-
     private ArticleRead selectedArticle;
+
+    private FilterDto filter;
 
     private List<CategoryTree> categories;
 
-    private List<SubCategoryRead> subCategoryReads;
+    private List<SubCategoryRead> subCategories;
 
     public IndexModel() {
 
@@ -37,14 +40,6 @@ public class IndexModel {
         this.articles = articles;
     }
 
-    public FilterDto getFilter() {
-        return filter;
-    }
-
-    public void setFilter(FilterDto filter) {
-        this.filter = filter;
-    }
-
     public ArticleRead getSelectedArticle() {
         return selectedArticle;
     }
@@ -53,30 +48,48 @@ public class IndexModel {
         this.selectedArticle = selectedArticle;
     }
 
-    public List<CategoryTree> getCategories() {
-        return categories;
+    public FilterDto getFilter() {
+        return filter;
     }
 
+    public void setFilter(FilterDto filter) {
+        this.filter = filter;
+    }
+
+    /**
+     * Définit la propriété subCategories.
+     *
+     * @param subCategories la propriété subCategories à définir.
+     */
+    public void setSubCategories(List<SubCategoryRead> subCategories) {
+        this.subCategories = subCategories;
+    }
+
+    /**
+     * Retourne la propriété subCategories.
+     *
+     * @return la propriété subCategories
+     */
+    public List<SubCategoryRead> getSubCategories() {
+        return this.subCategories;
+    }
+
+    /**
+     * Définit la propriété categories.
+     *
+     * @param categories la propriété categories à définir.
+     */
     public void setCategories(List<CategoryTree> categories) {
         this.categories = categories;
     }
 
     /**
-     * Définit la propriété subCategoryReads.
+     * Retourne la propriété categories.
      *
-     * @param subCategoryReads la propriété subCategoryReads à définir.
+     * @return la propriété categories
      */
-    public void setSubCategoryReads(List<SubCategoryRead> subCategoryReads) {
-        this.subCategoryReads = subCategoryReads;
-    }
-
-    /**
-     * Retourne la propriété subCategoryReads.
-     *
-     * @return la propriété subCategoryReads
-     */
-    public List<SubCategoryRead> getSubCategoryReads() {
-        return this.subCategoryReads;
+    public List<CategoryTree> getCategories() {
+        return this.categories;
     }
 
 }

@@ -21,6 +21,14 @@ public class FilterDto {
 
     private Boolean active;
 
+    public Long getCategoryId() {
+        return categoryId;
+    }
+
+    public void setCategoryId(Long categoryId) {
+        this.categoryId = categoryId;
+    }
+
     public Long getSubCategoryId() {
         return subCategoryId;
     }
@@ -61,25 +69,11 @@ public class FilterDto {
         this.active = active;
     }
 
-    public FilterDto() {
-    }
-
-    /**
-     * Définit la propriété categoryId.
-     *
-     * @param categoryId la propriété categoryId à définir.
-     */
-    public void setCategoryId(Long categoryId) {
+    public FilterDto(Long categoryId) {
         this.categoryId = categoryId;
     }
 
-    /**
-     * Retourne la propriété categoryId.
-     *
-     * @return la propriété categoryId
-     */
-    public Long getCategoryId() {
-        return this.categoryId;
+    public FilterDto() {
     }
 
     @Override
@@ -109,11 +103,9 @@ public class FilterDto {
         if (!Objects.equals(this.searchTerms, other.searchTerms)) {
             return false;
         }
-
         if (!Objects.equals(this.categoryId, other.categoryId)) {
             return false;
         }
-
         if (!Objects.equals(this.subCategoryId, other.subCategoryId)) {
             return false;
         }
