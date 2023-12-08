@@ -24,7 +24,7 @@
             <groupId>com.ve.modsi.showcase</groupId>
             <artifactId>modsi-showcase-rest</artifactId>
             <classifier>client-api</classifier>
-            <version>1.0.0-feature-modsi-81517-509-SNAPSHOT</version>
+            <version>1.0.0-feature-header-admin-SNAPSHOT</version>
         </dependency>
     </dependencies>
 
