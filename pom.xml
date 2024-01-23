@@ -17,8 +17,9 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.ve.sb.starter</groupId>
-            <artifactId>ve-bo-layout-sb-starter</artifactId>
+            <groupId>com.ve.starter</groupId>
+            <artifactId>bo-layout-default-starter</artifactId>
+            <version>1.0.0-feature-510-SNAPSHOT</version>
         </dependency>
         <dependency>
             <groupId>com.ve.modsi.showcase</groupId>

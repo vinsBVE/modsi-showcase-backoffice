@@ -7,11 +7,11 @@
                 xmlns:c="http://xmlns.jcp.org/jsp/jstl/core"
                 xmlns:f="http://xmlns.jcp.org/jsf/core">
 
-    <ui:param name="pageTitle" value="BO Ajout d'article"/>
+    <ui:param name="pageTitle" value="#{msg['modsi.sc.bo.article.page.title']}"/>
 
     <ui:define name="breadcrumb">
         <f:metadata>
-            <f:viewParam name="value" value="BO Ajout d'article" />
+            <f:viewParam name="value" value="#{msg['modsi.sc.bo.breadcrumb.article.add']}" />
             <f:viewParam name="outcome" value="articleForm.xhtml" />
         </f:metadata>
     </ui:define>
@@ -23,17 +23,17 @@
             <p:outputPanel id="article" styleClass="w-full">
                 <p:outputPanel styleClass="card">
                     <p:outputPanel>
-                        <h:outputFormat value="#{msg['article.form.title.update']}" styleClass="text-4xl text-gray-600" rendered="#{articleController.articleModel.articleRead.id ne null}">
+                        <h:outputFormat value="#{msg['modsi.sc.bo.article.form.title.update']}" styleClass="text-4xl text-gray-600" rendered="#{articleController.articleModel.articleRead.id ne null}">
                             <f:param value="#{articleController.articleModel.articleRead.id}"/>
                         </h:outputFormat>
-                        <h:outputText value="#{msg['article.form.title.add']}"  styleClass="text-4xl text-gray-600" rendered="#{articleController.articleModel.articleRead.id eq null}" />
+                        <h:outputText value="#{msg['modsi.sc.bo.article.form.title.add']}"  styleClass="text-4xl text-gray-600" rendered="#{articleController.articleModel.articleRead.id eq null}" />
                     </p:outputPanel>
 
                     <p:separator/>
 
                     <p:panelGrid layout="flex" columns="2" columnClasses="col-4 ms:col-4 lg:col-2 xl:col-2,col-7 ms:col-7 lg:col-9 xl:col-9 flex flex-wrap" contentStyleClass="align-items-baseline ui-fluid">
                         <ui:remove>Champ Titre</ui:remove>
-                        <p:outputLabel id="article_title_label" for="article_title" value="#{msg['article.form.title']} *"/>
+                        <p:outputLabel id="article_title_label" for="article_title" value="#{msg['modsi.sc.bo.article.form.title']}"/>
                         <p:column>
                             <p:inputText id="article_title" maxlength="100"
                                          value="#{articleController.articleModel.articleRead.title}">
@@ -42,7 +42,7 @@
                         </p:column>
 
                         <ui:remove>Champ Sous-titre</ui:remove>
-                        <p:outputLabel id="article_subtitle_label" for="article_subtitle" value="#{msg['article.form.subtitle']} *"/>
+                        <p:outputLabel id="article_subtitle_label" for="article_subtitle" value="#{msg['modsi.sc.bo.article.form.subtitle']} "/>
                         <p:column>
                             <p:inputText id="article_subtitle" maxlength="100"
                                          value="#{articleController.articleModel.articleRead.subTitle}">
@@ -52,7 +52,7 @@
                         </p:column>
 
                         <ui:remove>Description</ui:remove>
-                        <p:outputLabel id="article_description_label" for="article_description" value="#{msg['article.form.description']} *"/>
+                        <p:outputLabel id="article_description_label" for="article_description" value="#{msg['modsi.sc.bo.article.form.description']} "/>
                         <p:column>
                             <p:inputTextarea id="article_description" rows="10" maxlength="10000"
                                              value="#{articleController.articleModel.articleRead.description}">
@@ -62,7 +62,7 @@
                         </p:column>
 
                         <ui:remove>Lien image</ui:remove>
-                        <p:outputLabel id="article_image_href_label" for="article_href" value="#{msg['article.form.image.url']} *"/>
+                        <p:outputLabel id="article_image_href_label" for="article_href" value="#{msg['modsi.sc.bo.article.form.image.url']}"/>
                         <p:column id="article_image_href_panel">
                             <p:outputPanel id="article_href_panel" styleClass="#{not empty articleController.articleModel.articleRead.imageUrl ? 'w-8' : 'w-12'}">
                                 <p:inputText id="article_href" maxlength="100"  styleClass="max-h-3rem"
@@ -84,11 +84,11 @@
                         </p:column>
 
                         <ui:remove>Actif</ui:remove>
-                        <p:outputLabel id="article_active_label" for="article_active" value="#{msg['article.form.active']}"/>
+                        <p:outputLabel id="article_active_label" for="article_active" value="#{msg['modsi.sc.bo.article.form.active']}"/>
                         <p:selectBooleanCheckbox id="article_active" value="#{articleController.articleModel.articleRead.active}"/>
 
                         <ui:remove>Catégorie</ui:remove>
-                        <p:outputLabel id="article_category_label" for="article_category" value="#{msg['article.form.subcategory']} *"/>
+                        <p:outputLabel id="article_category_label" for="article_category" value="#{msg['modsi.sc.bo.article.form.subcategory']}"/>
                         <p:column>
                             <p:cascadeSelect id="article_category"
                                              value="#{articleController.articleModel.subCategorySelection}"
@@ -101,7 +101,7 @@
 
                     <p:dialog id="article_image_pre_dialog" widgetVar="article_image_pre_dialog" showEffect="fade" closable="true" closeOnEscape="true"
                               responsive="true" styleClass="w-4 text-center">
-                        <f:facet name="header">#{msg['article.form.image.dialog.header']}</f:facet>
+                        <f:facet name="header">#{msg['modsi.sc.bo.article.form.dialog.image.header']}</f:facet>
                         <p:graphicImage id="article_image_pre_dialog_url" url="#{articleController.articleModel.articleRead.imageUrl}"
                                         rendered="#{not empty articleController.articleModel.articleRead.imageUrl}" styleClass="w-12" />
                     </p:dialog>
@@ -128,15 +128,15 @@
 
         <p:dialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" closable="true" responsive="true" modal="true">
             <f:facet name="header" >
-                <h:outputText value="#{msg['index.delete.dialog.header']}"/>
+                <h:outputText value="#{msg['modsi.sc.bo.article.form.dialog.delete.header']}"/>
             </f:facet>
             <h:form id="delete_article_form" prependId="false">
                 <p:outputPanel id="delete_article_pg" styleClass="text-center">
-                    <h:outputFormat escape="false" value="#{msg['article.form.delete.dialog.label']}" id="delete_article_pg_label" >
-                        <f:param value="#{indexController.indexModel.selectedArticle.id}" />
+                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.article.form.dialog.delete.content']}" id="delete_article_pg_label" >
+                        <f:param value="#{articleController.articleModel.articleRead.id}" />
                     </h:outputFormat>
 
-                    <p:spacer styleClass="h-3rem"/>
+                    <p:spacer styleClass="h-3rem" width="100%" />
 
                     <p:commandButton value="#{msg['global.button.cancel']}"
                                      onclick="PF('delete_article_dialog').hide()"

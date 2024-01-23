@@ -7,13 +7,13 @@
                 xmlns:c="http://xmlns.jcp.org/jsp/jstl/core"
                 xmlns:f="http://xmlns.jcp.org/jsf/core">
 
-    <ui:param name="pageTitle" value="BO INDEX"/>
+    <ui:param name="pageTitle" value="#{msg['modsi.sc.bo.index.page.title']}"/>
 
 
     <ui:define name="center">
         <p:outputPanel styleClass="card m-5">
             <p:outputPanel styleClass="text-center p-3">
-                <p:button  value="#{msg['index.button.add.article']}" href="articleForm.xhtml"/>
+                <p:button  value="#{msg['modsi.sc.bo.index.form.button.article.add']}" href="articleForm.xhtml"/>
             </p:outputPanel>
             <p:outputPanel id="filters" styleClass="flex flex-wrap gap-3 mb-5 align-items-center ui-fluid">
                 <p:spacer styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
@@ -26,7 +26,7 @@
                     </p:outputPanel>
                 </p:outputPanel>
 
-                <p:outputLabel for="filter_from_date" value="#{msg['index.filter.start.date']}" styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
+                <p:outputLabel for="filter_from_date" value="#{msg['modsi.sc.bo.index.form.filter.start.date']}" styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="ui-input-icon-left col-9 ms:col-3 lg:col-4 xl:col-3">
                     <p:datePicker id="filter_from_date"
                                   showIcon="true"
@@ -37,7 +37,7 @@
                     </p:datePicker>
                 </p:outputPanel>
 
-                <p:outputLabel for="filter_to_date" value="#{msg['index.filter.end.date']}" styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
+                <p:outputLabel for="filter_to_date" value="#{msg['modsi.sc.bo.index.form.filter.end.date']}" styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="col-9 ms:col-3 lg:col-4 xl:col-3">
                     <p:datePicker id="filter_to_date"
                                   showIcon="true"
@@ -48,7 +48,7 @@
                     </p:datePicker>
                 </p:outputPanel>
 
-                <p:outputLabel for="category" value="#{msg['index.filter.category']}" styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
+                <p:outputLabel for="category" value="#{msg['modsi.sc.bo.index.form.filter.category']}" styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="col-9 ms:col-3 lg:col-4 xl:col-2">
                     <p:selectOneMenu id="category" value="#{indexController.indexModel.filter.categoryId}">
                         <f:selectItem itemLabel="#{msg['global.input.selection.placeholder']}" itemValue="#{null}" />
@@ -57,7 +57,7 @@
                     </p:selectOneMenu>
                 </p:outputPanel>
 
-                <p:outputLabel for="sub_category_list" value="#{msg['index.filter.subcategory']}" styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
+                <p:outputLabel for="sub_category_list" value="#{msg['modsi.sc.bo.index.form.filter.subcategory']}" styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="col-9 ms:col-3 lg:col-4 xl:col-3">
                     <p:selectOneMenu id="sub_category_list" value="#{indexController.indexModel.filter.subCategoryId}">
                         <f:selectItem itemLabel="#{msg['global.input.selection.placeholder']}" itemValue="#{null}" />
@@ -69,9 +69,9 @@
                 <p:spacer styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="col-9 ms:col-3 lg:col-3 xl:col-3">
                     <p:selectOneMenu value="#{indexController.indexModel.filter.active}" disabled="#{indexController.indexModel.filter eq null}">
-                        <f:selectItem itemLabel="#{msg['index.filter.active.placeholder']}" itemValue="#{null}"/>
-                        <f:selectItem itemLabel="oui" itemValue="true"/>
-                        <f:selectItem itemLabel="non" itemValue="false"/>
+                        <f:selectItem itemLabel="#{msg['modsi.sc.bo.index.form.filter.active.placeholder']}" itemValue="#{null}"/>
+                        <f:selectItem itemLabel="#{msg['global.label.yes']}" itemValue="true"/>
+                        <f:selectItem itemLabel="#{msg['global.label.no']}" itemValue="false"/>
                         <p:ajax event="change" partialSubmit="true" update="articles"/>
                     </p:selectOneMenu>
                 </p:outputPanel>
@@ -108,11 +108,11 @@
 
         <p:dialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" closable="true" responsive="true" modal="true">
             <f:facet name="header" >
-                <h:outputText value="#{msg['index.delete.dialog.header']}"/>
+                <h:outputText value="#{msg['modsi.sc.bo.index.form.delete.dialog.header']}"/>
             </f:facet>
             <h:form id="delete_article_form" prependId="false">
                 <p:outputPanel id="delete_article_pg" styleClass="text-center">
-                    <h:outputFormat escape="false" value="#{msg['index.delete.dialog.label']}" id="delete_article_pg_label" >
+                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.index.form.delete.dialog.label']}" id="delete_article_pg_label" >
                         <f:param value="#{indexController.indexModel.selectedArticle.id}" />
                         <f:param value="#{indexController.indexModel.selectedArticle.title}" />
                     </h:outputFormat>
