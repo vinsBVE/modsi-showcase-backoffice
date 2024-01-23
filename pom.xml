@@ -5,14 +5,14 @@
 
     <groupId>com.ve.modsi.showcase</groupId>
     <artifactId>modsi-showcase-backoffice</artifactId>
-    <version>1.0.0-feature-header-admin-SNAPSHOT</version>
+    <version>1.X.0-feature-510-SNAPSHOT</version>
     <packaging>jar</packaging>
     <name>modsi-showcase-backoffice</name>
 
     <parent>
         <groupId>com.ve.sb.parent</groupId>
         <artifactId>ve-web-pom-sb-parent</artifactId>
-        <version>2.X.0-feature-header-admin-SNAPSHOT</version>
+        <version>2.X.0-feature-510-SNAPSHOT</version>
     </parent>
 
     <dependencies>
@@ -25,7 +25,7 @@
             <groupId>com.ve.modsi.showcase</groupId>
             <artifactId>modsi-showcase-rest</artifactId>
             <classifier>client-api</classifier>
-            <version>1.0.0-feature-header-admin-SNAPSHOT</version>
+            <version>1.X.0-feature-510-SNAPSHOT</version>
         </dependency>
     </dependencies>
 
