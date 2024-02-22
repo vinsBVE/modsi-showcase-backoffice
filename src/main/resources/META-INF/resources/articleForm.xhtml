@@ -7,12 +7,13 @@
                 xmlns:c="http://xmlns.jcp.org/jsp/jstl/core"
                 xmlns:f="http://xmlns.jcp.org/jsf/core">
 
-    <ui:param name="pageTitle" value="#{msg['modsi.sc.bo.article.page.title']}"/>
+    <ui:param name="pageTitle" value="#{msg['modsi.sc.bo.article.add.page.title']}" rendered="#{articleController.articleModel.articleRead.id ne null}" />
+    <ui:param name="pageTitle" value="#{msg['modsi.sc.bo.article.update.page.title']}" rendered="#{articleController.articleModel.articleRead.id eq null}"/>
 
     <ui:define name="breadcrumb">
         <f:metadata >
-            <f:viewParam name="value" value="modsi.sc.bo.breadcrumb.article.add" rendered="#{articleController.articleModel.articleRead.id ne null}" />
-            <f:viewParam name="value" value="modsi.sc.bo.breadcrumb.article.update" rendered="#{articleController.articleModel.articleRead.id eq null}"/>
+            <f:viewParam name="value" value="modsi.sc.bo.breadcrumb.article.add" rendered="#{articleController.articleModel.articleRead.id eq null}" />
+            <f:viewParam name="value" value="modsi.sc.bo.breadcrumb.article.update" rendered="#{articleController.articleModel.articleRead.id ne null}"/>
             <f:viewParam name="outcome" value="articleForm.xhtml" />
         </f:metadata>
     </ui:define>
