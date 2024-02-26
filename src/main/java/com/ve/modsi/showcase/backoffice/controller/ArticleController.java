@@ -40,7 +40,7 @@ public class ArticleController extends CommonController implements Serializable 
         String subCategoryId = (String) this.getJsfHelper().getRequestParameter("subCategoryId");
         // Récupération de l'article associé
         ArticleRead articleRead = StringUtils.isNotBlank(articleId)
-                ? this.getArticleControllerApi().internalArticlesIdGet(Long.valueOf(articleId), null, null) : new ArticleRead();
+                                  ? this.getArticleControllerApi().internalArticlesIdGet(Long.valueOf(articleId), null, null) : new ArticleRead();
 
         // Initialisation du model
         this.articleModel = new ArticleModel(articleRead);
@@ -61,7 +61,7 @@ public class ArticleController extends CommonController implements Serializable 
         articleSave.setDescription(this.articleModel.getArticleRead().getDescription());
         articleSave.setCreatedBy(this.articleModel.getArticleRead().getCreatedBy());
         if (this.articleModel.getArticleRead().getId() == null) {
-            articleSave.setCreatedBy("ADMIN");
+            articleSave.setCreatedBy("BO");
             this.getArticleControllerApi().internalArticlesPost(articleSave, null, null);
             this.articleModel.setArticleRead(new ArticleRead());
             this.articleModel.setSubCategorySelection(null);
