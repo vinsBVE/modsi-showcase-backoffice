@@ -35,7 +35,9 @@ public class IndexController extends CommonController implements Serializable {
      * Le {@link PostConstruct}.
      */
     @PostConstruct
+    @Override
     public void postConstruct() {
+        super.postConstruct();
         // Récupération des paramètres en entrée
         String categoryId = (String) this.getJsfHelper().getRequestParameter("categoryId");
         String subCategoryId = (String) this.getJsfHelper().getRequestParameter("subCategoryId");

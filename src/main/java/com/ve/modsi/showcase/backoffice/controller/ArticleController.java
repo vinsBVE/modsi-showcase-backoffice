@@ -35,6 +35,7 @@ public class ArticleController extends CommonController implements Serializable 
     @PostConstruct
     @Override
     public void postConstruct() {
+        super.postConstruct();
         // Récupération des paramètres en entrée
         String articleId = (String) this.getJsfHelper().getRequestParameter("articleId");
         String subCategoryId = (String) this.getJsfHelper().getRequestParameter("subCategoryId");

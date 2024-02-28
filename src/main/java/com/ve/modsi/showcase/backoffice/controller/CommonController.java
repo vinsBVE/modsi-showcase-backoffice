@@ -4,10 +4,8 @@ import com.ve.modsi.showcase.backoffice.service.CategoryService;
 import com.ve.modsi.showcase.rest.client.api.ArticleControllerApi;
 import com.ve.modsi.showcase.rest.client.api.CategoryControllerApi;
 import com.ve.modsi.showcase.rest.client.api.SubCategoryControllerApi;
-import com.ve.sb.starter.common.context.PortalContextHolder;
 import com.ve.sb.starter.web.helper.JsfHelper;
 import jakarta.annotation.PostConstruct;
-import org.primefaces.context.PrimeFacesContext;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.MessageSource;
 import org.springframework.web.servlet.LocaleResolver;
@@ -42,7 +40,6 @@ public class CommonController {
 
     @PostConstruct
     public void postConstruct() {
-        PrimeFacesContext.getCurrentInstance().getViewRoot().setLocale(PortalContextHolder.getLocale());
     }
 
     public CategoryService getCategoryService() {
