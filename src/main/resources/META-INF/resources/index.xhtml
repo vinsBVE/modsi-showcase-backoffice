@@ -108,11 +108,11 @@
 
         <p:dialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" closable="true" responsive="true" modal="true">
             <f:facet name="header" >
-                <h:outputText value="#{msg['modsi.sc.bo.index.form.delete.dialog.header']}"/>
+                <h:outputText value="#{msg['modsi.sc.bo.index.form.dialog.delete.header']}"/>
             </f:facet>
             <h:form id="delete_article_form" prependId="false">
                 <p:outputPanel id="delete_article_pg" styleClass="text-center">
-                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.index.form.delete.dialog.label']}" id="delete_article_pg_label" >
+                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.index.form.dialog.delete.label']}" id="delete_article_pg_label" >
                         <f:param value="#{indexController.indexModel.selectedArticle.id}" />
                         <f:param value="#{indexController.indexModel.selectedArticle.title}" />
                     </h:outputFormat>
