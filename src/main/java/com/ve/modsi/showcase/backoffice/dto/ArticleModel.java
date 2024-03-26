@@ -4,6 +4,7 @@ import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
 import com.ve.modsi.showcase.rest.client.api.model.CategoryTree;
 import jakarta.faces.model.SelectItem;
 import jakarta.faces.model.SelectItemGroup;
+import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -11,7 +12,9 @@ import java.util.List;
  *
  * @author alexis.guiberteau
  */
-public class ArticleModel {
+public class ArticleModel implements Serializable {
+
+    private static final long serialVersionUID = 1978536969104517530L;
 
     private ArticleRead articleRead;
 

@@ -12,6 +12,7 @@ import java.io.IOException;
 import java.io.Serializable;
 import java.util.ArrayList;
 import org.apache.commons.lang3.math.NumberUtils;
+import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Controller;
 
 /**
@@ -20,6 +21,7 @@ import org.springframework.stereotype.Controller;
  * @author thibaud.bioulac
  */
 @Controller
+@Scope ("view")
 public class IndexController extends CommonController implements Serializable {
 
     /**
@@ -33,12 +35,10 @@ public class IndexController extends CommonController implements Serializable {
      * Le {@link PostConstruct}.
      */
     @PostConstruct
-    @Override
     public void postConstruct() {
-        super.postConstruct();
         // Récupération des paramètres en entrée
-        String categoryId = (String) this.getJsfHelper().getRequestParameter("categoryId");
-        String subCategoryId = (String) this.getJsfHelper().getRequestParameter("subCategoryId");
+        String categoryId = (String) this.getServiceLocator().getJsfHelper().getRequestParameter("categoryId");
+        String subCategoryId = (String) this.getServiceLocator().getJsfHelper().getRequestParameter("subCategoryId");
 
         // Initialisation du filtre
         final FilterDto filterDto = new FilterDto();
@@ -48,8 +48,8 @@ public class IndexController extends CommonController implements Serializable {
         // Initialisation du model
         this.indexModel = new IndexModel();
         this.indexModel.setFilter(filterDto);
-        this.indexModel.setArticles(new LazyArticleReadDataModel(filterDto, this.getArticleControllerApi()));
-        this.indexModel.setCategories(this.getCategoryControllerApi().internalCategoriesGet(null, null));
+        this.indexModel.setArticles(new LazyArticleReadDataModel(filterDto));
+        this.indexModel.setCategories(this.getServiceLocator().getCategoryControllerApi().internalCategoriesGet(null, null));
 
     }
 
@@ -61,7 +61,7 @@ public class IndexController extends CommonController implements Serializable {
             this.indexModel.getSubCategories().clear();
         } else {
             this.indexModel.setSubCategories(
-                    this.getSubCategoryControllerApi().internalSubcategoriesCategoryCategoryidGet(
+                    this.getServiceLocator().getSubCategoryControllerApi().internalSubcategoriesCategoryCategoryidGet(
                             this.indexModel.getFilter().getCategoryId(), null, 0, null, Integer.MAX_VALUE, new ArrayList<>()).getContent());
         }
         this.indexModel.getFilter().setSubCategoryId(null);
@@ -81,8 +81,8 @@ public class IndexController extends CommonController implements Serializable {
      * Suppression d'un article par le menu contextuel.
      */
     public void deleteArticle() {
-        this.getArticleControllerApi().internalArticlesIdDelete(this.indexModel.getSelectedArticle().getId(), null, null);
-        this.getJsfHelper().addInfoMessage("Succès", "L'article n°" + this.indexModel.getSelectedArticle().getId() + " a été supprimé avec succès.");
+        this.getServiceLocator().getArticleControllerApi().internalArticlesIdDelete(this.indexModel.getSelectedArticle().getId(), null, null);
+        this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article n°" + this.indexModel.getSelectedArticle().getId() + " a été supprimé avec succès.");
         this.indexModel.setSelectedArticle(null);
     }
 
@@ -92,7 +92,7 @@ public class IndexController extends CommonController implements Serializable {
      * @throws IOException
      */
     public void redirect(Long articleId) throws IOException {
-        this.getJsfHelper().redirect("articleForm.xhtml?articleId=" + articleId);
+        this.getServiceLocator().getJsfHelper().redirect("articleForm.xhtml?articleId=" + articleId);
     }
 
     /**
@@ -102,10 +102,10 @@ public class IndexController extends CommonController implements Serializable {
      */
     public void updateArticle(ArticleRead articleRead) {
         try {
-            this.getArticleControllerApi().internalArticlesIdPut(this.getArticleSave(articleRead), articleRead.getId(), null, null);
-            this.getJsfHelper().addInfoMessage("Succès", "L'article n°" + articleRead.getId() + " a été mis à jour avec succès.");
+            this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(this.getArticleSave(articleRead), articleRead.getId(), null, null);
+            this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article n°" + articleRead.getId() + " a été mis à jour avec succès.");
         } catch (Exception e) {
-            this.getJsfHelper().addInfoMessage("Erreur", "Une erreur est survenue lors de la mise à jour de l'article n°" + articleRead.getId() + ".");
+            this.getServiceLocator().getJsfHelper().addInfoMessage("Erreur", "Une erreur est survenue lors de la mise à jour de l'article n°" + articleRead.getId() + ".");
 
         }
     }
@@ -121,9 +121,9 @@ public class IndexController extends CommonController implements Serializable {
             ArticleSave articleSave = this.getArticleSave(articleRead);
             articleSave.setActive(value);
             try {
-                this.getArticleControllerApi().internalArticlesIdPut(articleSave, articleRead.getId(), null, null);
+                this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(articleSave, articleRead.getId(), null, null);
             } catch (Exception e) {
-                this.getJsfHelper().addErrorMessage("Erreur", "Une erreur est survenue lors de la mise à jour de l'article n°" + articleRead.getId() + ".");
+                this.getServiceLocator().getJsfHelper().addErrorMessage("Erreur", "Une erreur est survenue lors de la mise à jour de l'article n°" + articleRead.getId() + ".");
             }
         }
     }

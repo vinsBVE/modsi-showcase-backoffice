@@ -1,9 +1,10 @@
 package com.ve.modsi.showcase.backoffice.dto;
 
-import com.ve.modsi.showcase.rest.client.api.ArticleControllerApi;
+import com.ve.modsi.showcase.backoffice.service.ServiceLocator;
 import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
 import com.ve.modsi.showcase.rest.client.api.model.PageArticleRead;
 import com.ve.sb.starter.web.enumeration.Order;
+import jakarta.faces.context.FacesContext;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -11,6 +12,7 @@ import org.apache.commons.lang3.math.NumberUtils;
 import org.primefaces.model.FilterMeta;
 import org.primefaces.model.LazyDataModel;
 import org.primefaces.model.SortMeta;
+import org.springframework.web.jsf.FacesContextUtils;
 
 /**
  *
@@ -24,15 +26,13 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
 
     private List<ArticleRead> articleReads;
 
-    private final ArticleControllerApi articleControllerApi;
-
     private boolean allArticlesActive;
 
     @Override
     public int count(Map<String, FilterMeta> filterBy) {
         int count = 0;
         if (this.filter != null) {
-            count = this.articleControllerApi.internalArticlesListGet(this.filter.getActive(),
+            count = this.getServiceLocator().getArticleControllerApi().internalArticlesListGet(this.filter.getActive(),
                     this.filter.getCategoryId(), this.filter.getEndDate(), null, 0, this.filter.getSearchTerms(), null, 1,
                     new ArrayList<>(), this.filter.getStartDate(), this.filter.getSubCategoryId()).getTotalElements().intValue();
         }
@@ -54,7 +54,7 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
         this.articleReads = new ArrayList<>();
         if (this.filter != null) {
             final List<String> orders = sortBy.entrySet().stream().map(sort -> sort.getKey() + "," + Order.fromSortOrder(sort.getValue().getOrder())).toList();
-            PageArticleRead pageArticleRead = this.articleControllerApi.internalArticlesListGet(this.filter.getActive(),
+            PageArticleRead pageArticleRead = this.getServiceLocator().getArticleControllerApi().internalArticlesListGet(this.filter.getActive(),
                     this.filter.getCategoryId(), this.filter.getEndDate(), null, first / pageSize, this.filter.getSearchTerms(), null, pageSize,
                     orders, this.filter.getStartDate(), this.filter.getSubCategoryId());
             this.articleReads = pageArticleRead.getContent();
@@ -80,9 +80,8 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
         return String.valueOf(articleRead.getId());
     }
 
-    public LazyArticleReadDataModel(FilterDto filterDto, ArticleControllerApi articleControllerApi) {
+    public LazyArticleReadDataModel(FilterDto filterDto) {
         this.filter = filterDto;
-        this.articleControllerApi = articleControllerApi;
     }
 
     public FilterDto getFilter() {
@@ -120,4 +119,12 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
         return this.allArticlesActive;
     }
 
+    /**
+     * Le ServiceLocator.
+     *
+     * @return ServiceLocator
+     */
+    protected ServiceLocator getServiceLocator() {
+        return (ServiceLocator) FacesContextUtils.getWebApplicationContext(FacesContext.getCurrentInstance()).getBean("serviceLocator");
+    }
 }

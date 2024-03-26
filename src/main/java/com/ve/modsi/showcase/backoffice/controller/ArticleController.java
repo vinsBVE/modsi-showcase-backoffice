@@ -10,6 +10,7 @@ import java.io.IOException;
 import java.io.Serializable;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.math.NumberUtils;
+import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Controller;
 
 /**
@@ -18,6 +19,7 @@ import org.springframework.stereotype.Controller;
  * @author alexis.guiberteau
  */
 @Controller
+@Scope ("view")
 public class ArticleController extends CommonController implements Serializable {
 
     /**
@@ -31,19 +33,17 @@ public class ArticleController extends CommonController implements Serializable 
      * Le {@link PostConstruct}.
      */
     @PostConstruct
-    @Override
     public void postConstruct() {
-        super.postConstruct();
         // Récupération des paramètres en entrée
-        String articleId = (String) this.getJsfHelper().getRequestParameter("articleId");
-        String subCategoryId = (String) this.getJsfHelper().getRequestParameter("subCategoryId");
+        String articleId = (String) this.getServiceLocator().getJsfHelper().getRequestParameter("articleId");
+        String subCategoryId = (String) this.getServiceLocator().getJsfHelper().getRequestParameter("subCategoryId");
         // Récupération de l'article associé
         ArticleRead articleRead = StringUtils.isNotBlank(articleId)
-                                  ? this.getArticleControllerApi().internalArticlesIdGet(Long.valueOf(articleId), null, null) : new ArticleRead();
+                                  ? this.getServiceLocator().getArticleControllerApi().internalArticlesIdGet(Long.valueOf(articleId), null, null) : new ArticleRead();
 
         // Initialisation du model
         this.articleModel = new ArticleModel(articleRead);
-        this.articleModel.setCategoriesAndTransform(this.getCategoryControllerApi().internalCategoriesGet(null, null));
+        this.articleModel.setCategoriesAndTransform(this.getServiceLocator().getCategoryControllerApi().internalCategoriesGet(null, null));
         this.articleModel.setSubCategorySelection(articleRead.getSubCategoryId() == null ? NumberUtils.createLong(subCategoryId) : articleRead.getSubCategoryId());
     }
 
@@ -61,13 +61,13 @@ public class ArticleController extends CommonController implements Serializable 
         articleSave.setCreatedBy(this.articleModel.getArticleRead().getCreatedBy());
         if (this.articleModel.getArticleRead().getId() == null) {
             articleSave.setCreatedBy("BO");
-            this.getArticleControllerApi().internalArticlesPost(articleSave, null, null);
+            this.getServiceLocator().getArticleControllerApi().internalArticlesPost(articleSave, null, null);
             this.articleModel.setArticleRead(new ArticleRead());
             this.articleModel.setSubCategorySelection(null);
-            this.getJsfHelper().addInfoMessage("Succès", "L'article a été créé avec succès");
+            this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article a été créé avec succès");
         } else {
-            this.articleModel.setArticleRead(this.getArticleControllerApi().internalArticlesIdPut(articleSave, this.articleModel.getArticleRead().getId(), null, null));
-            this.getJsfHelper().addInfoMessage("Succès", "L'article a été modifié avec succès");
+            this.articleModel.setArticleRead(this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(articleSave, this.articleModel.getArticleRead().getId(), null, null));
+            this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article a été modifié avec succès");
         }
 
     }
@@ -80,11 +80,11 @@ public class ArticleController extends CommonController implements Serializable 
      * @throws IOException
      */
     public void deleteArticle(Long id) throws IOException {
-        this.getArticleControllerApi().internalArticlesIdDelete(id, null, null);
+        this.getServiceLocator().getArticleControllerApi().internalArticlesIdDelete(id, null, null);
         final Flash flash = FacesContext.getCurrentInstance().getExternalContext().getFlash();
         flash.setKeepMessages(true);
-        this.getJsfHelper().addInfoMessage("Succès", "L'article à été supprimé avec succés");
-        this.getJsfHelper().redirect("index.xhtml?faces-redirect=true");
+        this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article à été supprimé avec succés");
+        this.getServiceLocator().getJsfHelper().redirect("index.xhtml?faces-redirect=true");
     }
 
     /**

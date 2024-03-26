@@ -1,5 +1,6 @@
 package com.ve.modsi.showcase.backoffice.dto;
 
+import java.io.Serializable;
 import java.util.Date;
 import java.util.Objects;
 
@@ -7,7 +8,9 @@ import java.util.Objects;
  *
  * @author alexis.guiberteau
  */
-public class FilterDto {
+public class FilterDto implements Serializable {
+
+    private static final long serialVersionUID = -4899800512882689782L;
 
     private Long categoryId;
 
