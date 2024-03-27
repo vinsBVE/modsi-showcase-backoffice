@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+                xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+                xmlns:p="http://primefaces.org/ui"
+                xmlns:h="http://xmlns.jcp.org/jsf/html"
+                template="/template.xhtml"
+                xmlns:c="http://xmlns.jcp.org/jsp/jstl/core"
+                xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+    <ui:param name="pageTitle" value="ADMIN ERROR"/>
+
+
+    <ui:define name="center">
+        <p:outputPanel styleClass="pl-5 pr-5 text-center">
+            <p:outputPanel>
+                <h:outputText value="Une erreur est survenue."/>
+            </p:outputPanel>
+            <p:outputPanel>
+                <p:link outcome="index" value="Accueil"/>
+            </p:outputPanel>
+        </p:outputPanel>
+    </ui:define>
+</ui:composition>
