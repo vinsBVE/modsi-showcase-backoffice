@@ -12,7 +12,9 @@ import java.io.IOException;
 import java.io.Serializable;
 import java.util.ArrayList;
 import org.apache.commons.lang3.math.NumberUtils;
+import org.joinfaces.viewscope.ViewScope;
 import org.springframework.context.annotation.Scope;
+import org.springframework.context.annotation.ScopedProxyMode;
 import org.springframework.stereotype.Controller;
 
 /**
@@ -21,7 +23,7 @@ import org.springframework.stereotype.Controller;
  * @author thibaud.bioulac
  */
 @Controller
-@Scope ("view")
+@Scope (scopeName = ViewScope.SCOPE_VIEW, proxyMode = ScopedProxyMode.TARGET_CLASS)
 public class IndexController extends CommonController implements Serializable {
 
     /**
