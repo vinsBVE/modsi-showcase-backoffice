@@ -23,11 +23,6 @@
         </dependency>
 
         <dependency>
-            <groupId>com.ve.sb.starter</groupId>
-            <artifactId>ve-session-persister-sb-starter</artifactId>
-        </dependency>
-
-        <dependency>
             <groupId>com.ve.modsi.showcase</groupId>
             <artifactId>modsi-showcase-rest</artifactId>
             <classifier>client-api</classifier>
