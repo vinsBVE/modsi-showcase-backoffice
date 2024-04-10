@@ -13,13 +13,13 @@
     <ui:define name="center">
         <p:outputPanel styleClass="pl-5 pr-5 text-center">
             <p:outputPanel>
-                <h:outputText value="La session a expirée."/>
+                <h:outputText value="#{msg['global.error.session.expired']}"/>
             </p:outputPanel>
             <p:outputPanel>
-                <h:outputText value="Rechargez la page ou cliquez sur le lien suivant :"/>
+                <h:outputText value="#{msg['global.error.reload.page']}"/>
             </p:outputPanel>
             <p:outputPanel>
-                <p:link outcome="index" value="Accueil"/>
+                <p:link outcome="index" value="#{msg['global.home']}"/>
             </p:outputPanel>
         </p:outputPanel>
     </ui:define>
