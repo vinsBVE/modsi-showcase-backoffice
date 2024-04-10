@@ -11,20 +11,6 @@ import org.springframework.web.jsf.FacesContextUtils;
  */
 public class CommonController {
 
-//    @Autowired
-//    private MessageSource messageSourceBundle;
-//    @Autowired
-//    private LocaleResolver localeResolver;
-//    public MessageSource getMessageBundle() {
-//        return messageSourceBundle;
-//    }
-//
-//    public void setMessageBundle(MessageSource messageBundle) {
-//        this.messageSourceBundle = messageBundle;
-//    }
-//    public LocaleResolver getLocaleResolver() {
-//        return localeResolver;
-//    }
     /**
      * Le ServiceLocator.
      *
