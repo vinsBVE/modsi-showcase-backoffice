@@ -12,7 +12,7 @@
     <parent>
         <groupId>com.ve.sb.parent</groupId>
         <artifactId>ve-web-pom-sb-parent</artifactId>
-        <version>2.8.0-feature-modsi-83379-m1-519-SNAPSHOT</version>
+        <version>2.9.0-feature-modsi-83379-m1-519-SNAPSHOT</version>
     </parent>
 
     <dependencies>
