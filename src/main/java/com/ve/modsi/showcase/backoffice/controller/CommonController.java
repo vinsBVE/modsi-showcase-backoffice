@@ -1,6 +1,7 @@
 package com.ve.modsi.showcase.backoffice.controller;
 
 import com.ve.modsi.showcase.backoffice.service.ServiceLocator;
+import com.ve.sb.starter.web.constant.WebConstants;
 import jakarta.faces.context.FacesContext;
 import org.springframework.web.jsf.FacesContextUtils;
 
@@ -17,7 +18,7 @@ public class CommonController {
      * @return ServiceLocator
      */
     protected ServiceLocator getServiceLocator() {
-        return (ServiceLocator) FacesContextUtils.getWebApplicationContext(FacesContext.getCurrentInstance()).getBean("serviceLocator");
+        return (ServiceLocator) FacesContextUtils.getWebApplicationContext(FacesContext.getCurrentInstance()).getBean(WebConstants.SERVICE_LOCATOR);
     }
 
 }

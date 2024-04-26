@@ -9,6 +9,7 @@ import com.ve.modsi.showcase.backoffice.service.ServiceLocator;
 import com.ve.modsi.showcase.rest.client.api.ArticleControllerApi;
 import com.ve.modsi.showcase.rest.client.api.CategoryControllerApi;
 import com.ve.modsi.showcase.rest.client.api.SubCategoryControllerApi;
+import com.ve.sb.starter.web.constant.WebConstants;
 import com.ve.sb.starter.web.helper.JsfHelper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -17,7 +18,7 @@ import org.springframework.stereotype.Service;
  *
  * @author thibaud.bioulac
  */
-@Service ("serviceLocator")
+@Service (WebConstants.SERVICE_LOCATOR)
 public class ServiceLocatorImpl implements ServiceLocator {
 
     @Autowired

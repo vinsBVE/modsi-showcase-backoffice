@@ -3,6 +3,7 @@ package com.ve.modsi.showcase.backoffice.dto;
 import com.ve.modsi.showcase.backoffice.service.ServiceLocator;
 import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
 import com.ve.modsi.showcase.rest.client.api.model.PageArticleRead;
+import com.ve.sb.starter.web.constant.WebConstants;
 import com.ve.sb.starter.web.enumeration.Order;
 import jakarta.faces.context.FacesContext;
 import java.util.ArrayList;
@@ -125,6 +126,6 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
      * @return ServiceLocator
      */
     protected ServiceLocator getServiceLocator() {
-        return (ServiceLocator) FacesContextUtils.getWebApplicationContext(FacesContext.getCurrentInstance()).getBean("serviceLocator");
+        return (ServiceLocator) FacesContextUtils.getWebApplicationContext(FacesContext.getCurrentInstance()).getBean(WebConstants.SERVICE_LOCATOR);
     }
 }
