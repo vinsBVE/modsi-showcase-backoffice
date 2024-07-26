@@ -50,6 +50,15 @@ public class ArticleController extends CommonController implements Serializable 
     }
 
     /**
+     * Construction dynamique du fil d'ariane en fonction s'il s'agit d'un ajout d'article ou bien d'une mise en joute
+     */
+    public void setBreadcrumb() {
+        FacesContext.getCurrentInstance().getExternalContext().getRequestMap().put("value", StringUtils.defaultIfBlank(
+                this.articleModel.getArticleRead().getTitle(), "modsi.sc.bo.breadcrumb.article.add"));
+        FacesContext.getCurrentInstance().getExternalContext().getRequestMap().put("outcome", "currentPage");
+    }
+
+    /**
      * Sauvegarde de l'article.
      */
     public void save() {
