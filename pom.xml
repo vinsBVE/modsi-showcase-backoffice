@@ -5,21 +5,21 @@
 
     <groupId>com.ve.modsi.showcase</groupId>
     <artifactId>modsi-showcase-backoffice</artifactId>
-    <version>1.0.0-feature-modsi-83379-m1-519-SNAPSHOT</version>
+    <version>1.0.0-feature-sso-cluster-SNAPSHOT</version>
     <packaging>jar</packaging>
     <name>modsi-showcase-backoffice</name>
 
     <parent>
         <groupId>com.ve.sb.parent</groupId>
         <artifactId>ve-web-pom-sb-parent</artifactId>
-        <version>2.11.0-feature-modsi-83379-m1-519-SNAPSHOT</version>
+        <version>2.11.0-feature-sso-cluster-SNAPSHOT</version>
     </parent>
 
     <dependencies>
         <dependency>
             <groupId>com.ve.starter</groupId>
             <artifactId>bo-layout-default-starter</artifactId>
-            <version>1.0.0-feature-modsi-83379-m1-519-SNAPSHOT</version>
+            <version>1.0.0-feature-sso-cluster-SNAPSHOT</version>
         </dependency>
 
         <dependency>
