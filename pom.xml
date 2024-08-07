@@ -29,13 +29,6 @@
             <version>1.0.0-feature-modsi-83379-m1-519-SNAPSHOT</version>
         </dependency>
 
-
-        <dependency>
-            <groupId>com.ve.sb.starter</groupId>
-            <artifactId>ve-mysql-repository-sb-starter</artifactId>
-            <optional>true</optional>
-        </dependency>
-
     </dependencies>
 
 </project>
