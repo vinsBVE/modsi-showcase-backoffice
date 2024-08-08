@@ -18,7 +18,7 @@ import org.springframework.security.config.annotation.web.configurers.AuthorizeH
 public class ModsiShowcaseBackofficeConfiguration {
 
     @Bean
-    public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorization() {
+    public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations() {
         return (authorize) -> authorize
                 .requestMatchers("/index.xhtml").hasAnyRole("token_role", "customer_role", "GS-Informatique")
                 .requestMatchers("/articleForm.xhtml").hasAnyRole("customer_role", "GS-Informatique");
