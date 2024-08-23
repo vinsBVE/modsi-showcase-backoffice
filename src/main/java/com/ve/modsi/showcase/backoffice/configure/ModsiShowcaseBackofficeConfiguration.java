@@ -15,9 +15,9 @@ import org.springframework.security.config.annotation.web.configurers.AuthorizeH
 public class ModsiShowcaseBackofficeConfiguration {
 
     /**
-     * Dans cette exemple seule les utilisateurs avec le role GS-Informatique pour ajouter ou modifier
+     * Dans cette exemple seuls les utilisateurs avec le role GS-Informatique peuvent ajouter ou modifier un article
      *
-     * @return
+     * @return {@link Customizer}
      */
     @Bean
     public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations() {
