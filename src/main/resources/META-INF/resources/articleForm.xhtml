@@ -11,12 +11,10 @@
     <ui:param name="pageTitle" value="#{msg['modsi.sc.bo.article.add.page.title']}" rendered="#{articleController.articleModel.articleRead.id ne null}" />
     <ui:param name="pageTitle" value="#{msg['modsi.sc.bo.article.update.page.title']}" rendered="#{articleController.articleModel.articleRead.id eq null}"/>
 
+
+
     <ui:define name="breadcrumb">
-        <f:metadata >
-            <f:viewParam name="value" value="modsi.sc.bo.breadcrumb.article.add" rendered="#{articleController.articleModel.articleRead.id eq null}" />
-            <f:viewParam name="value" value="modsi.sc.bo.breadcrumb.article.update" rendered="#{articleController.articleModel.articleRead.id ne null}"/>
-            <f:viewParam name="outcome" value="articleForm.xhtml" />
-        </f:metadata>
+        #{articleController.setBreadcrumb()}
     </ui:define>
     <ui:define name="center">
         <h:form id="article_form" styleClass="pl-5 pr-5">
@@ -62,10 +60,11 @@
                         <p:column>
                             <p:inputTextarea id="article_description" rows="10" maxlength="10000" required="true" requiredMessage="#{msg['global.error.empty']}"
                                              value="#{articleController.articleModel.articleRead.description}">
-                                <f:validateLength minimum="10" maximum="10000"/>
+                                <f:validateLength minimum="2" maximum="10000"/>
                                 <ui:remove><p:keyFilter mask="alphanum"/></ui:remove>
+                                <p:ajax event="change" update="article_description_msg" />
                             </p:inputTextarea>
-                            <p:message for="article_description" />
+                            <p:message for="article_description" id="article_description_msg" />
                         </p:column>
 
                         <ui:remove>Lien image</ui:remove>
@@ -107,7 +106,7 @@
                     </p:panelGrid>
 
                     <p:dialog id="article_image_pre_dialog" widgetVar="article_image_pre_dialog" showEffect="fade" closable="true" closeOnEscape="true"
-                              responsive="true" styleClass="w-4 text-center">
+                              responsive="true" styleClass="w-4 text-center" width="100">
                         <f:facet name="header">#{msg['modsi.sc.bo.article.form.dialog.image.header']}</f:facet>
                         <p:graphicImage id="article_image_pre_dialog_url" url="#{articleController.articleModel.articleRead.imageUrl}"
                                         rendered="#{not empty articleController.articleModel.articleRead.imageUrl}" styleClass="w-12" />
@@ -133,7 +132,8 @@
             </p:outputPanel>
         </h:form>
 
-        <p:dialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" closable="true" responsive="true" modal="true">
+        <p:dialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" closable="true" responsive="true" modal="true"
+                  width="50%">
             <f:facet name="header" >
                 <h:outputText value="#{msg['modsi.sc.bo.article.form.dialog.delete.header']}"/>
             </f:facet>
