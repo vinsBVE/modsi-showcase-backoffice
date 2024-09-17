@@ -21,7 +21,7 @@
                 <p:outputPanel styleClass="ui-input-icon-left col-9 ms:col-3 lg:col-4 xl:col-2">
                     <p:outputPanel styleClass="ui-input-icon-left">
                         <i class="fa fa-search"/>
-                        <p:inputText placeholder="#{msg['global.input.search.placeholder']}" value="#{indexController.indexModel.filter.searchTerms}" disabled="#{indexController.indexModel.filter eq null}">
+                        <p:inputText placeholder="#{msg['global_input_search_placeholder']}" value="#{indexController.indexModel.filter.searchTerms}" disabled="#{indexController.indexModel.filter eq null}">
                             <p:ajax event="change" partialSubmit="true" update="articles"/>
                         </p:inputText>
                     </p:outputPanel>
@@ -52,7 +52,7 @@
                 <p:outputLabel for="category" value="#{msg['modsi.sc.bo.index.form.filter.category']}" styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="col-9 ms:col-3 lg:col-4 xl:col-2">
                     <p:selectOneMenu id="category" value="#{indexController.indexModel.filter.categoryId}">
-                        <f:selectItem itemLabel="#{msg['global.input.selection.placeholder']}" itemValue="#{null}" />
+                        <f:selectItem itemLabel="#{msg['global_input_selection_placeholder']}" itemValue="#{null}" />
                         <f:selectItems var="category" value="#{indexController.indexModel.categories}" itemLabel="#{category.label}" itemValue="#{category.id}"/>
                         <p:ajax event="change" partialSubmit="true" update="articles sub_category_list" listener="#{indexController.loadSubCategories}"/>
                     </p:selectOneMenu>
@@ -61,7 +61,7 @@
                 <p:outputLabel for="sub_category_list" value="#{msg['modsi.sc.bo.index.form.filter.subcategory']}" styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="col-9 ms:col-3 lg:col-4 xl:col-3">
                     <p:selectOneMenu id="sub_category_list" value="#{indexController.indexModel.filter.subCategoryId}">
-                        <f:selectItem itemLabel="#{msg['global.input.selection.placeholder']}" itemValue="#{null}" />
+                        <f:selectItem itemLabel="#{msg['global_input_selection_placeholder']}" itemValue="#{null}" />
                         <f:selectItems var="subCategory" value="#{indexController.indexModel.subCategories}" itemLabel="#{subCategory.label}" itemValue="#{subCategory.id}"/>
                         <p:ajax event="change" partialSubmit="true" update="articles"/>
                     </p:selectOneMenu>
@@ -71,8 +71,8 @@
                 <p:outputPanel styleClass="col-9 ms:col-3 lg:col-3 xl:col-3">
                     <p:selectOneMenu value="#{indexController.indexModel.filter.active}" disabled="#{indexController.indexModel.filter eq null}">
                         <f:selectItem itemLabel="#{msg['modsi.sc.bo.index.form.filter.active.placeholder']}" itemValue="#{null}"/>
-                        <f:selectItem itemLabel="#{msg['global.label.yes']}" itemValue="true"/>
-                        <f:selectItem itemLabel="#{msg['global.label.no']}" itemValue="false"/>
+                        <f:selectItem itemLabel="#{msg['global_label_yes']}" itemValue="true"/>
+                        <f:selectItem itemLabel="#{msg['global_label_no']}" itemValue="false"/>
                         <p:ajax event="change" partialSubmit="true" update="articles"/>
                     </p:selectOneMenu>
                 </p:outputPanel>
@@ -120,13 +120,13 @@
 
                     <p:spacer styleClass="h-3rem" width="100%" />
 
-                    <p:commandButton value="#{msg['global.button.cancel']}"
+                    <p:commandButton value="#{msg['global_button_cancel']}"
                                      onclick="PF('delete_article_dialog').hide()"
                                      styleClass="ui-button-danger mr-2 mb-2" />
 
                     <p:spacer styleClass="w-2" />
 
-                    <p:commandButton value="#{msg['global.button.confirm']}"
+                    <p:commandButton value="#{msg['global_button_confirm']}"
                                      actionListener="#{indexController.deleteArticle()}"
                                      oncomplete="PF('delete_article_dialog').hide()"
                                      process="delete_article"

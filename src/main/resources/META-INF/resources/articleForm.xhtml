@@ -36,7 +36,7 @@
                         <ui:remove>Champ Titre</ui:remove>
                         <p:outputLabel id="article_title_label" for="article_title" value="#{msg['modsi.sc.bo.article.form.title']}"/>
                         <p:column>
-                            <p:inputText id="article_title" maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
+                            <p:inputText id="article_title" maxlength="100" required="true" requiredMessage="#{msg['global_error_empty']}"
                                          value="#{articleController.articleModel.articleRead.title}">
                                 <f:validateLength minimum="10" maximum="100"/>
                                 <ui:remove><p:keyFilter mask="alphanum"/></ui:remove>
@@ -47,7 +47,7 @@
                         <ui:remove>Champ Sous-titre</ui:remove>
                         <p:outputLabel id="article_subtitle_label" for="article_subtitle" value="#{msg['modsi.sc.bo.article.form.subtitle']} "/>
                         <p:column>
-                            <p:inputText id="article_subtitle" maxlength="100" required="true" requiredMessage="#{msg['global.error.empty']}"
+                            <p:inputText id="article_subtitle" maxlength="100" required="true" requiredMessage="#{msg['global_error_empty']}"
                                          value="#{articleController.articleModel.articleRead.subTitle}">
                                 <f:validateLength minimum="10" maximum="100"/>
                                 <ui:remove><p:keyFilter mask="alphanum"/></ui:remove>
@@ -58,7 +58,7 @@
                         <ui:remove>Description</ui:remove>
                         <p:outputLabel id="article_description_label" for="article_description" value="#{msg['modsi.sc.bo.article.form.description']} "/>
                         <p:column>
-                            <p:inputTextarea id="article_description" rows="10" maxlength="10000" required="true" requiredMessage="#{msg['global.error.empty']}"
+                            <p:inputTextarea id="article_description" rows="10" maxlength="10000" required="true" requiredMessage="#{msg['global_error_empty']}"
                                              value="#{articleController.articleModel.articleRead.description}">
                                 <f:validateLength minimum="2" maximum="10000"/>
                                 <ui:remove><p:keyFilter mask="alphanum"/></ui:remove>
@@ -71,7 +71,7 @@
                         <p:outputLabel id="article_image_href_label" for="article_href" value="#{msg['modsi.sc.bo.article.form.image.url']}"/>
                         <p:column id="article_image_href_panel">
                             <p:outputPanel id="article_href_panel" styleClass="#{not empty articleController.articleModel.articleRead.imageUrl ? 'w-8' : 'w-12'}">
-                                <p:inputText id="article_href" maxlength="100" required="true" styleClass="max-h-3rem"  requiredMessage="#{msg['global.error.empty']}"
+                                <p:inputText id="article_href" maxlength="100" required="true" styleClass="max-h-3rem"  requiredMessage="#{msg['global_error_empty']}"
                                              value="#{articleController.articleModel.articleRead.imageUrl}">
                                     <f:validateRegex pattern="http(s)?://([\w-]+\.)+[\w-]+(/[\w- ./?]*)?(.jpg|.png)+" />
                                     <p:ajax event="change" partialSubmit="true" update="article_form:article_href_panel article_form:article_image_pre_dialog article_form:article_image_pre"/>
@@ -84,7 +84,7 @@
                                                     styleClass="w-12 cursor-pointer" onclick="PF('article_image_pre_dialog').show()"/>
                                 </p:outputPanel>
                                 <p:outputPanel id="article_image_url_link" rendered="#{not empty articleController.articleModel.articleRead.imageUrl}">
-                                    <p:commandLink value ="#{msg['global.button.preview']}" onclick="PF('article_image_pre_dialog').show()"/>
+                                    <p:commandLink value ="#{msg['global_button_preview']}" onclick="PF('article_image_pre_dialog').show()"/>
                                 </p:outputPanel>
                             </p:outputPanel>
                         </p:column>
@@ -96,9 +96,9 @@
                         <ui:remove>Catégorie</ui:remove>
                         <p:outputLabel id="article_category_label" for="article_category" value="#{msg['modsi.sc.bo.article.form.subcategory']}"/>
                         <p:column>
-                            <p:cascadeSelect id="article_category" required="true" requiredMessage="#{msg['global.error.unselected']}"
+                            <p:cascadeSelect id="article_category" required="true" requiredMessage="#{msg['global_error_unselected']}"
                                              value="#{articleController.articleModel.subCategorySelection}"
-                                             placeholder="#{msg['global.input.selection.placeholder']}">
+                                             placeholder="#{msg['global_input_selection_placeholder']}">
                                 <f:selectItems value="#{articleController.articleModel.categories}"/>
                             </p:cascadeSelect>
                             <p:message for="article_category" />
@@ -115,14 +115,14 @@
 
                     <ui:remove>Bouton de soumission du formulaire</ui:remove>
                     <p:outputPanel styleClass="col-12 text-center">
-                        <p:commandButton value="#{msg['global.button.delete']}"
+                        <p:commandButton value="#{msg['global_button_delete']}"
                                          rendered="#{articleController.articleModel.articleRead.id ne null}"
                                          oncomplete="PF('delete_article_dialog').show()"
                                          icon="fa fa-trash"
                                          styleClass="ui-button-danger mr-2 mb-2" />
 
                         <p:spacer styleClass="w-2" />
-                        <p:commandButton  value="#{articleController.articleModel.articleRead.id ne null?msg['global.button.save']:msg['global.button.add']}"
+                        <p:commandButton  value="#{articleController.articleModel.articleRead.id ne null?msg['global_button_save']:msg['global_button_add']}"
                                           actionListener="#{articleController.save}"
                                           update="article_form:article"
                                           icon="fa fa-save"
@@ -145,13 +145,13 @@
 
                     <p:spacer styleClass="h-3rem" width="100%" />
 
-                    <p:commandButton value="#{msg['global.button.cancel']}"
+                    <p:commandButton value="#{msg['global_button_cancel']}"
                                      onclick="PF('delete_article_dialog').hide()"
                                      styleClass="ui-button-danger mr-2 mb-2" />
 
                     <p:spacer styleClass="w-2" />
 
-                    <p:commandButton value="#{msg['global.button.confirm']}"
+                    <p:commandButton value="#{msg['global_button_confirm']}"
                                      actionListener="#{articleController.deleteArticle(articleController.articleModel.articleRead.id)}"
                                      oncomplete="PF('delete_article_dialog').hide()"
                                      process="delete_article"
