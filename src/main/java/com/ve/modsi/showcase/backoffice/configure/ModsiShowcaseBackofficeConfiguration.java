@@ -29,18 +29,22 @@ public class ModsiShowcaseBackofficeConfiguration {
     @Bean
     public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations() {
         return (authorize) -> authorize
-                .requestMatchers("/index.xhtml").hasAnyRole("customer", "GS-Informatique")
+                .requestMatchers("/index.xhtml").hasAnyRole("customer", "GS-Informatique", "distributor")
                 .requestMatchers("/articleForm.xhtml").hasAnyRole("GS-Informatique");
     }
 
     @Bean
     @Profile ("inmemoryauthentication")
     public UserDetailsService userDetailsService() {
-        VeUserDetails customer = VeUser.veUserBuilder().username("customer").password(passwordEncoder().encode("customer")).roles("customer")
-                .organizationId(46l).build();
-        VeUserDetails admin = VeUser.veUserBuilder().username("admin").password(passwordEncoder().encode("admin")).roles("GS-Informatique")
-                .build();
-        return new VeInMemoryUserDetailsManager(customer, admin);
+        VeUserDetails customer = VeUser.veUserBuilder().username("customer").password(passwordEncoder().encode("customer"))
+                .roles("customer").organizationId(46l).build();
+
+        VeUserDetails admin = VeUser.veUserBuilder().username("admin").password(passwordEncoder().encode("admin"))
+                .roles("GS-Informatique", "internal").build();
+
+        VeUserDetails distributor = VeUser.veUserBuilder().username("distributor").password(passwordEncoder().encode("distributor"))
+                .roles("distributor").organizationId(3796190L).build();
+        return new VeInMemoryUserDetailsManager(customer, admin, distributor);
 
     }
 
