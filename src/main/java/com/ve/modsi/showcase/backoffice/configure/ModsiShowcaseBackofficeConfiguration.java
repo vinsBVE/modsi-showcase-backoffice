@@ -29,7 +29,7 @@ public class ModsiShowcaseBackofficeConfiguration {
     @Bean
     public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations() {
         return (authorize) -> authorize
-                .requestMatchers("/index.xhtml").hasAnyRole("customer", "GS-Informatique", "distributor")
+                .requestMatchers("/index.xhtml").hasAnyRole("customer", "GS-Informatique", "distributor", "internal")
                 .requestMatchers("/articleForm.xhtml").hasAnyRole("GS-Informatique");
     }
 
