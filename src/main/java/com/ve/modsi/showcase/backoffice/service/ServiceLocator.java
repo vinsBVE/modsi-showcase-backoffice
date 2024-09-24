@@ -4,6 +4,7 @@ import com.ve.modsi.showcase.rest.client.api.ArticleControllerApi;
 import com.ve.modsi.showcase.rest.client.api.CategoryControllerApi;
 import com.ve.modsi.showcase.rest.client.api.SubCategoryControllerApi;
 import com.ve.sb.starter.web.helper.JsfHelper;
+import org.springframework.web.client.RestTemplate;
 
 /**
  *
@@ -20,4 +21,7 @@ public interface ServiceLocator {
     ArticleControllerApi getArticleControllerApi();
 
     JsfHelper getJsfHelper();
+
+    RestTemplate getRestTemplate();
+
 }

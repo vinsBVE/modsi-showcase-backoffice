@@ -9,6 +9,7 @@ import com.ve.sb.starter.web.constant.WebConstants;
 import com.ve.sb.starter.web.helper.JsfHelper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
 
 /**
  *
@@ -31,6 +32,9 @@ public class ServiceLocatorImpl implements ServiceLocator {
 
     @Autowired
     private JsfHelper jsfHelper;
+
+    @Autowired
+    private RestTemplate restTemplate;
 
     @Override
     public CategoryService getCategoryService() {
@@ -55,6 +59,11 @@ public class ServiceLocatorImpl implements ServiceLocator {
     @Override
     public JsfHelper getJsfHelper() {
         return this.jsfHelper;
+    }
+
+    @Override
+    public RestTemplate getRestTemplate() {
+        return this.restTemplate;
     }
 
 }

@@ -1,16 +1,18 @@
 package com.ve.modsi.showcase.backoffice.validator;
 
+import com.ve.modsi.showcase.backoffice.service.ServiceLocator;
+import com.ve.sb.starter.web.constant.WebConstants;
 import jakarta.faces.application.FacesMessage;
 import jakarta.faces.component.UIComponent;
 import jakarta.faces.context.FacesContext;
 import jakarta.faces.validator.FacesValidator;
 import jakarta.faces.validator.Validator;
 import jakarta.faces.validator.ValidatorException;
-import java.io.IOException;
-import java.net.HttpURLConnection;
-import java.net.URL;
 import org.apache.commons.lang3.StringUtils;
-import org.springframework.http.HttpStatus;
+import org.springframework.http.HttpEntity;
+import org.springframework.http.HttpMethod;
+import org.springframework.web.client.RestClientException;
+import org.springframework.web.jsf.FacesContextUtils;
 
 /**
  *
@@ -22,20 +24,13 @@ public class URLValidator implements Validator {
     @Override
     public void validate(FacesContext context, UIComponent component, Object value) throws ValidatorException {
         if (StringUtils.isNotBlank((String) value)) {
-            boolean isUrlOk = Boolean.FALSE;
-            HttpURLConnection connection = null;
             try {
-                URL url = new URL(value.toString());
-                connection = (HttpURLConnection) url.openConnection();
-                isUrlOk = HttpStatus.OK == HttpStatus.resolve(connection.getResponseCode());
-            } catch (IOException e) {
-
-            } finally {
-                if (connection != null) {
-                    connection.disconnect();
+                if (!((ServiceLocator) FacesContextUtils.getWebApplicationContext(FacesContext.getCurrentInstance())
+                      .getBean(WebConstants.SERVICE_LOCATOR)).getRestTemplate()
+                        .exchange((String) value, HttpMethod.GET, HttpEntity.EMPTY, String.class).getStatusCode().is2xxSuccessful()) {
+                    throw new ValidatorException(new FacesMessage(FacesMessage.SEVERITY_ERROR, "Erreur", "Url invalide"));
                 }
-            }
-            if (!isUrlOk) {
+            } catch (RestClientException clientException) {
                 throw new ValidatorException(new FacesMessage(FacesMessage.SEVERITY_ERROR, "Erreur", "Url invalide"));
             }
         }
