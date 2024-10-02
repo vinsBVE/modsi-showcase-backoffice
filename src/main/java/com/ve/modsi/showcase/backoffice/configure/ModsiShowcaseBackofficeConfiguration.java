@@ -1,6 +1,6 @@
 package com.ve.modsi.showcase.backoffice.configure;
 
-import com.ve.sb.starter.security.service.impl.AuthBackofficeInternalAuthorizationManager;
+import com.ve.sb.starter.security.authrization.AuthBackofficeInternalAuthorizationManager;
 import com.ve.sb.starter.security.userdetails.VeInMemoryUserDetailsManager;
 import com.ve.sb.starter.security.userdetails.VeUser;
 import com.ve.sb.starter.security.userdetails.VeUserDetails;
