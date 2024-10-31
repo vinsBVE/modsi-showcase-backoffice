@@ -1,6 +1,7 @@
 package com.ve.modsi.showcase.backoffice.configure;
 
-import com.ve.sb.starter.security.authrization.AuthBackofficeInternalAuthorizationManager;
+import com.ve.sb.starter.security.authorization.AuthBackofficeAuthorizationManager;
+import com.ve.sb.starter.security.helper.UserContextHelper;
 import com.ve.sb.starter.security.userdetails.VeInMemoryUserDetailsManager;
 import com.ve.sb.starter.security.userdetails.VeUser;
 import com.ve.sb.starter.security.userdetails.VeUserDetails;
@@ -28,12 +29,11 @@ public class ModsiShowcaseBackofficeConfiguration {
      * @return {@link Customizer}
      */
     @Bean
-    public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations() {
+    public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations(UserContextHelper userContextHelper) {
         return (authorize) -> authorize
                 .requestMatchers("/denied.xhtml").authenticated()
-                .requestMatchers("/*.xhtml").access(new AuthBackofficeInternalAuthorizationManager())
-                .requestMatchers("/index.xhtml").hasAnyRole("customer", "GS-Informatique", "distributor", "internal")
-                .requestMatchers("/articleForm.xhtml").hasAnyRole("GS-Informatique");
+                .requestMatchers("/*.xhtml").access(new AuthBackofficeAuthorizationManager(userContextHelper));
+
     }
 
     @Bean
