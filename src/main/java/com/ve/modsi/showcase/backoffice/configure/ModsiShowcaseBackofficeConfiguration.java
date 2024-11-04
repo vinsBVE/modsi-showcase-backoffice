@@ -1,10 +1,16 @@
 package com.ve.modsi.showcase.backoffice.configure;
 
+import com.ve.sb.starter.common.context.enumeration.Site;
+import com.ve.sb.starter.common.enumeration.OrganizationType;
 import com.ve.sb.starter.security.authorization.AuthBackofficeAuthorizationManager;
+import com.ve.sb.starter.security.dto.Organization;
 import com.ve.sb.starter.security.helper.UserContextHelper;
 import com.ve.sb.starter.security.userdetails.VeInMemoryUserDetailsManager;
 import com.ve.sb.starter.security.userdetails.VeUser;
 import com.ve.sb.starter.security.userdetails.VeUserDetails;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Locale;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Profile;
@@ -31,7 +37,6 @@ public class ModsiShowcaseBackofficeConfiguration {
     @Bean
     public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations(UserContextHelper userContextHelper) {
         return (authorize) -> authorize
-                .requestMatchers("/denied.xhtml").authenticated()
                 .requestMatchers("/*.xhtml").access(new AuthBackofficeAuthorizationManager(userContextHelper));
 
     }
@@ -39,15 +44,16 @@ public class ModsiShowcaseBackofficeConfiguration {
     @Bean
     @Profile ("inmemoryauthentication")
     public UserDetailsService userDetailsService() {
+        List<Organization> cOrganizations = Arrays.asList(
+                new Organization(Site.DI, 46l, OrganizationType.CUSTOMER, ""),
+                new Organization(Site.ME, 67419l, OrganizationType.CUSTOMER, ""),
+                new Organization(Site.VE, 46l, OrganizationType.COM_AGENCY, ""),
+                new Organization(Site.VE, 3796190l, OrganizationType.DISTRIBUTOR, ""));
+
         VeUserDetails customer = VeUser.veUserBuilder().username("customer").password(passwordEncoder().encode("customer"))
-                .roles("customer").organizationId(46l).build();
+                .locale(Locale.ENGLISH).organizations(cOrganizations).build();
 
-        VeUserDetails admin = VeUser.veUserBuilder().username("admin").password(passwordEncoder().encode("admin"))
-                .roles("GS-Informatique", "internal").build();
-
-        VeUserDetails distributor = VeUser.veUserBuilder().username("distributor").password(passwordEncoder().encode("distributor"))
-                .roles("distributor").organizationId(3796190L).build();
-        return new VeInMemoryUserDetailsManager(customer, admin, distributor);
+        return new VeInMemoryUserDetailsManager(customer);
 
     }
 
