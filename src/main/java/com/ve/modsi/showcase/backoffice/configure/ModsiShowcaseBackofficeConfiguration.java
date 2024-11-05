@@ -44,16 +44,19 @@ public class ModsiShowcaseBackofficeConfiguration {
     @Bean
     @Profile ("inmemoryauthentication")
     public UserDetailsService userDetailsService() {
-        List<Organization> cOrganizations = Arrays.asList(
+        List<Organization> organizations = Arrays.asList(
                 new Organization(Site.DI, 46l, OrganizationType.CUSTOMER, ""),
                 new Organization(Site.ME, 67419l, OrganizationType.CUSTOMER, ""),
                 new Organization(Site.VE, 46l, OrganizationType.COM_AGENCY, ""),
                 new Organization(Site.VE, 3796190l, OrganizationType.DISTRIBUTOR, ""));
 
         VeUserDetails customer = VeUser.veUserBuilder().username("customer").password(passwordEncoder().encode("customer"))
-                .locale(Locale.ENGLISH).organizations(cOrganizations).build();
+                .locale(Locale.ENGLISH).organizations(organizations).build();
 
-        return new VeInMemoryUserDetailsManager(customer);
+        VeUserDetails admin = VeUser.veUserBuilder().username("admin").password(passwordEncoder().encode("admin"))
+                .roles("internal").build();
+
+        return new VeInMemoryUserDetailsManager(customer, admin);
 
     }
 
