@@ -1,68 +1,61 @@
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_home', 1, 'En', 'En - Accueil', now(), now(), 'Aleksi'),
-('global_home', 2, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 4, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 6, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 7, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 1, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 2, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 4, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 6, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 7, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 1, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 2, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 4, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 6, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 7, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 1, 'It', 'It - Accueil', now(), now(), 'Aleksi'),
-('global_home', 2, 'It', 'It - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'It', 'It - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 4, 'It', 'It - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'It', 'It - Accueil', now(), now(), 'Aleksi'),
-('global_home', 6, 'It', 'It - Accueil', now(), now(), 'Aleksi'),
-('global_home', 7, 'It', 'It - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 1, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 2, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 4, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'De', 'De - Accueil', now(), now(), 'Aleksi'),
-('global_home', 6, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 7, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 1, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 2, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 4, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'),
-('global_home', 6, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 7, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 1, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 2, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'),
-('global_home', 4, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 6, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 7, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 1, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 2, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 4, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 6, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 7, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 1, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 2, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 3, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 4, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 5, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 6, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_home', 7, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES('global_home', 1, 'En', 'Home page', NOW(), NOW(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 1, 'Fr', 'Accueil', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 1, 'Es', 'Principal', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 1, 'It', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 1, 'De', 'Startseite', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 1, 'Zh', '主页', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 1, 'Ja', 'トップページ', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 1, 'Ru', 'Домашняя страница', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 1, 'Pt', 'Página inicial', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'En', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'Fr', 'Accueil', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'Es', 'Principal', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'It', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'De', 'Startseite', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'Zh', '主页', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'Ja', 'トップページ', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'Ru', 'Домашняя страница', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 2, 'Pt', 'Página inicial', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'En', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'Fr', 'Accueil', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'Es', 'Principal', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'It', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'De', 'Startseite', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'Zh', '主页', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'Ja', 'トップページ', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'Ru', 'Домашняя страница', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 3, 'Pt', 'Página inicial', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'En', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'Fr', 'Accueil', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'Es', 'Principal', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'It', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'De', 'Startseite', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'Zh', '主页', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'Ja', 'トップページ', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'Ru', 'Домашняя страница', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 4, 'Pt', 'Página inicial', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 5, 'Ja', '', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 5, 'Pt', 'Página inicial', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'En', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'Fr', 'Accueil', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'Es', 'Principal', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'It', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'De', 'Startseite', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'Zh', '主页', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'Ja', 'トップページ', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'Ru', 'Домашняя страница', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 6, 'Pt', 'Página inicial', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'En', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'Fr', 'Accueil', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'Es', 'Principal', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'It', 'Home page', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'De', 'Startseite', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'Zh', '主页', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'Ja', 'トップページ', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'Ru', 'Домашняя страница', '', NULL, NOW(), NOW());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, `value`, authorId, comment, creationDate, lastModDate) VALUES('global_home', 7, 'Pt', 'Página inicial', '', NULL, NOW(), NOW());
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_occurred', 1, 'En', 'En - Une erreur est survenue.', now(), now(), 'Aleksi'),
 ('global_error_occurred', 2, 'En', 'En - Une erreur est survenue.', now(), now(), 'Aleksi'), 
 ('global_error_occurred', 3, 'En', 'En - Une erreur est survenue.', now(), now(), 'Aleksi'), 
@@ -126,7 +119,7 @@ VALUES('global_error_occurred', 1, 'En', 'En - Une erreur est survenue.', now(),
 ('global_error_occurred', 5, 'Ru', 'Ru - Une erreur est survenue.', now(), now(), 'Aleksi'), 
 ('global_error_occurred', 6, 'Ru', 'Ru - Une erreur est survenue.', now(), now(), 'Aleksi'), 
 ('global_error_occurred', 7, 'Ru', 'Ru - Une erreur est survenue.', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_severity_info', 1, 'En', 'En - Info', now(), now(), 'Aleksi'),
 ('global_severity_info', 2, 'En', 'En - Info', now(), now(), 'Aleksi'), 
 ('global_severity_info', 3, 'En', 'En - Info', now(), now(), 'Aleksi'), 
@@ -190,7 +183,7 @@ VALUES('global_severity_info', 1, 'En', 'En - Info', now(), now(), 'Aleksi'),
 ('global_severity_info', 5, 'Ru', 'Ru - Info', now(), now(), 'Aleksi'), 
 ('global_severity_info', 6, 'Ru', 'Ru - Info', now(), now(), 'Aleksi'), 
 ('global_severity_info', 7, 'Ru', 'Ru - Info', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_severity_success', 1, 'En', 'En - Succès', now(), now(), 'Aleksi'),
 ('global_severity_success', 2, 'En', 'En - Succès', now(), now(), 'Aleksi'), 
 ('global_severity_success', 3, 'En', 'En - Succès', now(), now(), 'Aleksi'), 
@@ -254,7 +247,7 @@ VALUES('global_severity_success', 1, 'En', 'En - Succès', now(), now(), 'Aleksi
 ('global_severity_success', 5, 'Ru', 'Ru - Succès', now(), now(), 'Aleksi'), 
 ('global_severity_success', 6, 'Ru', 'Ru - Succès', now(), now(), 'Aleksi'), 
 ('global_severity_success', 7, 'Ru', 'Ru - Succès', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_session_consistency', 1, 'En', 'En - Votre session a rencontrée un problème. Supprimez vos cookies et recharchez la page.', now(), now(), 'Aleksi'),
 ('global_error_session_consistency', 2, 'En', 'En - Votre session a rencontrée un problème. Supprimez vos cookies et recharchez la page.', now(), now(), 'Aleksi'), 
 ('global_error_session_consistency', 3, 'En', 'En - Votre session a rencontrée un problème. Supprimez vos cookies et recharchez la page.', now(), now(), 'Aleksi'), 
@@ -318,7 +311,7 @@ VALUES('global_error_session_consistency', 1, 'En', 'En - Votre session a rencon
 ('global_error_session_consistency', 5, 'Ru', 'Ru - Votre session a rencontrée un problème. Supprimez vos cookies et recharchez la page.', now(), now(), 'Aleksi'), 
 ('global_error_session_consistency', 6, 'Ru', 'Ru - Votre session a rencontrée un problème. Supprimez vos cookies et recharchez la page.', now(), now(), 'Aleksi'), 
 ('global_error_session_consistency', 7, 'Ru', 'Ru - Votre session a rencontrée un problème. Supprimez vos cookies et recharchez la page.', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_session_expired', 1, 'En', 'En - La session a expirée.', now(), now(), 'Aleksi'),
 ('global_error_session_expired', 2, 'En', 'En - La session a expirée.', now(), now(), 'Aleksi'), 
 ('global_error_session_expired', 3, 'En', 'En - La session a expirée.', now(), now(), 'Aleksi'), 
@@ -382,7 +375,7 @@ VALUES('global_error_session_expired', 1, 'En', 'En - La session a expirée.', n
 ('global_error_session_expired', 5, 'Ru', 'Ru - La session a expirée.', now(), now(), 'Aleksi'), 
 ('global_error_session_expired', 6, 'Ru', 'Ru - La session a expirée.', now(), now(), 'Aleksi'), 
 ('global_error_session_expired', 7, 'Ru', 'Ru - La session a expirée.', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_reload_page', 1, 'En', 'En - Rechargez la page ou cliquez sur le lien suivant', now(), now(), 'Aleksi'),
 ('global_error_reload_page', 2, 'En', 'En - Rechargez la page ou cliquez sur le lien suivant', now(), now(), 'Aleksi'), 
 ('global_error_reload_page', 3, 'En', 'En - Rechargez la page ou cliquez sur le lien suivant', now(), now(), 'Aleksi'), 
@@ -446,7 +439,7 @@ VALUES('global_error_reload_page', 1, 'En', 'En - Rechargez la page ou cliquez s
 ('global_error_reload_page', 5, 'Ru', 'Ru - Rechargez la page ou cliquez sur le lien suivant', now(), now(), 'Aleksi'), 
 ('global_error_reload_page', 6, 'Ru', 'Ru - Rechargez la page ou cliquez sur le lien suivant', now(), now(), 'Aleksi'), 
 ('global_error_reload_page', 7, 'Ru', 'Ru - Rechargez la page ou cliquez sur le lien suivant', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_unique', 1, 'En', 'En - Impossible de créer deux fois une même entité.', now(), now(), 'Aleksi'),
 ('global_error_unique', 2, 'En', 'En - Impossible de créer deux fois une même entité.', now(), now(), 'Aleksi'), 
 ('global_error_unique', 3, 'En', 'En - Impossible de créer deux fois une même entité.', now(), now(), 'Aleksi'), 
@@ -510,7 +503,7 @@ VALUES('global_error_unique', 1, 'En', 'En - Impossible de créer deux fois une 
 ('global_error_unique', 5, 'Ru', 'Ru - Impossible de créer deux fois une même entité.', now(), now(), 'Aleksi'), 
 ('global_error_unique', 6, 'Ru', 'Ru - Impossible de créer deux fois une même entité.', now(), now(), 'Aleksi'), 
 ('global_error_unique', 7, 'Ru', 'Ru - Impossible de créer deux fois une même entité.', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_empty', 1, 'En', 'En - Le champ ne peut pas être vide.', now(), now(), 'Aleksi'),
 ('global_error_empty', 2, 'En', 'En - Le champ ne peut pas être vide.', now(), now(), 'Aleksi'), 
 ('global_error_empty', 3, 'En', 'En - Le champ ne peut pas être vide.', now(), now(), 'Aleksi'), 
@@ -574,7 +567,7 @@ VALUES('global_error_empty', 1, 'En', 'En - Le champ ne peut pas être vide.', n
 ('global_error_empty', 5, 'Ru', 'Ru - Le champ ne peut pas être vide.', now(), now(), 'Aleksi'), 
 ('global_error_empty', 6, 'Ru', 'Ru - Le champ ne peut pas être vide.', now(), now(), 'Aleksi'), 
 ('global_error_empty', 7, 'Ru', 'Ru - Le champ ne peut pas être vide.', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_size', 1, 'En', 'En - Le champ doit contenir entre {2} et {1} caractères.', now(), now(), 'Aleksi'),
 ('global_error_size', 2, 'En', 'En - Le champ doit contenir entre {2} et {1} caractères.', now(), now(), 'Aleksi'), 
 ('global_error_size', 3, 'En', 'En - Le champ doit contenir entre {2} et {1} caractères.', now(), now(), 'Aleksi'), 
@@ -638,7 +631,7 @@ VALUES('global_error_size', 1, 'En', 'En - Le champ doit contenir entre {2} et {
 ('global_error_size', 5, 'Ru', 'Ru - Le champ doit contenir entre {2} et {1} caractères.', now(), now(), 'Aleksi'), 
 ('global_error_size', 6, 'Ru', 'Ru - Le champ doit contenir entre {2} et {1} caractères.', now(), now(), 'Aleksi'), 
 ('global_error_size', 7, 'Ru', 'Ru - Le champ doit contenir entre {2} et {1} caractères.', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_unselected', 1, 'En', 'En - Une sélection doit être effectuée.', now(), now(), 'Aleksi'),
 ('global_error_unselected', 2, 'En', 'En - Une sélection doit être effectuée.', now(), now(), 'Aleksi'), 
 ('global_error_unselected', 3, 'En', 'En - Une sélection doit être effectuée.', now(), now(), 'Aleksi'), 
@@ -702,7 +695,7 @@ VALUES('global_error_unselected', 1, 'En', 'En - Une sélection doit être effec
 ('global_error_unselected', 5, 'Ru', 'Ru - Une sélection doit être effectuée.', now(), now(), 'Aleksi'), 
 ('global_error_unselected', 6, 'Ru', 'Ru - Une sélection doit être effectuée.', now(), now(), 'Aleksi'), 
 ('global_error_unselected', 7, 'Ru', 'Ru - Une sélection doit être effectuée.', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_severity_error', 1, 'En', 'En - Erreur', now(), now(), 'Aleksi'),
 ('global_severity_error', 2, 'En', 'En - Erreur', now(), now(), 'Aleksi'), 
 ('global_severity_error', 3, 'En', 'En - Erreur', now(), now(), 'Aleksi'), 
@@ -766,7 +759,7 @@ VALUES('global_severity_error', 1, 'En', 'En - Erreur', now(), now(), 'Aleksi'),
 ('global_severity_error', 5, 'Ru', 'Ru - Erreur', now(), now(), 'Aleksi'), 
 ('global_severity_error', 6, 'Ru', 'Ru - Erreur', now(), now(), 'Aleksi'), 
 ('global_severity_error', 7, 'Ru', 'Ru - Erreur', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_error_technical_issue', 1, 'En', 'En - {0} - Erreur technique', now(), now(), 'Aleksi'),
 ('global_error_technical_issue', 2, 'En', 'En - {0} - Erreur technique', now(), now(), 'Aleksi'), 
 ('global_error_technical_issue', 3, 'En', 'En - {0} - Erreur technique', now(), now(), 'Aleksi'), 
@@ -830,135 +823,80 @@ VALUES('global_error_technical_issue', 1, 'En', 'En - {0} - Erreur technique', n
 ('global_error_technical_issue', 5, 'Ru', 'Ru - {0} - Erreur technique', now(), now(), 'Aleksi'), 
 ('global_error_technical_issue', 6, 'Ru', 'Ru - {0} - Erreur technique', now(), now(), 'Aleksi'), 
 ('global_error_technical_issue', 7, 'Ru', 'Ru - {0} - Erreur technique', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_logout', 1, 'En', 'En - Se déconnecter', now(), now(), 'Aleksi'),
-('global_logout', 2, 'En', 'En - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'En', 'En - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 4, 'En', 'En - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'En', 'En - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 6, 'En', 'En - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 7, 'En', 'En - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 1, 'Fr', 'Fr - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 2, 'Fr', 'Fr - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'Fr', 'Fr - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 4, 'Fr', 'Fr - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'Fr', 'Fr - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 6, 'Fr', 'Fr - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 7, 'Fr', 'Fr - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 1, 'Es', 'Es - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 2, 'Es', 'Es - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'Es', 'Es - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 4, 'Es', 'Es - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'Es', 'Es - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 6, 'Es', 'Es - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 7, 'Es', 'Es - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 1, 'It', 'It - Se déconnecter', now(), now(), 'Aleksi'),
-('global_logout', 2, 'It', 'It - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'It', 'It - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 4, 'It', 'It - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'It', 'It - Se déconnecter', now(), now(), 'Aleksi'),
-('global_logout', 6, 'It', 'It - Se déconnecter', now(), now(), 'Aleksi'),
-('global_logout', 7, 'It', 'It - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 1, 'De', 'De - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 2, 'De', 'De - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'De', 'De - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 4, 'De', 'De - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'De', 'De - Se déconnecter', now(), now(), 'Aleksi'),
-('global_logout', 6, 'De', 'De - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 7, 'De', 'De - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 1, 'Zh', 'Zh - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 2, 'Zh', 'Zh - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'Zh', 'Zh - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 4, 'Zh', 'Zh - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'Zh', 'Zh - Se déconnecter', now(), now(), 'Aleksi'),
-('global_logout', 6, 'Zh', 'Zh - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 7, 'Zh', 'Zh - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 1, 'Ja', 'Ja - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 2, 'Ja', 'Ja - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'Ja', 'Ja - Se déconnecter', now(), now(), 'Aleksi'),
-('global_logout', 4, 'Ja', 'Ja - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'Ja', 'Ja - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 6, 'Ja', 'Ja - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 7, 'Ja', 'Ja - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 1, 'Pt', 'Pt - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 2, 'Pt', 'Pt - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'Pt', 'Pt - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 4, 'Pt', 'Pt - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'Pt', 'Pt - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 6, 'Pt', 'Pt - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 7, 'Pt', 'Pt - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 1, 'Ru', 'Ru - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 2, 'Ru', 'Ru - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 3, 'Ru', 'Ru - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 4, 'Ru', 'Ru - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 5, 'Ru', 'Ru - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 6, 'Ru', 'Ru - Se déconnecter', now(), now(), 'Aleksi'), 
-('global_logout', 7, 'Ru', 'Ru - Se déconnecter', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_contact_me', 1, 'En', 'En - Contactez-moi', now(), now(), 'Aleksi'),
-('global_contact_me', 2, 'En', 'En - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'En', 'En - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 4, 'En', 'En - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'En', 'En - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 6, 'En', 'En - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 7, 'En', 'En - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 1, 'Fr', 'Fr - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 2, 'Fr', 'Fr - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'Fr', 'Fr - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 4, 'Fr', 'Fr - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'Fr', 'Fr - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 6, 'Fr', 'Fr - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 7, 'Fr', 'Fr - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 1, 'Es', 'Es - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 2, 'Es', 'Es - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'Es', 'Es - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 4, 'Es', 'Es - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'Es', 'Es - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 6, 'Es', 'Es - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 7, 'Es', 'Es - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 1, 'It', 'It - Contactez-moi', now(), now(), 'Aleksi'),
-('global_contact_me', 2, 'It', 'It - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'It', 'It - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 4, 'It', 'It - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'It', 'It - Contactez-moi', now(), now(), 'Aleksi'),
-('global_contact_me', 6, 'It', 'It - Contactez-moi', now(), now(), 'Aleksi'),
-('global_contact_me', 7, 'It', 'It - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 1, 'De', 'De - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 2, 'De', 'De - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'De', 'De - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 4, 'De', 'De - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'De', 'De - Contactez-moi', now(), now(), 'Aleksi'),
-('global_contact_me', 6, 'De', 'De - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 7, 'De', 'De - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 1, 'Zh', 'Zh - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 2, 'Zh', 'Zh - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'Zh', 'Zh - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 4, 'Zh', 'Zh - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'Zh', 'Zh - Contactez-moi', now(), now(), 'Aleksi'),
-('global_contact_me', 6, 'Zh', 'Zh - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 7, 'Zh', 'Zh - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 1, 'Ja', 'Ja - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 2, 'Ja', 'Ja - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'Ja', 'Ja - Contactez-moi', now(), now(), 'Aleksi'),
-('global_contact_me', 4, 'Ja', 'Ja - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'Ja', 'Ja - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 6, 'Ja', 'Ja - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 7, 'Ja', 'Ja - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 1, 'Pt', 'Pt - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 2, 'Pt', 'Pt - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'Pt', 'Pt - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 4, 'Pt', 'Pt - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'Pt', 'Pt - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 6, 'Pt', 'Pt - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 7, 'Pt', 'Pt - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 1, 'Ru', 'Ru - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 2, 'Ru', 'Ru - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 3, 'Ru', 'Ru - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 4, 'Ru', 'Ru - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 5, 'Ru', 'Ru - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 6, 'Ru', 'Ru - Contactez-moi', now(), now(), 'Aleksi'), 
-('global_contact_me', 7, 'Ru', 'Ru - Contactez-moi', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 1, 'En', 'Disconnect', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 1, 'Fr', 'Déconnexion', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 1, 'Es', 'Cerrar sesión', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 1, 'It', 'Chiudi sessione', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 1, 'De', 'Abmelden', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 2, 'En', 'Disconnect', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 2, 'Fr', 'Déconnexion', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 2, 'Es', 'Cerrar sesión', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 2, 'It', 'Chiudi sessione', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 2, 'De', 'Abmelden', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 3, 'En', 'Disconnect', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 3, 'Fr', 'Déconnexion', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 3, 'Es', 'Cerrar sesión', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 3, 'It', 'Chiudi sessione', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 3, 'De', 'Abmelden', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 4, 'En', 'Disconnect', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 4, 'Fr', 'Déconnexion', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 4, 'Es', 'Cerrar sesión', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 4, 'It', 'Chiudi sessione', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 4, 'De', 'Abmelden', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 5, 'En', 'Disconnect', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 5, 'Fr', 'Déconnexion', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 5, 'Es', 'Cerrar sesión', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 5, 'It', 'Chiudi sessione', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 5, 'De', 'Abmelden', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 6, 'En', 'Disconnect', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 6, 'Fr', 'Déconnexion', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 6, 'Es', 'Cerrar sesión', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 6, 'It', 'Chiudi sessione', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 6, 'De', 'Abmelden', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 7, 'En', 'Disconnect', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 7, 'Fr', 'Déconnexion', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 7, 'Es', 'Cerrar sesión', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 7, 'It', 'Chiudi sessione', now(), now(), '', NULL);
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId, comment) VALUES( 'global_logout', 7, 'De', 'Abmelden', now(), now(), '', NULL);
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 1, 'En', 'Contact me', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 1, 'Fr', 'Contactez-moi', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 1, 'Es', 'Contacto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 1, 'It', 'Contatto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 1, 'De', 'Kontaktieren Sie mich', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 2, 'En', 'Contact me', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 2, 'Fr', 'Contactez-moi', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 2, 'Es', 'Contacto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 2, 'It', 'Contatto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 2, 'De', 'Kontaktieren Sie mich', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 3, 'En', 'Contact me', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 3, 'Fr', 'Contactez-moi', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 3, 'Es', 'Contacto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 3, 'It', 'Contatto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 3, 'De', 'Kontaktieren Sie mich', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 4, 'En', 'Contact me', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 4, 'Fr', 'Contactez-moi', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 4, 'Es', 'Contacto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 4, 'It', 'Contatto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 4, 'De', 'Kontaktieren Sie mich', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 5, 'En', 'Contact me', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 5, 'Fr', 'Contactez-moi', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 5, 'Es', 'Contacto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 5, 'It', 'Contatto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 5, 'De', 'Kontaktieren Sie mich', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 6, 'En', 'Contact me', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 6, 'Fr', 'Contactez-moi', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 6, 'Es', 'Contacto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 6, 'It', 'Contatto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 6, 'De', 'Kontaktieren Sie mich', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 7, 'En', 'Contact me', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 7, 'Fr', 'Contactez-moi', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 7, 'Es', 'Contacto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 7, 'It', 'Contatto', '',NULL, now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, comment, creationDate,lastModDate) VALUES('global_contact_me', 7, 'De', 'Kontaktieren Sie mich', '',NULL, now(),now());
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_button_cancel', 1, 'En', 'En - Annuler', now(), now(), 'Aleksi'),
 ('global_button_cancel', 2, 'En', 'En - Annuler', now(), now(), 'Aleksi'), 
 ('global_button_cancel', 3, 'En', 'En - Annuler', now(), now(), 'Aleksi'), 
@@ -1022,7 +960,7 @@ VALUES('global_button_cancel', 1, 'En', 'En - Annuler', now(), now(), 'Aleksi'),
 ('global_button_cancel', 5, 'Ru', 'Ru - Annuler', now(), now(), 'Aleksi'), 
 ('global_button_cancel', 6, 'Ru', 'Ru - Annuler', now(), now(), 'Aleksi'), 
 ('global_button_cancel', 7, 'Ru', 'Ru - Annuler', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_button_confirm', 1, 'En', 'En - Confirmer', now(), now(), 'Aleksi'),
 ('global_button_confirm', 2, 'En', 'En - Confirmer', now(), now(), 'Aleksi'), 
 ('global_button_confirm', 3, 'En', 'En - Confirmer', now(), now(), 'Aleksi'), 
@@ -1086,7 +1024,7 @@ VALUES('global_button_confirm', 1, 'En', 'En - Confirmer', now(), now(), 'Aleksi
 ('global_button_confirm', 5, 'Ru', 'Ru - Confirmer', now(), now(), 'Aleksi'), 
 ('global_button_confirm', 6, 'Ru', 'Ru - Confirmer', now(), now(), 'Aleksi'), 
 ('global_button_confirm', 7, 'Ru', 'Ru - Confirmer', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_button_add', 1, 'En', 'En - Ajouter', now(), now(), 'Aleksi'),
 ('global_button_add', 2, 'En', 'En - Ajouter', now(), now(), 'Aleksi'), 
 ('global_button_add', 3, 'En', 'En - Ajouter', now(), now(), 'Aleksi'), 
@@ -1150,7 +1088,7 @@ VALUES('global_button_add', 1, 'En', 'En - Ajouter', now(), now(), 'Aleksi'),
 ('global_button_add', 5, 'Ru', 'Ru - Ajouter', now(), now(), 'Aleksi'), 
 ('global_button_add', 6, 'Ru', 'Ru - Ajouter', now(), now(), 'Aleksi'), 
 ('global_button_add', 7, 'Ru', 'Ru - Ajouter', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_button_preview', 1, 'En', 'En - Prévisualiser', now(), now(), 'Aleksi'),
 ('global_button_preview', 2, 'En', 'En - Prévisualiser', now(), now(), 'Aleksi'), 
 ('global_button_preview', 3, 'En', 'En - Prévisualiser', now(), now(), 'Aleksi'), 
@@ -1214,7 +1152,7 @@ VALUES('global_button_preview', 1, 'En', 'En - Prévisualiser', now(), now(), 'A
 ('global_button_preview', 5, 'Ru', 'Ru - Prévisualiser', now(), now(), 'Aleksi'), 
 ('global_button_preview', 6, 'Ru', 'Ru - Prévisualiser', now(), now(), 'Aleksi'), 
 ('global_button_preview', 7, 'Ru', 'Ru - Prévisualiser', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_button_modify', 1, 'En', 'En - Modifier', now(), now(), 'Aleksi'),
 ('global_button_modify', 2, 'En', 'En - Modifier', now(), now(), 'Aleksi'), 
 ('global_button_modify', 3, 'En', 'En - Modifier', now(), now(), 'Aleksi'), 
@@ -1278,7 +1216,7 @@ VALUES('global_button_modify', 1, 'En', 'En - Modifier', now(), now(), 'Aleksi')
 ('global_button_modify', 5, 'Ru', 'Ru - Modifier', now(), now(), 'Aleksi'), 
 ('global_button_modify', 6, 'Ru', 'Ru - Modifier', now(), now(), 'Aleksi'), 
 ('global_button_modify', 7, 'Ru', 'Ru - Modifier', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_button_delete', 1, 'En', 'En - Supprimer', now(), now(), 'Aleksi'),
 ('global_button_delete', 2, 'En', 'En - Supprimer', now(), now(), 'Aleksi'), 
 ('global_button_delete', 3, 'En', 'En - Supprimer', now(), now(), 'Aleksi'), 
@@ -1342,7 +1280,7 @@ VALUES('global_button_delete', 1, 'En', 'En - Supprimer', now(), now(), 'Aleksi'
 ('global_button_delete', 5, 'Ru', 'Ru - Supprimer', now(), now(), 'Aleksi'), 
 ('global_button_delete', 6, 'Ru', 'Ru - Supprimer', now(), now(), 'Aleksi'), 
 ('global_button_delete', 7, 'Ru', 'Ru - Supprimer', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_input_search_placeholder', 1, 'En', 'En - Rechercher', now(), now(), 'Aleksi'),
 ('global_input_search_placeholder', 2, 'En', 'En - Rechercher', now(), now(), 'Aleksi'), 
 ('global_input_search_placeholder', 3, 'En', 'En - Rechercher', now(), now(), 'Aleksi'), 
@@ -1406,7 +1344,7 @@ VALUES('global_input_search_placeholder', 1, 'En', 'En - Rechercher', now(), now
 ('global_input_search_placeholder', 5, 'Ru', 'Ru - Rechercher', now(), now(), 'Aleksi'), 
 ('global_input_search_placeholder', 6, 'Ru', 'Ru - Rechercher', now(), now(), 'Aleksi'), 
 ('global_input_search_placeholder', 7, 'Ru', 'Ru - Rechercher', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_input_selection_placeholder', 1, 'En', 'En - Sélectionner...', now(), now(), 'Aleksi'),
 ('global_input_selection_placeholder', 2, 'En', 'En - Sélectionner...', now(), now(), 'Aleksi'), 
 ('global_input_selection_placeholder', 3, 'En', 'En - Sélectionner...', now(), now(), 'Aleksi'), 
@@ -1470,71 +1408,45 @@ VALUES('global_input_selection_placeholder', 1, 'En', 'En - Sélectionner...', n
 ('global_input_selection_placeholder', 5, 'Ru', 'Ru - Sélectionner...', now(), now(), 'Aleksi'), 
 ('global_input_selection_placeholder', 6, 'Ru', 'Ru - Sélectionner...', now(), now(), 'Aleksi'), 
 ('global_input_selection_placeholder', 7, 'Ru', 'Ru - Sélectionner...', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_need_help', 1, 'En', 'En - Besoin d''aide ?', now(), now(), 'Aleksi'),
-('global_need_help', 2, 'En', 'En - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'En', 'En - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 4, 'En', 'En - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'En', 'En - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 6, 'En', 'En - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 7, 'En', 'En - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 1, 'Fr', 'Fr - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 2, 'Fr', 'Fr - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'Fr', 'Fr - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 4, 'Fr', 'Fr - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'Fr', 'Fr - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 6, 'Fr', 'Fr - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 7, 'Fr', 'Fr - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 1, 'Es', 'Es - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 2, 'Es', 'Es - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'Es', 'Es - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 4, 'Es', 'Es - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'Es', 'Es - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 6, 'Es', 'Es - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 7, 'Es', 'Es - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 1, 'It', 'It - Besoin d''aide ?', now(), now(), 'Aleksi'),
-('global_need_help', 2, 'It', 'It - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'It', 'It - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 4, 'It', 'It - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'It', 'It - Besoin d''aide ?', now(), now(), 'Aleksi'),
-('global_need_help', 6, 'It', 'It - Besoin d''aide ?', now(), now(), 'Aleksi'),
-('global_need_help', 7, 'It', 'It - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 1, 'De', 'De - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 2, 'De', 'De - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'De', 'De - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 4, 'De', 'De - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'De', 'De - Besoin d''aide ?', now(), now(), 'Aleksi'),
-('global_need_help', 6, 'De', 'De - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 7, 'De', 'De - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 1, 'Zh', 'Zh - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 2, 'Zh', 'Zh - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'Zh', 'Zh - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 4, 'Zh', 'Zh - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'Zh', 'Zh - Besoin d''aide ?', now(), now(), 'Aleksi'),
-('global_need_help', 6, 'Zh', 'Zh - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 7, 'Zh', 'Zh - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 1, 'Ja', 'Ja - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 2, 'Ja', 'Ja - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'Ja', 'Ja - Besoin d''aide ?', now(), now(), 'Aleksi'),
-('global_need_help', 4, 'Ja', 'Ja - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'Ja', 'Ja - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 6, 'Ja', 'Ja - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 7, 'Ja', 'Ja - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 1, 'Pt', 'Pt - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 2, 'Pt', 'Pt - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'Pt', 'Pt - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 4, 'Pt', 'Pt - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'Pt', 'Pt - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 6, 'Pt', 'Pt - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 7, 'Pt', 'Pt - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 1, 'Ru', 'Ru - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 2, 'Ru', 'Ru - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 3, 'Ru', 'Ru - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 4, 'Ru', 'Ru - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 5, 'Ru', 'Ru - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 6, 'Ru', 'Ru - Besoin d''aide ?', now(), now(), 'Aleksi'), 
-('global_need_help', 7, 'Ru', 'Ru - Besoin d''aide ?', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 1, 'En', 'Need help?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 1, 'Fr', 'Besoin d''aide ?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 1, 'Es', '¿Necesita ayuda?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 1, 'It', 'Ottieni assistenza', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 1, 'De', 'Brauchen Sie Hilfe?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 2, 'En', 'Need help?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 2, 'Fr', 'Besoin d''aide ?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 2, 'Es', '¿Necesita ayuda?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 2, 'It', 'Ottieni assistenza', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 2, 'De', 'Brauchen Sie Hilfe?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 3, 'En', 'Need help?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 3, 'Fr', 'Besoin d''aide ?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 3, 'Es', '¿Necesita ayuda?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 3, 'It', 'Ottieni assistenza', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 3, 'De', 'Brauchen Sie Hilfe?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 4, 'En', 'Need help?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 4, 'Fr', 'Besoin d''aide ?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 4, 'Es', '¿Necesita ayuda?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 4, 'It', 'Ottieni assistenza', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 4, 'De', 'Brauchen Sie Hilfe?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 5, 'En', 'Need help?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 5, 'Fr', 'Besoin d''aide ?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 5, 'Es', '¿Necesita ayuda?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 5, 'It', 'Ottieni assistenza', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 5, 'De', 'Brauchen Sie Hilfe?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 6, 'En', 'Need help?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 6, 'Fr', 'Besoin d''aide ?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 6, 'Es', '¿Necesita ayuda?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 6, 'It', 'Ottieni assistenza', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 6, 'De', 'Brauchen Sie Hilfe?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 7, 'En', 'Need help?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 7, 'Fr', 'Besoin d''aide ?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 7, 'Es', '¿Necesita ayuda?', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 7, 'It', 'Ottieni assistenza', '',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, authorId, creationDate, lastModDate) VALUES('global_need_help', 7, 'De', 'Brauchen Sie Hilfe?', '',now(),now());
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_button_import', 1, 'En', 'En - Importer', now(), now(), 'Aleksi'),
 ('global_button_import', 2, 'En', 'En - Importer', now(), now(), 'Aleksi'), 
 ('global_button_import', 3, 'En', 'En - Importer', now(), now(), 'Aleksi'), 
@@ -1661,7 +1573,7 @@ VALUES('global_button_import', 1, 'En', 'En - Importer', now(), now(), 'Aleksi')
 ('global_input_fileupload_label', 5, 'Ru', 'Ru - Sélectionner un fichier', now(), now(), 'Aleksi'), 
 ('global_input_fileupload_label', 6, 'Ru', 'Ru - Sélectionner un fichier', now(), now(), 'Aleksi'), 
 ('global_input_fileupload_label', 7, 'Ru', 'Ru - Sélectionner un fichier', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_label_yes', 1, 'En', 'En - Oui', now(), now(), 'Aleksi'),
 ('global_label_yes', 2, 'En', 'En - Oui', now(), now(), 'Aleksi'), 
 ('global_label_yes', 3, 'En', 'En - Oui', now(), now(), 'Aleksi'), 
@@ -1725,7 +1637,7 @@ VALUES('global_label_yes', 1, 'En', 'En - Oui', now(), now(), 'Aleksi'),
 ('global_label_yes', 5, 'Ru', 'Ru - Oui', now(), now(), 'Aleksi'), 
 ('global_label_yes', 6, 'Ru', 'Ru - Oui', now(), now(), 'Aleksi'), 
 ('global_label_yes', 7, 'Ru', 'Ru - Oui', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_label_no', 1, 'En', 'En - Non', now(), now(), 'Aleksi'),
 ('global_label_no', 2, 'En', 'En - Non', now(), now(), 'Aleksi'), 
 ('global_label_no', 3, 'En', 'En - Non', now(), now(), 'Aleksi'), 
@@ -1789,7 +1701,7 @@ VALUES('global_label_no', 1, 'En', 'En - Non', now(), now(), 'Aleksi'),
 ('global_label_no', 5, 'Ru', 'Ru - Non', now(), now(), 'Aleksi'), 
 ('global_label_no', 6, 'Ru', 'Ru - Non', now(), now(), 'Aleksi'), 
 ('global_label_no', 7, 'Ru', 'Ru - Non', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_button_csv_export', 1, 'En', 'En - Export CSV', now(), now(), 'Aleksi'),
 ('global_button_csv_export', 2, 'En', 'En - Export CSV', now(), now(), 'Aleksi'), 
 ('global_button_csv_export', 3, 'En', 'En - Export CSV', now(), now(), 'Aleksi'), 
@@ -1853,7 +1765,7 @@ VALUES('global_button_csv_export', 1, 'En', 'En - Export CSV', now(), now(), 'Al
 ('global_button_csv_export', 5, 'Ru', 'Ru - Export CSV', now(), now(), 'Aleksi'), 
 ('global_button_csv_export', 6, 'Ru', 'Ru - Export CSV', now(), now(), 'Aleksi'), 
 ('global_button_csv_export', 7, 'Ru', 'Ru - Export CSV', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_adm_warning_message', 1, 'En', 'En - message de service - admin ', now(), now(), 'Aleksi'),
 ('global_adm_warning_message', 2, 'En', 'En - message de service - admin ', now(), now(), 'Aleksi'), 
 ('global_adm_warning_message', 3, 'En', 'En - message de service - admin ', now(), now(), 'Aleksi'), 
@@ -1917,7 +1829,7 @@ VALUES('global_adm_warning_message', 1, 'En', 'En - message de service - admin '
 ('global_adm_warning_message', 5, 'Ru', 'Ru - message de service - admin ', now(), now(), 'Aleksi'), 
 ('global_adm_warning_message', 6, 'Ru', 'Ru - message de service - admin ', now(), now(), 'Aleksi'), 
 ('global_adm_warning_message', 7, 'Ru', 'Ru - message de service - admin ', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_bo_warning_message', 1, 'En', 'En - message de service - backoffice', now(), now(), 'Aleksi'),
 ('global_bo_warning_message', 2, 'En', 'En - message de service - backoffice', now(), now(), 'Aleksi'), 
 ('global_bo_warning_message', 3, 'En', 'En - message de service - backoffice', now(), now(), 'Aleksi'), 
@@ -1981,1407 +1893,292 @@ VALUES('global_bo_warning_message', 1, 'En', 'En - message de service - backoffi
 ('global_bo_warning_message', 5, 'Ru', 'Ru - message de service - backoffice', now(), now(), 'Aleksi'), 
 ('global_bo_warning_message', 6, 'Ru', 'Ru - message de service - backoffice', now(), now(), 'Aleksi'), 
 ('global_bo_warning_message', 7, 'Ru', 'Ru - message de service - backoffice', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_contact_us', 1, 'En', 'En - Contactez-nous', now(), now(), 'Aleksi'),
-('global_contact_us', 2, 'En', 'En - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'En', 'En - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 4, 'En', 'En - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'En', 'En - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 6, 'En', 'En - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 7, 'En', 'En - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 1, 'Fr', 'Fr - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 2, 'Fr', 'Fr - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'Fr', 'Fr - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 4, 'Fr', 'Fr - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'Fr', 'Fr - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 6, 'Fr', 'Fr - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 7, 'Fr', 'Fr - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 1, 'Es', 'Es - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 2, 'Es', 'Es - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'Es', 'Es - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 4, 'Es', 'Es - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'Es', 'Es - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 6, 'Es', 'Es - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 7, 'Es', 'Es - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 1, 'It', 'It - Contactez-nous', now(), now(), 'Aleksi'),
-('global_contact_us', 2, 'It', 'It - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'It', 'It - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 4, 'It', 'It - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'It', 'It - Contactez-nous', now(), now(), 'Aleksi'),
-('global_contact_us', 6, 'It', 'It - Contactez-nous', now(), now(), 'Aleksi'),
-('global_contact_us', 7, 'It', 'It - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 1, 'De', 'De - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 2, 'De', 'De - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'De', 'De - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 4, 'De', 'De - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'De', 'De - Contactez-nous', now(), now(), 'Aleksi'),
-('global_contact_us', 6, 'De', 'De - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 7, 'De', 'De - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 1, 'Zh', 'Zh - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 2, 'Zh', 'Zh - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'Zh', 'Zh - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 4, 'Zh', 'Zh - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'Zh', 'Zh - Contactez-nous', now(), now(), 'Aleksi'),
-('global_contact_us', 6, 'Zh', 'Zh - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 7, 'Zh', 'Zh - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 1, 'Ja', 'Ja - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 2, 'Ja', 'Ja - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'Ja', 'Ja - Contactez-nous', now(), now(), 'Aleksi'),
-('global_contact_us', 4, 'Ja', 'Ja - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'Ja', 'Ja - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 6, 'Ja', 'Ja - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 7, 'Ja', 'Ja - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 1, 'Pt', 'Pt - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 2, 'Pt', 'Pt - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'Pt', 'Pt - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 4, 'Pt', 'Pt - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'Pt', 'Pt - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 6, 'Pt', 'Pt - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 7, 'Pt', 'Pt - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 1, 'Ru', 'Ru - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 2, 'Ru', 'Ru - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 3, 'Ru', 'Ru - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 4, 'Ru', 'Ru - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 5, 'Ru', 'Ru - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 6, 'Ru', 'Ru - Contactez-nous', now(), now(), 'Aleksi'), 
-('global_contact_us', 7, 'Ru', 'Ru - Contactez-nous', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_commercial_contact', 1, 'En', 'En - Votre contact commercial', now(), now(), 'Aleksi'),
-('global_commercial_contact', 2, 'En', 'En - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'En', 'En - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 4, 'En', 'En - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'En', 'En - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 6, 'En', 'En - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 7, 'En', 'En - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 1, 'Fr', 'Fr - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 2, 'Fr', 'Fr - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'Fr', 'Fr - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 4, 'Fr', 'Fr - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'Fr', 'Fr - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 6, 'Fr', 'Fr - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 7, 'Fr', 'Fr - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 1, 'Es', 'Es - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 2, 'Es', 'Es - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'Es', 'Es - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 4, 'Es', 'Es - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'Es', 'Es - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 6, 'Es', 'Es - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 7, 'Es', 'Es - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 1, 'It', 'It - Votre contact commercial', now(), now(), 'Aleksi'),
-('global_commercial_contact', 2, 'It', 'It - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'It', 'It - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 4, 'It', 'It - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'It', 'It - Votre contact commercial', now(), now(), 'Aleksi'),
-('global_commercial_contact', 6, 'It', 'It - Votre contact commercial', now(), now(), 'Aleksi'),
-('global_commercial_contact', 7, 'It', 'It - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 1, 'De', 'De - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 2, 'De', 'De - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'De', 'De - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 4, 'De', 'De - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'De', 'De - Votre contact commercial', now(), now(), 'Aleksi'),
-('global_commercial_contact', 6, 'De', 'De - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 7, 'De', 'De - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 1, 'Zh', 'Zh - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 2, 'Zh', 'Zh - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'Zh', 'Zh - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 4, 'Zh', 'Zh - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'Zh', 'Zh - Votre contact commercial', now(), now(), 'Aleksi'),
-('global_commercial_contact', 6, 'Zh', 'Zh - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 7, 'Zh', 'Zh - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 1, 'Ja', 'Ja - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 2, 'Ja', 'Ja - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'Ja', 'Ja - Votre contact commercial', now(), now(), 'Aleksi'),
-('global_commercial_contact', 4, 'Ja', 'Ja - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'Ja', 'Ja - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 6, 'Ja', 'Ja - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 7, 'Ja', 'Ja - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 1, 'Pt', 'Pt - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 2, 'Pt', 'Pt - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'Pt', 'Pt - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 4, 'Pt', 'Pt - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'Pt', 'Pt - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 6, 'Pt', 'Pt - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 7, 'Pt', 'Pt - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 1, 'Ru', 'Ru - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 2, 'Ru', 'Ru - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 3, 'Ru', 'Ru - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 4, 'Ru', 'Ru - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 5, 'Ru', 'Ru - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 6, 'Ru', 'Ru - Votre contact commercial', now(), now(), 'Aleksi'), 
-('global_commercial_contact', 7, 'Ru', 'Ru - Votre contact commercial', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_technical_contact', 1, 'En', 'En - Votre contact technique', now(), now(), 'Aleksi'),
-('global_technical_contact', 2, 'En', 'En - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'En', 'En - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 4, 'En', 'En - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'En', 'En - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 6, 'En', 'En - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 7, 'En', 'En - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 1, 'Fr', 'Fr - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 2, 'Fr', 'Fr - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'Fr', 'Fr - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 4, 'Fr', 'Fr - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'Fr', 'Fr - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 6, 'Fr', 'Fr - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 7, 'Fr', 'Fr - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 1, 'Es', 'Es - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 2, 'Es', 'Es - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'Es', 'Es - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 4, 'Es', 'Es - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'Es', 'Es - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 6, 'Es', 'Es - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 7, 'Es', 'Es - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 1, 'It', 'It - Votre contact technique', now(), now(), 'Aleksi'),
-('global_technical_contact', 2, 'It', 'It - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'It', 'It - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 4, 'It', 'It - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'It', 'It - Votre contact technique', now(), now(), 'Aleksi'),
-('global_technical_contact', 6, 'It', 'It - Votre contact technique', now(), now(), 'Aleksi'),
-('global_technical_contact', 7, 'It', 'It - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 1, 'De', 'De - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 2, 'De', 'De - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'De', 'De - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 4, 'De', 'De - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'De', 'De - Votre contact technique', now(), now(), 'Aleksi'),
-('global_technical_contact', 6, 'De', 'De - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 7, 'De', 'De - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 1, 'Zh', 'Zh - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 2, 'Zh', 'Zh - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'Zh', 'Zh - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 4, 'Zh', 'Zh - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'Zh', 'Zh - Votre contact technique', now(), now(), 'Aleksi'),
-('global_technical_contact', 6, 'Zh', 'Zh - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 7, 'Zh', 'Zh - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 1, 'Ja', 'Ja - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 2, 'Ja', 'Ja - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'Ja', 'Ja - Votre contact technique', now(), now(), 'Aleksi'),
-('global_technical_contact', 4, 'Ja', 'Ja - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'Ja', 'Ja - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 6, 'Ja', 'Ja - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 7, 'Ja', 'Ja - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 1, 'Pt', 'Pt - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 2, 'Pt', 'Pt - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'Pt', 'Pt - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 4, 'Pt', 'Pt - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'Pt', 'Pt - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 6, 'Pt', 'Pt - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 7, 'Pt', 'Pt - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 1, 'Ru', 'Ru - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 2, 'Ru', 'Ru - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 3, 'Ru', 'Ru - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 4, 'Ru', 'Ru - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 5, 'Ru', 'Ru - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 6, 'Ru', 'Ru - Votre contact technique', now(), now(), 'Aleksi'), 
-('global_technical_contact', 7, 'Ru', 'Ru - Votre contact technique', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_home', 1, 'En', 'En - Accueil', now(), now(), 'Aleksi'),
-('global_dashboard_home', 2, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 4, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 6, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 7, 'En', 'En - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 1, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 2, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 4, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 6, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 7, 'Fr', 'Fr - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 1, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 2, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 4, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 6, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 7, 'Es', 'Es - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 1, 'It', 'It - Accueil', now(), now(), 'Aleksi'),
-('global_dashboard_home', 2, 'It', 'It - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'It', 'It - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 4, 'It', 'It - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'It', 'It - Accueil', now(), now(), 'Aleksi'),
-('global_dashboard_home', 6, 'It', 'It - Accueil', now(), now(), 'Aleksi'),
-('global_dashboard_home', 7, 'It', 'It - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 1, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 2, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 4, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'De', 'De - Accueil', now(), now(), 'Aleksi'),
-('global_dashboard_home', 6, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 7, 'De', 'De - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 1, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 2, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 4, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'),
-('global_dashboard_home', 6, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 7, 'Zh', 'Zh - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 1, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 2, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'),
-('global_dashboard_home', 4, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 6, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 7, 'Ja', 'Ja - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 1, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 2, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 4, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 6, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 7, 'Pt', 'Pt - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 1, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 2, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 3, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 4, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 5, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 6, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi'), 
-('global_dashboard_home', 7, 'Ru', 'Ru - Accueil', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_profile', 1, 'En', 'En - Mes Informations', now(), now(), 'Aleksi'),
-('global_dashboard_profile', 2, 'En', 'En - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'En', 'En - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 4, 'En', 'En - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'En', 'En - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 6, 'En', 'En - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 7, 'En', 'En - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 1, 'Fr', 'Fr - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 2, 'Fr', 'Fr - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'Fr', 'Fr - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 4, 'Fr', 'Fr - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'Fr', 'Fr - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 6, 'Fr', 'Fr - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 7, 'Fr', 'Fr - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 1, 'Es', 'Es - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 2, 'Es', 'Es - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'Es', 'Es - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 4, 'Es', 'Es - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'Es', 'Es - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 6, 'Es', 'Es - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 7, 'Es', 'Es - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 1, 'It', 'It - Mes Informations', now(), now(), 'Aleksi'),
-('global_dashboard_profile', 2, 'It', 'It - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'It', 'It - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 4, 'It', 'It - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'It', 'It - Mes Informations', now(), now(), 'Aleksi'),
-('global_dashboard_profile', 6, 'It', 'It - Mes Informations', now(), now(), 'Aleksi'),
-('global_dashboard_profile', 7, 'It', 'It - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 1, 'De', 'De - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 2, 'De', 'De - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'De', 'De - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 4, 'De', 'De - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'De', 'De - Mes Informations', now(), now(), 'Aleksi'),
-('global_dashboard_profile', 6, 'De', 'De - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 7, 'De', 'De - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 1, 'Zh', 'Zh - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 2, 'Zh', 'Zh - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'Zh', 'Zh - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 4, 'Zh', 'Zh - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'Zh', 'Zh - Mes Informations', now(), now(), 'Aleksi'),
-('global_dashboard_profile', 6, 'Zh', 'Zh - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 7, 'Zh', 'Zh - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 1, 'Ja', 'Ja - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 2, 'Ja', 'Ja - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'Ja', 'Ja - Mes Informations', now(), now(), 'Aleksi'),
-('global_dashboard_profile', 4, 'Ja', 'Ja - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'Ja', 'Ja - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 6, 'Ja', 'Ja - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 7, 'Ja', 'Ja - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 1, 'Pt', 'Pt - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 2, 'Pt', 'Pt - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'Pt', 'Pt - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 4, 'Pt', 'Pt - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'Pt', 'Pt - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 6, 'Pt', 'Pt - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 7, 'Pt', 'Pt - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 1, 'Ru', 'Ru - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 2, 'Ru', 'Ru - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 3, 'Ru', 'Ru - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 4, 'Ru', 'Ru - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 5, 'Ru', 'Ru - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 6, 'Ru', 'Ru - Mes Informations', now(), now(), 'Aleksi'), 
-('global_dashboard_profile', 7, 'Ru', 'Ru - Mes Informations', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_catalog', 1, 'En', 'En - Mon Catalogue', now(), now(), 'Aleksi'),
-('global_dashboard_catalog', 2, 'En', 'En - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'En', 'En - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 4, 'En', 'En - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'En', 'En - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 6, 'En', 'En - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 7, 'En', 'En - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 1, 'Fr', 'Fr - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 2, 'Fr', 'Fr - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'Fr', 'Fr - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 4, 'Fr', 'Fr - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'Fr', 'Fr - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 6, 'Fr', 'Fr - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 7, 'Fr', 'Fr - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 1, 'Es', 'Es - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 2, 'Es', 'Es - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'Es', 'Es - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 4, 'Es', 'Es - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'Es', 'Es - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 6, 'Es', 'Es - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 7, 'Es', 'Es - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 1, 'It', 'It - Mon Catalogue', now(), now(), 'Aleksi'),
-('global_dashboard_catalog', 2, 'It', 'It - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'It', 'It - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 4, 'It', 'It - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'It', 'It - Mon Catalogue', now(), now(), 'Aleksi'),
-('global_dashboard_catalog', 6, 'It', 'It - Mon Catalogue', now(), now(), 'Aleksi'),
-('global_dashboard_catalog', 7, 'It', 'It - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 1, 'De', 'De - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 2, 'De', 'De - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'De', 'De - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 4, 'De', 'De - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'De', 'De - Mon Catalogue', now(), now(), 'Aleksi'),
-('global_dashboard_catalog', 6, 'De', 'De - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 7, 'De', 'De - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 1, 'Zh', 'Zh - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 2, 'Zh', 'Zh - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'Zh', 'Zh - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 4, 'Zh', 'Zh - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'Zh', 'Zh - Mon Catalogue', now(), now(), 'Aleksi'),
-('global_dashboard_catalog', 6, 'Zh', 'Zh - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 7, 'Zh', 'Zh - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 1, 'Ja', 'Ja - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 2, 'Ja', 'Ja - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'Ja', 'Ja - Mon Catalogue', now(), now(), 'Aleksi'),
-('global_dashboard_catalog', 4, 'Ja', 'Ja - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'Ja', 'Ja - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 6, 'Ja', 'Ja - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 7, 'Ja', 'Ja - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 1, 'Pt', 'Pt - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 2, 'Pt', 'Pt - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'Pt', 'Pt - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 4, 'Pt', 'Pt - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'Pt', 'Pt - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 6, 'Pt', 'Pt - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 7, 'Pt', 'Pt - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 1, 'Ru', 'Ru - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 2, 'Ru', 'Ru - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 3, 'Ru', 'Ru - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 4, 'Ru', 'Ru - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 5, 'Ru', 'Ru - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 6, 'Ru', 'Ru - Mon Catalogue', now(), now(), 'Aleksi'), 
-('global_dashboard_catalog', 7, 'Ru', 'Ru - Mon Catalogue', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_brands', 1, 'En', 'En - Mes Marques', now(), now(), 'Aleksi'),
-('global_dashboard_brands', 2, 'En', 'En - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'En', 'En - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 4, 'En', 'En - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'En', 'En - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 6, 'En', 'En - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 7, 'En', 'En - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 1, 'Fr', 'Fr - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 2, 'Fr', 'Fr - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'Fr', 'Fr - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 4, 'Fr', 'Fr - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'Fr', 'Fr - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 6, 'Fr', 'Fr - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 7, 'Fr', 'Fr - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 1, 'Es', 'Es - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 2, 'Es', 'Es - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'Es', 'Es - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 4, 'Es', 'Es - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'Es', 'Es - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 6, 'Es', 'Es - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 7, 'Es', 'Es - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 1, 'It', 'It - Mes Marques', now(), now(), 'Aleksi'),
-('global_dashboard_brands', 2, 'It', 'It - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'It', 'It - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 4, 'It', 'It - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'It', 'It - Mes Marques', now(), now(), 'Aleksi'),
-('global_dashboard_brands', 6, 'It', 'It - Mes Marques', now(), now(), 'Aleksi'),
-('global_dashboard_brands', 7, 'It', 'It - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 1, 'De', 'De - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 2, 'De', 'De - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'De', 'De - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 4, 'De', 'De - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'De', 'De - Mes Marques', now(), now(), 'Aleksi'),
-('global_dashboard_brands', 6, 'De', 'De - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 7, 'De', 'De - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 1, 'Zh', 'Zh - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 2, 'Zh', 'Zh - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'Zh', 'Zh - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 4, 'Zh', 'Zh - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'Zh', 'Zh - Mes Marques', now(), now(), 'Aleksi'),
-('global_dashboard_brands', 6, 'Zh', 'Zh - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 7, 'Zh', 'Zh - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 1, 'Ja', 'Ja - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 2, 'Ja', 'Ja - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'Ja', 'Ja - Mes Marques', now(), now(), 'Aleksi'),
-('global_dashboard_brands', 4, 'Ja', 'Ja - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'Ja', 'Ja - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 6, 'Ja', 'Ja - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 7, 'Ja', 'Ja - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 1, 'Pt', 'Pt - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 2, 'Pt', 'Pt - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'Pt', 'Pt - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 4, 'Pt', 'Pt - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'Pt', 'Pt - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 6, 'Pt', 'Pt - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 7, 'Pt', 'Pt - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 1, 'Ru', 'Ru - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 2, 'Ru', 'Ru - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 3, 'Ru', 'Ru - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 4, 'Ru', 'Ru - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 5, 'Ru', 'Ru - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 6, 'Ru', 'Ru - Mes Marques', now(), now(), 'Aleksi'), 
-('global_dashboard_brands', 7, 'Ru', 'Ru - Mes Marques', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_products', 1, 'En', 'En - Mes Produits', now(), now(), 'Aleksi'),
-('global_dashboard_products', 2, 'En', 'En - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'En', 'En - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 4, 'En', 'En - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'En', 'En - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 6, 'En', 'En - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 7, 'En', 'En - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 1, 'Fr', 'Fr - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 2, 'Fr', 'Fr - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'Fr', 'Fr - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 4, 'Fr', 'Fr - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'Fr', 'Fr - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 6, 'Fr', 'Fr - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 7, 'Fr', 'Fr - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 1, 'Es', 'Es - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 2, 'Es', 'Es - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'Es', 'Es - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 4, 'Es', 'Es - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'Es', 'Es - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 6, 'Es', 'Es - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 7, 'Es', 'Es - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 1, 'It', 'It - Mes Produits', now(), now(), 'Aleksi'),
-('global_dashboard_products', 2, 'It', 'It - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'It', 'It - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 4, 'It', 'It - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'It', 'It - Mes Produits', now(), now(), 'Aleksi'),
-('global_dashboard_products', 6, 'It', 'It - Mes Produits', now(), now(), 'Aleksi'),
-('global_dashboard_products', 7, 'It', 'It - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 1, 'De', 'De - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 2, 'De', 'De - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'De', 'De - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 4, 'De', 'De - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'De', 'De - Mes Produits', now(), now(), 'Aleksi'),
-('global_dashboard_products', 6, 'De', 'De - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 7, 'De', 'De - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 1, 'Zh', 'Zh - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 2, 'Zh', 'Zh - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'Zh', 'Zh - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 4, 'Zh', 'Zh - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'Zh', 'Zh - Mes Produits', now(), now(), 'Aleksi'),
-('global_dashboard_products', 6, 'Zh', 'Zh - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 7, 'Zh', 'Zh - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 1, 'Ja', 'Ja - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 2, 'Ja', 'Ja - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'Ja', 'Ja - Mes Produits', now(), now(), 'Aleksi'),
-('global_dashboard_products', 4, 'Ja', 'Ja - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'Ja', 'Ja - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 6, 'Ja', 'Ja - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 7, 'Ja', 'Ja - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 1, 'Pt', 'Pt - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 2, 'Pt', 'Pt - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'Pt', 'Pt - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 4, 'Pt', 'Pt - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'Pt', 'Pt - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 6, 'Pt', 'Pt - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 7, 'Pt', 'Pt - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 1, 'Ru', 'Ru - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 2, 'Ru', 'Ru - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 3, 'Ru', 'Ru - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 4, 'Ru', 'Ru - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 5, 'Ru', 'Ru - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 6, 'Ru', 'Ru - Mes Produits', now(), now(), 'Aleksi'), 
-('global_dashboard_products', 7, 'Ru', 'Ru - Mes Produits', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_results', 1, 'En', 'En - Mes Résultats', now(), now(), 'Aleksi'),
-('global_dashboard_results', 2, 'En', 'En - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'En', 'En - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 4, 'En', 'En - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'En', 'En - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 6, 'En', 'En - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 7, 'En', 'En - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 1, 'Fr', 'Fr - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 2, 'Fr', 'Fr - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'Fr', 'Fr - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 4, 'Fr', 'Fr - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'Fr', 'Fr - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 6, 'Fr', 'Fr - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 7, 'Fr', 'Fr - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 1, 'Es', 'Es - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 2, 'Es', 'Es - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'Es', 'Es - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 4, 'Es', 'Es - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'Es', 'Es - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 6, 'Es', 'Es - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 7, 'Es', 'Es - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 1, 'It', 'It - Mes Résultats', now(), now(), 'Aleksi'),
-('global_dashboard_results', 2, 'It', 'It - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'It', 'It - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 4, 'It', 'It - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'It', 'It - Mes Résultats', now(), now(), 'Aleksi'),
-('global_dashboard_results', 6, 'It', 'It - Mes Résultats', now(), now(), 'Aleksi'),
-('global_dashboard_results', 7, 'It', 'It - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 1, 'De', 'De - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 2, 'De', 'De - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'De', 'De - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 4, 'De', 'De - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'De', 'De - Mes Résultats', now(), now(), 'Aleksi'),
-('global_dashboard_results', 6, 'De', 'De - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 7, 'De', 'De - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 1, 'Zh', 'Zh - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 2, 'Zh', 'Zh - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'Zh', 'Zh - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 4, 'Zh', 'Zh - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'Zh', 'Zh - Mes Résultats', now(), now(), 'Aleksi'),
-('global_dashboard_results', 6, 'Zh', 'Zh - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 7, 'Zh', 'Zh - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 1, 'Ja', 'Ja - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 2, 'Ja', 'Ja - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'Ja', 'Ja - Mes Résultats', now(), now(), 'Aleksi'),
-('global_dashboard_results', 4, 'Ja', 'Ja - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'Ja', 'Ja - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 6, 'Ja', 'Ja - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 7, 'Ja', 'Ja - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 1, 'Pt', 'Pt - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 2, 'Pt', 'Pt - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'Pt', 'Pt - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 4, 'Pt', 'Pt - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'Pt', 'Pt - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 6, 'Pt', 'Pt - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 7, 'Pt', 'Pt - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 1, 'Ru', 'Ru - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 2, 'Ru', 'Ru - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 3, 'Ru', 'Ru - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 4, 'Ru', 'Ru - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 5, 'Ru', 'Ru - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 6, 'Ru', 'Ru - Mes Résultats', now(), now(), 'Aleksi'), 
-('global_dashboard_results', 7, 'Ru', 'Ru - Mes Résultats', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_requests', 1, 'En', 'En - Mes Demandes', now(), now(), 'Aleksi'),
-('global_dashboard_requests', 2, 'En', 'En - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'En', 'En - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 4, 'En', 'En - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'En', 'En - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 6, 'En', 'En - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 7, 'En', 'En - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 1, 'Fr', 'Fr - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 2, 'Fr', 'Fr - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'Fr', 'Fr - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 4, 'Fr', 'Fr - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'Fr', 'Fr - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 6, 'Fr', 'Fr - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 7, 'Fr', 'Fr - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 1, 'Es', 'Es - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 2, 'Es', 'Es - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'Es', 'Es - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 4, 'Es', 'Es - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'Es', 'Es - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 6, 'Es', 'Es - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 7, 'Es', 'Es - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 1, 'It', 'It - Mes Demandes', now(), now(), 'Aleksi'),
-('global_dashboard_requests', 2, 'It', 'It - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'It', 'It - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 4, 'It', 'It - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'It', 'It - Mes Demandes', now(), now(), 'Aleksi'),
-('global_dashboard_requests', 6, 'It', 'It - Mes Demandes', now(), now(), 'Aleksi'),
-('global_dashboard_requests', 7, 'It', 'It - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 1, 'De', 'De - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 2, 'De', 'De - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'De', 'De - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 4, 'De', 'De - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'De', 'De - Mes Demandes', now(), now(), 'Aleksi'),
-('global_dashboard_requests', 6, 'De', 'De - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 7, 'De', 'De - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 1, 'Zh', 'Zh - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 2, 'Zh', 'Zh - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'Zh', 'Zh - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 4, 'Zh', 'Zh - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'Zh', 'Zh - Mes Demandes', now(), now(), 'Aleksi'),
-('global_dashboard_requests', 6, 'Zh', 'Zh - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 7, 'Zh', 'Zh - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 1, 'Ja', 'Ja - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 2, 'Ja', 'Ja - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'Ja', 'Ja - Mes Demandes', now(), now(), 'Aleksi'),
-('global_dashboard_requests', 4, 'Ja', 'Ja - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'Ja', 'Ja - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 6, 'Ja', 'Ja - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 7, 'Ja', 'Ja - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 1, 'Pt', 'Pt - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 2, 'Pt', 'Pt - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'Pt', 'Pt - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 4, 'Pt', 'Pt - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'Pt', 'Pt - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 6, 'Pt', 'Pt - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 7, 'Pt', 'Pt - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 1, 'Ru', 'Ru - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 2, 'Ru', 'Ru - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 3, 'Ru', 'Ru - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 4, 'Ru', 'Ru - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 5, 'Ru', 'Ru - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 6, 'Ru', 'Ru - Mes Demandes', now(), now(), 'Aleksi'), 
-('global_dashboard_requests', 7, 'Ru', 'Ru - Mes Demandes', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_rfqs', 1, 'En', 'En - Mes RFQs', now(), now(), 'Aleksi'),
-('global_dashboard_rfqs', 2, 'En', 'En - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'En', 'En - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 4, 'En', 'En - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'En', 'En - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 6, 'En', 'En - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 7, 'En', 'En - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 1, 'Fr', 'Fr - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 2, 'Fr', 'Fr - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'Fr', 'Fr - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 4, 'Fr', 'Fr - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'Fr', 'Fr - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 6, 'Fr', 'Fr - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 7, 'Fr', 'Fr - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 1, 'Es', 'Es - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 2, 'Es', 'Es - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'Es', 'Es - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 4, 'Es', 'Es - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'Es', 'Es - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 6, 'Es', 'Es - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 7, 'Es', 'Es - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 1, 'It', 'It - Mes RFQs', now(), now(), 'Aleksi'),
-('global_dashboard_rfqs', 2, 'It', 'It - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'It', 'It - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 4, 'It', 'It - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'It', 'It - Mes RFQs', now(), now(), 'Aleksi'),
-('global_dashboard_rfqs', 6, 'It', 'It - Mes RFQs', now(), now(), 'Aleksi'),
-('global_dashboard_rfqs', 7, 'It', 'It - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 1, 'De', 'De - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 2, 'De', 'De - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'De', 'De - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 4, 'De', 'De - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'De', 'De - Mes RFQs', now(), now(), 'Aleksi'),
-('global_dashboard_rfqs', 6, 'De', 'De - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 7, 'De', 'De - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 1, 'Zh', 'Zh - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 2, 'Zh', 'Zh - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'Zh', 'Zh - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 4, 'Zh', 'Zh - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'Zh', 'Zh - Mes RFQs', now(), now(), 'Aleksi'),
-('global_dashboard_rfqs', 6, 'Zh', 'Zh - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 7, 'Zh', 'Zh - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 1, 'Ja', 'Ja - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 2, 'Ja', 'Ja - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'Ja', 'Ja - Mes RFQs', now(), now(), 'Aleksi'),
-('global_dashboard_rfqs', 4, 'Ja', 'Ja - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'Ja', 'Ja - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 6, 'Ja', 'Ja - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 7, 'Ja', 'Ja - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 1, 'Pt', 'Pt - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 2, 'Pt', 'Pt - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'Pt', 'Pt - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 4, 'Pt', 'Pt - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'Pt', 'Pt - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 6, 'Pt', 'Pt - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 7, 'Pt', 'Pt - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 1, 'Ru', 'Ru - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 2, 'Ru', 'Ru - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 3, 'Ru', 'Ru - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 4, 'Ru', 'Ru - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 5, 'Ru', 'Ru - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 6, 'Ru', 'Ru - Mes RFQs', now(), now(), 'Aleksi'), 
-('global_dashboard_rfqs', 7, 'Ru', 'Ru - Mes RFQs', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_propects', 1, 'En', 'En - Mes Propects', now(), now(), 'Aleksi'),
-('global_dashboard_propects', 2, 'En', 'En - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'En', 'En - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 4, 'En', 'En - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'En', 'En - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 6, 'En', 'En - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 7, 'En', 'En - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 1, 'Fr', 'Fr - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 2, 'Fr', 'Fr - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'Fr', 'Fr - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 4, 'Fr', 'Fr - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'Fr', 'Fr - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 6, 'Fr', 'Fr - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 7, 'Fr', 'Fr - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 1, 'Es', 'Es - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 2, 'Es', 'Es - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'Es', 'Es - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 4, 'Es', 'Es - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'Es', 'Es - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 6, 'Es', 'Es - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 7, 'Es', 'Es - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 1, 'It', 'It - Mes Propects', now(), now(), 'Aleksi'),
-('global_dashboard_propects', 2, 'It', 'It - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'It', 'It - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 4, 'It', 'It - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'It', 'It - Mes Propects', now(), now(), 'Aleksi'),
-('global_dashboard_propects', 6, 'It', 'It - Mes Propects', now(), now(), 'Aleksi'),
-('global_dashboard_propects', 7, 'It', 'It - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 1, 'De', 'De - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 2, 'De', 'De - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'De', 'De - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 4, 'De', 'De - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'De', 'De - Mes Propects', now(), now(), 'Aleksi'),
-('global_dashboard_propects', 6, 'De', 'De - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 7, 'De', 'De - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 1, 'Zh', 'Zh - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 2, 'Zh', 'Zh - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'Zh', 'Zh - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 4, 'Zh', 'Zh - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'Zh', 'Zh - Mes Propects', now(), now(), 'Aleksi'),
-('global_dashboard_propects', 6, 'Zh', 'Zh - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 7, 'Zh', 'Zh - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 1, 'Ja', 'Ja - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 2, 'Ja', 'Ja - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'Ja', 'Ja - Mes Propects', now(), now(), 'Aleksi'),
-('global_dashboard_propects', 4, 'Ja', 'Ja - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'Ja', 'Ja - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 6, 'Ja', 'Ja - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 7, 'Ja', 'Ja - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 1, 'Pt', 'Pt - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 2, 'Pt', 'Pt - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'Pt', 'Pt - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 4, 'Pt', 'Pt - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'Pt', 'Pt - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 6, 'Pt', 'Pt - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 7, 'Pt', 'Pt - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 1, 'Ru', 'Ru - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 2, 'Ru', 'Ru - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 3, 'Ru', 'Ru - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 4, 'Ru', 'Ru - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 5, 'Ru', 'Ru - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 6, 'Ru', 'Ru - Mes Propects', now(), now(), 'Aleksi'), 
-('global_dashboard_propects', 7, 'Ru', 'Ru - Mes Propects', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_seo', 1, 'En', 'En - SEO', now(), now(), 'Aleksi'),
-('global_dashboard_seo', 2, 'En', 'En - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'En', 'En - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 4, 'En', 'En - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'En', 'En - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 6, 'En', 'En - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 7, 'En', 'En - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 1, 'Fr', 'Fr - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 2, 'Fr', 'Fr - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'Fr', 'Fr - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 4, 'Fr', 'Fr - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'Fr', 'Fr - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 6, 'Fr', 'Fr - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 7, 'Fr', 'Fr - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 1, 'Es', 'Es - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 2, 'Es', 'Es - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'Es', 'Es - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 4, 'Es', 'Es - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'Es', 'Es - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 6, 'Es', 'Es - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 7, 'Es', 'Es - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 1, 'It', 'It - SEO', now(), now(), 'Aleksi'),
-('global_dashboard_seo', 2, 'It', 'It - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'It', 'It - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 4, 'It', 'It - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'It', 'It - SEO', now(), now(), 'Aleksi'),
-('global_dashboard_seo', 6, 'It', 'It - SEO', now(), now(), 'Aleksi'),
-('global_dashboard_seo', 7, 'It', 'It - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 1, 'De', 'De - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 2, 'De', 'De - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'De', 'De - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 4, 'De', 'De - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'De', 'De - SEO', now(), now(), 'Aleksi'),
-('global_dashboard_seo', 6, 'De', 'De - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 7, 'De', 'De - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 1, 'Zh', 'Zh - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 2, 'Zh', 'Zh - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'Zh', 'Zh - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 4, 'Zh', 'Zh - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'Zh', 'Zh - SEO', now(), now(), 'Aleksi'),
-('global_dashboard_seo', 6, 'Zh', 'Zh - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 7, 'Zh', 'Zh - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 1, 'Ja', 'Ja - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 2, 'Ja', 'Ja - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'Ja', 'Ja - SEO', now(), now(), 'Aleksi'),
-('global_dashboard_seo', 4, 'Ja', 'Ja - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'Ja', 'Ja - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 6, 'Ja', 'Ja - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 7, 'Ja', 'Ja - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 1, 'Pt', 'Pt - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 2, 'Pt', 'Pt - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'Pt', 'Pt - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 4, 'Pt', 'Pt - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'Pt', 'Pt - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 6, 'Pt', 'Pt - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 7, 'Pt', 'Pt - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 1, 'Ru', 'Ru - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 2, 'Ru', 'Ru - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 3, 'Ru', 'Ru - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 4, 'Ru', 'Ru - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 5, 'Ru', 'Ru - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 6, 'Ru', 'Ru - SEO', now(), now(), 'Aleksi'), 
-('global_dashboard_seo', 7, 'Ru', 'Ru - SEO', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_mediakit', 1, 'En', 'En - Mediakit', now(), now(), 'Aleksi'),
-('global_dashboard_mediakit', 2, 'En', 'En - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'En', 'En - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 4, 'En', 'En - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'En', 'En - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 6, 'En', 'En - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 7, 'En', 'En - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 1, 'Fr', 'Fr - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 2, 'Fr', 'Fr - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'Fr', 'Fr - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 4, 'Fr', 'Fr - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'Fr', 'Fr - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 6, 'Fr', 'Fr - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 7, 'Fr', 'Fr - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 1, 'Es', 'Es - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 2, 'Es', 'Es - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'Es', 'Es - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 4, 'Es', 'Es - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'Es', 'Es - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 6, 'Es', 'Es - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 7, 'Es', 'Es - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 1, 'It', 'It - Mediakit', now(), now(), 'Aleksi'),
-('global_dashboard_mediakit', 2, 'It', 'It - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'It', 'It - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 4, 'It', 'It - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'It', 'It - Mediakit', now(), now(), 'Aleksi'),
-('global_dashboard_mediakit', 6, 'It', 'It - Mediakit', now(), now(), 'Aleksi'),
-('global_dashboard_mediakit', 7, 'It', 'It - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 1, 'De', 'De - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 2, 'De', 'De - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'De', 'De - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 4, 'De', 'De - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'De', 'De - Mediakit', now(), now(), 'Aleksi'),
-('global_dashboard_mediakit', 6, 'De', 'De - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 7, 'De', 'De - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 1, 'Zh', 'Zh - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 2, 'Zh', 'Zh - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'Zh', 'Zh - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 4, 'Zh', 'Zh - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'Zh', 'Zh - Mediakit', now(), now(), 'Aleksi'),
-('global_dashboard_mediakit', 6, 'Zh', 'Zh - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 7, 'Zh', 'Zh - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 1, 'Ja', 'Ja - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 2, 'Ja', 'Ja - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'Ja', 'Ja - Mediakit', now(), now(), 'Aleksi'),
-('global_dashboard_mediakit', 4, 'Ja', 'Ja - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'Ja', 'Ja - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 6, 'Ja', 'Ja - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 7, 'Ja', 'Ja - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 1, 'Pt', 'Pt - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 2, 'Pt', 'Pt - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'Pt', 'Pt - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 4, 'Pt', 'Pt - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'Pt', 'Pt - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 6, 'Pt', 'Pt - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 7, 'Pt', 'Pt - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 1, 'Ru', 'Ru - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 2, 'Ru', 'Ru - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 3, 'Ru', 'Ru - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 4, 'Ru', 'Ru - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 5, 'Ru', 'Ru - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 6, 'Ru', 'Ru - Mediakit', now(), now(), 'Aleksi'), 
-('global_dashboard_mediakit', 7, 'Ru', 'Ru - Mediakit', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_ressources', 1, 'En', 'En - RESSOURCES', now(), now(), 'Aleksi'),
-('global_dashboard_ressources', 2, 'En', 'En - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'En', 'En - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 4, 'En', 'En - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'En', 'En - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 6, 'En', 'En - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 7, 'En', 'En - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 1, 'Fr', 'Fr - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 2, 'Fr', 'Fr - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'Fr', 'Fr - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 4, 'Fr', 'Fr - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'Fr', 'Fr - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 6, 'Fr', 'Fr - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 7, 'Fr', 'Fr - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 1, 'Es', 'Es - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 2, 'Es', 'Es - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'Es', 'Es - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 4, 'Es', 'Es - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'Es', 'Es - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 6, 'Es', 'Es - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 7, 'Es', 'Es - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 1, 'It', 'It - RESSOURCES', now(), now(), 'Aleksi'),
-('global_dashboard_ressources', 2, 'It', 'It - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'It', 'It - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 4, 'It', 'It - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'It', 'It - RESSOURCES', now(), now(), 'Aleksi'),
-('global_dashboard_ressources', 6, 'It', 'It - RESSOURCES', now(), now(), 'Aleksi'),
-('global_dashboard_ressources', 7, 'It', 'It - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 1, 'De', 'De - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 2, 'De', 'De - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'De', 'De - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 4, 'De', 'De - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'De', 'De - RESSOURCES', now(), now(), 'Aleksi'),
-('global_dashboard_ressources', 6, 'De', 'De - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 7, 'De', 'De - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 1, 'Zh', 'Zh - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 2, 'Zh', 'Zh - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'Zh', 'Zh - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 4, 'Zh', 'Zh - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'Zh', 'Zh - RESSOURCES', now(), now(), 'Aleksi'),
-('global_dashboard_ressources', 6, 'Zh', 'Zh - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 7, 'Zh', 'Zh - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 1, 'Ja', 'Ja - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 2, 'Ja', 'Ja - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'Ja', 'Ja - RESSOURCES', now(), now(), 'Aleksi'),
-('global_dashboard_ressources', 4, 'Ja', 'Ja - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'Ja', 'Ja - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 6, 'Ja', 'Ja - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 7, 'Ja', 'Ja - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 1, 'Pt', 'Pt - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 2, 'Pt', 'Pt - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'Pt', 'Pt - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 4, 'Pt', 'Pt - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'Pt', 'Pt - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 6, 'Pt', 'Pt - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 7, 'Pt', 'Pt - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 1, 'Ru', 'Ru - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 2, 'Ru', 'Ru - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 3, 'Ru', 'Ru - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 4, 'Ru', 'Ru - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 5, 'Ru', 'Ru - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 6, 'Ru', 'Ru - RESSOURCES', now(), now(), 'Aleksi'), 
-('global_dashboard_ressources', 7, 'Ru', 'Ru - RESSOURCES', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_orders', 1, 'En', 'En - Mes Commandes', now(), now(), 'Aleksi'),
-('global_dashboard_orders', 2, 'En', 'En - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'En', 'En - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 4, 'En', 'En - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'En', 'En - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 6, 'En', 'En - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 7, 'En', 'En - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 1, 'Fr', 'Fr - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 2, 'Fr', 'Fr - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'Fr', 'Fr - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 4, 'Fr', 'Fr - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'Fr', 'Fr - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 6, 'Fr', 'Fr - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 7, 'Fr', 'Fr - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 1, 'Es', 'Es - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 2, 'Es', 'Es - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'Es', 'Es - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 4, 'Es', 'Es - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'Es', 'Es - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 6, 'Es', 'Es - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 7, 'Es', 'Es - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 1, 'It', 'It - Mes Commandes', now(), now(), 'Aleksi'),
-('global_dashboard_orders', 2, 'It', 'It - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'It', 'It - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 4, 'It', 'It - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'It', 'It - Mes Commandes', now(), now(), 'Aleksi'),
-('global_dashboard_orders', 6, 'It', 'It - Mes Commandes', now(), now(), 'Aleksi'),
-('global_dashboard_orders', 7, 'It', 'It - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 1, 'De', 'De - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 2, 'De', 'De - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'De', 'De - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 4, 'De', 'De - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'De', 'De - Mes Commandes', now(), now(), 'Aleksi'),
-('global_dashboard_orders', 6, 'De', 'De - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 7, 'De', 'De - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 1, 'Zh', 'Zh - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 2, 'Zh', 'Zh - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'Zh', 'Zh - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 4, 'Zh', 'Zh - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'Zh', 'Zh - Mes Commandes', now(), now(), 'Aleksi'),
-('global_dashboard_orders', 6, 'Zh', 'Zh - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 7, 'Zh', 'Zh - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 1, 'Ja', 'Ja - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 2, 'Ja', 'Ja - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'Ja', 'Ja - Mes Commandes', now(), now(), 'Aleksi'),
-('global_dashboard_orders', 4, 'Ja', 'Ja - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'Ja', 'Ja - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 6, 'Ja', 'Ja - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 7, 'Ja', 'Ja - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 1, 'Pt', 'Pt - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 2, 'Pt', 'Pt - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'Pt', 'Pt - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 4, 'Pt', 'Pt - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'Pt', 'Pt - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 6, 'Pt', 'Pt - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 7, 'Pt', 'Pt - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 1, 'Ru', 'Ru - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 2, 'Ru', 'Ru - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 3, 'Ru', 'Ru - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 4, 'Ru', 'Ru - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 5, 'Ru', 'Ru - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 6, 'Ru', 'Ru - Mes Commandes', now(), now(), 'Aleksi'), 
-('global_dashboard_orders', 7, 'Ru', 'Ru - Mes Commandes', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_commercial_proposition', 1, 'En', 'En - Mes Propositions Commerciales', now(), now(), 'Aleksi'),
-('global_dashboard_commercial_proposition', 2, 'En', 'En - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'En', 'En - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 4, 'En', 'En - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'En', 'En - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 6, 'En', 'En - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 7, 'En', 'En - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 1, 'Fr', 'Fr - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 2, 'Fr', 'Fr - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'Fr', 'Fr - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 4, 'Fr', 'Fr - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'Fr', 'Fr - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 6, 'Fr', 'Fr - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 7, 'Fr', 'Fr - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 1, 'Es', 'Es - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 2, 'Es', 'Es - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'Es', 'Es - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 4, 'Es', 'Es - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'Es', 'Es - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 6, 'Es', 'Es - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 7, 'Es', 'Es - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 1, 'It', 'It - Mes Propositions Commerciales', now(), now(), 'Aleksi'),
-('global_dashboard_commercial_proposition', 2, 'It', 'It - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'It', 'It - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 4, 'It', 'It - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'It', 'It - Mes Propositions Commerciales', now(), now(), 'Aleksi'),
-('global_dashboard_commercial_proposition', 6, 'It', 'It - Mes Propositions Commerciales', now(), now(), 'Aleksi'),
-('global_dashboard_commercial_proposition', 7, 'It', 'It - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 1, 'De', 'De - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 2, 'De', 'De - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'De', 'De - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 4, 'De', 'De - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'De', 'De - Mes Propositions Commerciales', now(), now(), 'Aleksi'),
-('global_dashboard_commercial_proposition', 6, 'De', 'De - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 7, 'De', 'De - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 1, 'Zh', 'Zh - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 2, 'Zh', 'Zh - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'Zh', 'Zh - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 4, 'Zh', 'Zh - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'Zh', 'Zh - Mes Propositions Commerciales', now(), now(), 'Aleksi'),
-('global_dashboard_commercial_proposition', 6, 'Zh', 'Zh - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 7, 'Zh', 'Zh - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 1, 'Ja', 'Ja - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 2, 'Ja', 'Ja - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'Ja', 'Ja - Mes Propositions Commerciales', now(), now(), 'Aleksi'),
-('global_dashboard_commercial_proposition', 4, 'Ja', 'Ja - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'Ja', 'Ja - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 6, 'Ja', 'Ja - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 7, 'Ja', 'Ja - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 1, 'Pt', 'Pt - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 2, 'Pt', 'Pt - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'Pt', 'Pt - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 4, 'Pt', 'Pt - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'Pt', 'Pt - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 6, 'Pt', 'Pt - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 7, 'Pt', 'Pt - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 1, 'Ru', 'Ru - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 2, 'Ru', 'Ru - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 3, 'Ru', 'Ru - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 4, 'Ru', 'Ru - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 5, 'Ru', 'Ru - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 6, 'Ru', 'Ru - Mes Propositions Commerciales', now(), now(), 'Aleksi'), 
-('global_dashboard_commercial_proposition', 7, 'Ru', 'Ru - Mes Propositions Commerciales', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_billing_information', 1, 'En', 'En - Information de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_billing_information', 2, 'En', 'En - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'En', 'En - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 4, 'En', 'En - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'En', 'En - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 6, 'En', 'En - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 7, 'En', 'En - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 1, 'Fr', 'Fr - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 2, 'Fr', 'Fr - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'Fr', 'Fr - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 4, 'Fr', 'Fr - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'Fr', 'Fr - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 6, 'Fr', 'Fr - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 7, 'Fr', 'Fr - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 1, 'Es', 'Es - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 2, 'Es', 'Es - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'Es', 'Es - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 4, 'Es', 'Es - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'Es', 'Es - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 6, 'Es', 'Es - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 7, 'Es', 'Es - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 1, 'It', 'It - Information de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_billing_information', 2, 'It', 'It - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'It', 'It - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 4, 'It', 'It - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'It', 'It - Information de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_billing_information', 6, 'It', 'It - Information de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_billing_information', 7, 'It', 'It - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 1, 'De', 'De - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 2, 'De', 'De - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'De', 'De - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 4, 'De', 'De - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'De', 'De - Information de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_billing_information', 6, 'De', 'De - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 7, 'De', 'De - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 1, 'Zh', 'Zh - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 2, 'Zh', 'Zh - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'Zh', 'Zh - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 4, 'Zh', 'Zh - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'Zh', 'Zh - Information de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_billing_information', 6, 'Zh', 'Zh - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 7, 'Zh', 'Zh - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 1, 'Ja', 'Ja - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 2, 'Ja', 'Ja - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'Ja', 'Ja - Information de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_billing_information', 4, 'Ja', 'Ja - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'Ja', 'Ja - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 6, 'Ja', 'Ja - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 7, 'Ja', 'Ja - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 1, 'Pt', 'Pt - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 2, 'Pt', 'Pt - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'Pt', 'Pt - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 4, 'Pt', 'Pt - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'Pt', 'Pt - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 6, 'Pt', 'Pt - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 7, 'Pt', 'Pt - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 1, 'Ru', 'Ru - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 2, 'Ru', 'Ru - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 3, 'Ru', 'Ru - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 4, 'Ru', 'Ru - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 5, 'Ru', 'Ru - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 6, 'Ru', 'Ru - Information de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_billing_information', 7, 'Ru', 'Ru - Information de facturation', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_invoices', 1, 'En', 'En - Historique de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_invoices', 2, 'En', 'En - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'En', 'En - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 4, 'En', 'En - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'En', 'En - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 6, 'En', 'En - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 7, 'En', 'En - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 1, 'Fr', 'Fr - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 2, 'Fr', 'Fr - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'Fr', 'Fr - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 4, 'Fr', 'Fr - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'Fr', 'Fr - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 6, 'Fr', 'Fr - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 7, 'Fr', 'Fr - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 1, 'Es', 'Es - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 2, 'Es', 'Es - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'Es', 'Es - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 4, 'Es', 'Es - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'Es', 'Es - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 6, 'Es', 'Es - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 7, 'Es', 'Es - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 1, 'It', 'It - Historique de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_invoices', 2, 'It', 'It - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'It', 'It - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 4, 'It', 'It - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'It', 'It - Historique de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_invoices', 6, 'It', 'It - Historique de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_invoices', 7, 'It', 'It - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 1, 'De', 'De - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 2, 'De', 'De - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'De', 'De - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 4, 'De', 'De - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'De', 'De - Historique de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_invoices', 6, 'De', 'De - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 7, 'De', 'De - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 1, 'Zh', 'Zh - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 2, 'Zh', 'Zh - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'Zh', 'Zh - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 4, 'Zh', 'Zh - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'Zh', 'Zh - Historique de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_invoices', 6, 'Zh', 'Zh - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 7, 'Zh', 'Zh - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 1, 'Ja', 'Ja - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 2, 'Ja', 'Ja - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'Ja', 'Ja - Historique de facturation', now(), now(), 'Aleksi'),
-('global_dashboard_invoices', 4, 'Ja', 'Ja - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'Ja', 'Ja - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 6, 'Ja', 'Ja - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 7, 'Ja', 'Ja - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 1, 'Pt', 'Pt - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 2, 'Pt', 'Pt - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'Pt', 'Pt - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 4, 'Pt', 'Pt - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'Pt', 'Pt - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 6, 'Pt', 'Pt - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 7, 'Pt', 'Pt - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 1, 'Ru', 'Ru - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 2, 'Ru', 'Ru - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 3, 'Ru', 'Ru - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 4, 'Ru', 'Ru - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 5, 'Ru', 'Ru - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 6, 'Ru', 'Ru - Historique de facturation', now(), now(), 'Aleksi'), 
-('global_dashboard_invoices', 7, 'Ru', 'Ru - Historique de facturation', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_cgv', 1, 'En', 'En - CGV', now(), now(), 'Aleksi'),
-('global_dashboard_cgv', 2, 'En', 'En - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'En', 'En - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 4, 'En', 'En - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'En', 'En - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 6, 'En', 'En - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 7, 'En', 'En - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 1, 'Fr', 'Fr - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 2, 'Fr', 'Fr - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'Fr', 'Fr - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 4, 'Fr', 'Fr - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'Fr', 'Fr - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 6, 'Fr', 'Fr - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 7, 'Fr', 'Fr - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 1, 'Es', 'Es - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 2, 'Es', 'Es - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'Es', 'Es - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 4, 'Es', 'Es - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'Es', 'Es - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 6, 'Es', 'Es - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 7, 'Es', 'Es - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 1, 'It', 'It - CGV', now(), now(), 'Aleksi'),
-('global_dashboard_cgv', 2, 'It', 'It - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'It', 'It - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 4, 'It', 'It - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'It', 'It - CGV', now(), now(), 'Aleksi'),
-('global_dashboard_cgv', 6, 'It', 'It - CGV', now(), now(), 'Aleksi'),
-('global_dashboard_cgv', 7, 'It', 'It - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 1, 'De', 'De - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 2, 'De', 'De - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'De', 'De - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 4, 'De', 'De - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'De', 'De - CGV', now(), now(), 'Aleksi'),
-('global_dashboard_cgv', 6, 'De', 'De - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 7, 'De', 'De - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 1, 'Zh', 'Zh - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 2, 'Zh', 'Zh - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'Zh', 'Zh - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 4, 'Zh', 'Zh - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'Zh', 'Zh - CGV', now(), now(), 'Aleksi'),
-('global_dashboard_cgv', 6, 'Zh', 'Zh - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 7, 'Zh', 'Zh - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 1, 'Ja', 'Ja - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 2, 'Ja', 'Ja - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'Ja', 'Ja - CGV', now(), now(), 'Aleksi'),
-('global_dashboard_cgv', 4, 'Ja', 'Ja - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'Ja', 'Ja - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 6, 'Ja', 'Ja - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 7, 'Ja', 'Ja - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 1, 'Pt', 'Pt - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 2, 'Pt', 'Pt - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'Pt', 'Pt - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 4, 'Pt', 'Pt - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'Pt', 'Pt - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 6, 'Pt', 'Pt - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 7, 'Pt', 'Pt - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 1, 'Ru', 'Ru - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 2, 'Ru', 'Ru - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 3, 'Ru', 'Ru - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 4, 'Ru', 'Ru - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 5, 'Ru', 'Ru - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 6, 'Ru', 'Ru - CGV', now(), now(), 'Aleksi'), 
-('global_dashboard_cgv', 7, 'Ru', 'Ru - CGV', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_internal_management', 1, 'En', 'En - Gestion Interne', now(), now(), 'Aleksi'),
-('global_dashboard_internal_management', 2, 'En', 'En - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'En', 'En - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 4, 'En', 'En - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'En', 'En - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 6, 'En', 'En - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 7, 'En', 'En - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 1, 'Fr', 'Fr - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 2, 'Fr', 'Fr - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'Fr', 'Fr - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 4, 'Fr', 'Fr - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'Fr', 'Fr - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 6, 'Fr', 'Fr - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 7, 'Fr', 'Fr - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 1, 'Es', 'Es - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 2, 'Es', 'Es - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'Es', 'Es - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 4, 'Es', 'Es - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'Es', 'Es - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 6, 'Es', 'Es - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 7, 'Es', 'Es - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 1, 'It', 'It - Gestion Interne', now(), now(), 'Aleksi'),
-('global_dashboard_internal_management', 2, 'It', 'It - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'It', 'It - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 4, 'It', 'It - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'It', 'It - Gestion Interne', now(), now(), 'Aleksi'),
-('global_dashboard_internal_management', 6, 'It', 'It - Gestion Interne', now(), now(), 'Aleksi'),
-('global_dashboard_internal_management', 7, 'It', 'It - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 1, 'De', 'De - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 2, 'De', 'De - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'De', 'De - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 4, 'De', 'De - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'De', 'De - Gestion Interne', now(), now(), 'Aleksi'),
-('global_dashboard_internal_management', 6, 'De', 'De - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 7, 'De', 'De - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 1, 'Zh', 'Zh - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 2, 'Zh', 'Zh - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'Zh', 'Zh - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 4, 'Zh', 'Zh - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'Zh', 'Zh - Gestion Interne', now(), now(), 'Aleksi'),
-('global_dashboard_internal_management', 6, 'Zh', 'Zh - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 7, 'Zh', 'Zh - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 1, 'Ja', 'Ja - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 2, 'Ja', 'Ja - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'Ja', 'Ja - Gestion Interne', now(), now(), 'Aleksi'),
-('global_dashboard_internal_management', 4, 'Ja', 'Ja - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'Ja', 'Ja - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 6, 'Ja', 'Ja - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 7, 'Ja', 'Ja - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 1, 'Pt', 'Pt - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 2, 'Pt', 'Pt - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'Pt', 'Pt - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 4, 'Pt', 'Pt - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'Pt', 'Pt - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 6, 'Pt', 'Pt - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 7, 'Pt', 'Pt - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 1, 'Ru', 'Ru - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 2, 'Ru', 'Ru - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 3, 'Ru', 'Ru - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 4, 'Ru', 'Ru - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 5, 'Ru', 'Ru - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 6, 'Ru', 'Ru - Gestion Interne', now(), now(), 'Aleksi'), 
-('global_dashboard_internal_management', 7, 'Ru', 'Ru - Gestion Interne', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_dashboard_footer_email_commercial', 1, 'En', 'En - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
-('global_dashboard_footer_email_commercial', 2, 'En', 'En - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 3, 'En', 'En - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 4, 'En', 'En - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 5, 'En', 'En - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 6, 'En', 'En - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 7, 'En', 'En - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 1, 'Fr', 'Fr - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 2, 'Fr', 'Fr - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 3, 'Fr', 'Fr - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 4, 'Fr', 'Fr - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 5, 'Fr', 'Fr - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 6, 'Fr', 'Fr - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 7, 'Fr', 'Fr - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 1, 'Es', 'Es - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 2, 'Es', 'Es - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 3, 'Es', 'Es - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 4, 'Es', 'Es - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 5, 'Es', 'Es - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 6, 'Es', 'Es - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 7, 'Es', 'Es - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 1, 'It', 'It - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
-('global_dashboard_footer_email_commercial', 2, 'It', 'It - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 3, 'It', 'It - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 4, 'It', 'It - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 5, 'It', 'It - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
-('global_dashboard_footer_email_commercial', 6, 'It', 'It - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
-('global_dashboard_footer_email_commercial', 7, 'It', 'It - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 1, 'De', 'De - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 2, 'De', 'De - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 3, 'De', 'De - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 4, 'De', 'De - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 5, 'De', 'De - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
-('global_dashboard_footer_email_commercial', 6, 'De', 'De - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 7, 'De', 'De - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 1, 'Zh', 'Zh - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 2, 'Zh', 'Zh - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 3, 'Zh', 'Zh - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 4, 'Zh', 'Zh - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 5, 'Zh', 'Zh - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
-('global_dashboard_footer_email_commercial', 6, 'Zh', 'Zh - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 7, 'Zh', 'Zh - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 1, 'Ja', 'Ja - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 2, 'Ja', 'Ja - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 3, 'Ja', 'Ja - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
-('global_dashboard_footer_email_commercial', 4, 'Ja', 'Ja - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 5, 'Ja', 'Ja - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 6, 'Ja', 'Ja - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 7, 'Ja', 'Ja - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 1, 'Pt', 'Pt - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 2, 'Pt', 'Pt - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 3, 'Pt', 'Pt - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 4, 'Pt', 'Pt - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 5, 'Pt', 'Pt - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 6, 'Pt', 'Pt - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
-('global_dashboard_footer_email_commercial', 7, 'Pt', 'Pt - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+
+
+delete from InternationalizationLabels where `key`='global_contact_us';
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'En', 'CONTACT US','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'Fr', 'CONTACTEZ-NOUS','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'Es', ' CONTACTO','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'It', 'CONTATTI','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'De', 'KONTAKT','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'Zh', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'Ja', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'Ru', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 1, 'Pt', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'En', 'CONTACT US','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'Fr', 'CONTACTEZ-NOUS','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'Es', ' CONTACTO','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'It', 'CONTATTI','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'De', 'KONTAKT','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'Zh', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'Ja', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'Ru', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 2, 'Pt', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'En', 'CONTACT US','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'Fr', 'CONTACTEZ-NOUS','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'Es', ' CONTACTO','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'It', 'CONTATTI','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'De', 'KONTAKT','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'Zh', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'Ja', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'Ru', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 3, 'Pt', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'En', 'CONTACT US','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'Fr', 'CONTACTEZ-NOUS','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'Es', ' CONTACTO','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'It', 'CONTATTI','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'De', 'KONTAKT','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'Zh', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'Ja', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'Ru', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 4, 'Pt', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'En', 'CONTACT US','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'Fr', 'CONTACTEZ-NOUS','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'Es', ' CONTACTO','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'It', 'CONTATTI','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'De', 'KONTAKT','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'Zh', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'Ja', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'Ru', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 5, 'Pt', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'En', 'CONTACT US','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'Fr', 'CONTACTEZ-NOUS','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'Es', ' CONTACTO','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'It', 'CONTATTI','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'De', 'KONTAKT','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'Zh', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'Ja', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'Ru', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 6, 'Pt', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'En', 'CONTACT US','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'Fr', 'CONTACTEZ-NOUS','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'Es', ' CONTACTO','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'It', 'CONTATTI','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'De', 'KONTAKT','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'Zh', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'Ja', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'Ru', '','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_contact_us', 7, 'Pt', '','',now(),now());
+
+
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'En', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'Fr', 'Votre <strong> chargé(e) de compte </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'Es', 'Su <strong> asesor/a comercial </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'It', 'Il tuo <strong> account manager: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'De', 'Ihr <strong> Accountmanager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'Zh', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'Ja', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'Ru', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 1, 'Pt', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'En', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'Fr', 'Votre <strong> chargé(e) de compte </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'Es', 'Su <strong> asesor/a comercial </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'It', 'Il tuo <strong> account manager: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'De', 'Ihr <strong> Accountmanager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'Zh', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'Ja', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'Ru', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 2, 'Pt', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'En', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'Fr', 'Votre <strong> chargé(e) de compte </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'Es', 'Su <strong> asesor/a comercial </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'It', 'Il tuo <strong> account manager: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'De', 'Ihr <strong> Accountmanager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'Zh', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'Ja', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'Ru', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 3, 'Pt', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'En', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'Fr', 'Votre <strong> chargé(e) de compte </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'Es', 'Su <strong> asesor/a comercial </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'It', 'Il tuo <strong> account manager: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'De', 'Ihr <strong> Accountmanager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'Zh', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'Ja', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'Ru', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 4, 'Pt', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 5, 'En', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 5, 'Fr', 'Votre <strong> chargé(e) de compte </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 5, 'Es', 'Su <strong> asesor/a comercial </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 5, 'It', 'Il tuo <strong> account manager: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 5, 'De', 'Ihr <strong> Accountmanager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'En', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'Fr', 'Votre <strong> chargé(e) de compte </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'Es', 'Su <strong> asesor/a comercial </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'It', 'Il tuo <strong> account manager: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'De', 'Ihr <strong> Accountmanager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'Zh', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'Ja', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'Ru', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 6, 'Pt', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'En', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'Fr', 'Votre <strong> chargé(e) de compte </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'Es', 'Su <strong> asesor/a comercial </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'It', 'Il tuo <strong> account manager: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'De', 'Ihr <strong> Accountmanager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'Zh', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'Ja', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'Ru', 'Your <strong> Account Manager </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_commercial_contact', 7, 'Pt', 'Your <strong> Account Manager </strong>:','',now(),now());
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 1, 'En', 'Your <strong> technical </strong> contact:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 1, 'Fr', 'Votre contact <strong> technique </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 1, 'Es', 'Su asesor <strong> técnico: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 1, 'It', 'Il tuo referente <strong> web content </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 1, 'De', 'Ihr <strong> technischer </strong> Kontakt:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 2, 'En', 'Your <strong> technical </strong> contact:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 2, 'Fr', 'Votre contact <strong> technique </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 2, 'Es', 'Su asesor <strong> técnico: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 2, 'It', 'Il tuo referente <strong> web content </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 2, 'De', 'Ihr <strong> technischer </strong> Kontakt:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 3, 'En', 'Your <strong> technical </strong> contact:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 3, 'Fr', 'Votre contact <strong> technique </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 3, 'Es', 'Su asesor <strong> técnico: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 3, 'It', 'Il tuo referente <strong> web content </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 3, 'De', 'Ihr <strong> technischer </strong> Kontakt:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 4, 'En', 'Your <strong> technical </strong> contact:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 4, 'Fr', 'Votre contact <strong> technique </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 4, 'Es', 'Su asesor <strong> técnico: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 4, 'It', 'Il tuo referente <strong> web content </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 4, 'De', 'Ihr <strong> technischer </strong> Kontakt:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 5, 'En', 'Your <strong> technical </strong> contact:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 5, 'Fr', 'Votre contact <strong> technique </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 5, 'Es', 'Su asesor <strong> técnico: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 5, 'It', 'Il tuo referente <strong> web content </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 5, 'De', 'Ihr <strong> technischer </strong> Kontakt:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 6, 'En', 'Your <strong> technical </strong> contact:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 6, 'Fr', 'Votre contact <strong> technique </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 6, 'Es', 'Su asesor <strong> técnico: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 6, 'It', 'Il tuo referente <strong> web content </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 6, 'De', 'Ihr <strong> technischer </strong> Kontakt:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 7, 'En', 'Your <strong> technical </strong> contact:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 7, 'Fr', 'Votre contact <strong> technique </strong> :','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 7, 'Es', 'Su asesor <strong> técnico: </strong>','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 7, 'It', 'Il tuo referente <strong> web content </strong>:','',now(),now());
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value,authorId,creationDate,lastModDate) VALUES('global_technical_contact', 7, 'De', 'Ihr <strong> technischer </strong> Kontakt:','',now(),now());
+
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+VALUES('global_dashboard_internal_management', 1, 'En', 'Gestion Interne', now(), now(), 'Aleksi'),
+('global_dashboard_internal_management', 2, 'En', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'En', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 4, 'En', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'En', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 6, 'En', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 7, 'En', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 1, 'Fr', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 2, 'Fr', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'Fr', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 4, 'Fr', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'Fr', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 6, 'Fr', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 7, 'Fr', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 1, 'Es', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 2, 'Es', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'Es', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 4, 'Es', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'Es', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 6, 'Es', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 7, 'Es', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 1, 'It', 'Gestion Interne', now(), now(), 'Aleksi'),
+('global_dashboard_internal_management', 2, 'It', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'It', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 4, 'It', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'It', 'Gestion Interne', now(), now(), 'Aleksi'),
+('global_dashboard_internal_management', 6, 'It', 'Gestion Interne', now(), now(), 'Aleksi'),
+('global_dashboard_internal_management', 7, 'It', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 1, 'De', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 2, 'De', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'De', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 4, 'De', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'De', 'Gestion Interne', now(), now(), 'Aleksi'),
+('global_dashboard_internal_management', 6, 'De', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 7, 'De', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 1, 'Zh', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 2, 'Zh', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'Zh', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 4, 'Zh', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'Zh', 'Gestion Interne', now(), now(), 'Aleksi'),
+('global_dashboard_internal_management', 6, 'Zh', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 7, 'Zh', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 1, 'Ja', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 2, 'Ja', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'Ja', 'Gestion Interne', now(), now(), 'Aleksi'),
+('global_dashboard_internal_management', 4, 'Ja', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'Ja', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 6, 'Ja', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 7, 'Ja', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 1, 'Pt', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 2, 'Pt', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'Pt', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 4, 'Pt', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'Pt', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 6, 'Pt', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 7, 'Pt', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 1, 'Ru', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 2, 'Ru', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 3, 'Ru', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 4, 'Ru', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 5, 'Ru', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 6, 'Ru', 'Gestion Interne', now(), now(), 'Aleksi'), 
+('global_dashboard_internal_management', 7, 'Ru', 'Gestion Interne', now(), now(), 'Aleksi');
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+VALUES('global_dashboard_footer_email_commercial', 1, 'En', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
+('global_dashboard_footer_email_commercial', 2, 'En', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 3, 'En', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 4, 'En', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 5, 'En', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 6, 'En', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 7, 'En', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 1, 'Fr', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 2, 'Fr', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 3, 'Fr', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 4, 'Fr', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 5, 'Fr', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 6, 'Fr', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 7, 'Fr', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 1, 'Es', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 2, 'Es', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 3, 'Es', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 4, 'Es', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 5, 'Es', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 6, 'Es', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 7, 'Es', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 1, 'It', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
+('global_dashboard_footer_email_commercial', 2, 'It', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 3, 'It', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 4, 'It', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 5, 'It', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
+('global_dashboard_footer_email_commercial', 6, 'It', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
+('global_dashboard_footer_email_commercial', 7, 'It', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 1, 'De', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 2, 'De', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 3, 'De', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 4, 'De', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 5, 'De', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
+('global_dashboard_footer_email_commercial', 6, 'De', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 7, 'De', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 1, 'Zh', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 2, 'Zh', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 3, 'Zh', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 4, 'Zh', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 5, 'Zh', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
+('global_dashboard_footer_email_commercial', 6, 'Zh', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 7, 'Zh', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 1, 'Ja', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 2, 'Ja', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 3, 'Ja', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'),
+('global_dashboard_footer_email_commercial', 4, 'Ja', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 5, 'Ja', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 6, 'Ja', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 7, 'Ja', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 1, 'Pt', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 2, 'Pt', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 3, 'Pt', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 4, 'Pt', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 5, 'Pt', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 6, 'Pt', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
+('global_dashboard_footer_email_commercial', 7, 'Pt', 'support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
 ('global_dashboard_footer_email_commercial', 1, 'Ru', 'Ru - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
 ('global_dashboard_footer_email_commercial', 2, 'Ru', 'Ru - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
 ('global_dashboard_footer_email_commercial', 3, 'Ru', 'Ru - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
@@ -3389,8 +2186,8 @@ VALUES('global_dashboard_footer_email_commercial', 1, 'En', 'En - support-distri
 ('global_dashboard_footer_email_commercial', 5, 'Ru', 'Ru - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
 ('global_dashboard_footer_email_commercial', 6, 'Ru', 'Ru - support-distributor@virtual-expo.com', now(), now(), 'Aleksi'), 
 ('global_dashboard_footer_email_commercial', 7, 'Ru', 'Ru - support-distributor@virtual-expo.com', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
-VALUES('global_notification_lead_request_title', 1, 'En', 'En - Vous avez reçu une nouvelle demande', now(), now(), 'Aleksi'),
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+VALUES('global_notification_lead_request_title', 1, 'En', 'Vous avez reçu une nouvelle demande', now(), now(), 'Aleksi'),
 ('global_notification_lead_request_title', 2, 'En', 'En - Vous avez reçu une nouvelle demande', now(), now(), 'Aleksi'), 
 ('global_notification_lead_request_title', 3, 'En', 'En - Vous avez reçu une nouvelle demande', now(), now(), 'Aleksi'), 
 ('global_notification_lead_request_title', 4, 'En', 'En - Vous avez reçu une nouvelle demande', now(), now(), 'Aleksi'), 
@@ -3453,7 +2250,7 @@ VALUES('global_notification_lead_request_title', 1, 'En', 'En - Vous avez reçu 
 ('global_notification_lead_request_title', 5, 'Ru', 'Ru - Vous avez reçu une nouvelle demande', now(), now(), 'Aleksi'), 
 ('global_notification_lead_request_title', 6, 'Ru', 'Ru - Vous avez reçu une nouvelle demande', now(), now(), 'Aleksi'), 
 ('global_notification_lead_request_title', 7, 'Ru', 'Ru - Vous avez reçu une nouvelle demande', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_lead_rfq_title', 1, 'En', 'En - Vous avez reçu un  nouveau RFQ', now(), now(), 'Aleksi'),
 ('global_notification_lead_rfq_title', 2, 'En', 'En - Vous avez reçu un  nouveau RFQ', now(), now(), 'Aleksi'), 
 ('global_notification_lead_rfq_title', 3, 'En', 'En - Vous avez reçu un  nouveau RFQ', now(), now(), 'Aleksi'), 
@@ -3517,7 +2314,7 @@ VALUES('global_notification_lead_rfq_title', 1, 'En', 'En - Vous avez reçu un  
 ('global_notification_lead_rfq_title', 5, 'Ru', 'Ru - Vous avez reçu un  nouveau RFQ', now(), now(), 'Aleksi'), 
 ('global_notification_lead_rfq_title', 6, 'Ru', 'Ru - Vous avez reçu un  nouveau RFQ', now(), now(), 'Aleksi'), 
 ('global_notification_lead_rfq_title', 7, 'Ru', 'Ru - Vous avez reçu un  nouveau RFQ', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_message_request_title', 1, 'En', 'En - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'),
 ('global_notification_message_request_title', 2, 'En', 'En - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'), 
 ('global_notification_message_request_title', 3, 'En', 'En - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'), 
@@ -3581,7 +2378,7 @@ VALUES('global_notification_message_request_title', 1, 'En', 'En - Vous avez re�
 ('global_notification_message_request_title', 5, 'Ru', 'Ru - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'), 
 ('global_notification_message_request_title', 6, 'Ru', 'Ru - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'), 
 ('global_notification_message_request_title', 7, 'Ru', 'Ru - Vous avez reçu un nouveau message', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_message_rfq_title', 1, 'En', 'En - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'),
 ('global_notification_message_rfq_title', 2, 'En', 'En - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'), 
 ('global_notification_message_rfq_title', 3, 'En', 'En - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'), 
@@ -3645,7 +2442,7 @@ VALUES('global_notification_message_rfq_title', 1, 'En', 'En - Vous avez reçu u
 ('global_notification_message_rfq_title', 5, 'Ru', 'Ru - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'), 
 ('global_notification_message_rfq_title', 6, 'Ru', 'Ru - Vous avez reçu un nouveau message', now(), now(), 'Aleksi'), 
 ('global_notification_message_rfq_title', 7, 'Ru', 'Ru - Vous avez reçu un nouveau message', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_quote_request_title', 1, 'En', 'En - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'),
 ('global_notification_quote_request_title', 2, 'En', 'En - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'), 
 ('global_notification_quote_request_title', 3, 'En', 'En - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'), 
@@ -3709,7 +2506,7 @@ VALUES('global_notification_quote_request_title', 1, 'En', 'En - Vous avez reçu
 ('global_notification_quote_request_title', 5, 'Ru', 'Ru - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'), 
 ('global_notification_quote_request_title', 6, 'Ru', 'Ru - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'), 
 ('global_notification_quote_request_title', 7, 'Ru', 'Ru - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_quote_rfq_title', 1, 'En', 'En - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'),
 ('global_notification_quote_rfq_title', 2, 'En', 'En - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'), 
 ('global_notification_quote_rfq_title', 3, 'En', 'En - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'), 
@@ -3773,7 +2570,7 @@ VALUES('global_notification_quote_rfq_title', 1, 'En', 'En - Vous avez reçu un 
 ('global_notification_quote_rfq_title', 5, 'Ru', 'Ru - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'), 
 ('global_notification_quote_rfq_title', 6, 'Ru', 'Ru - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi'), 
 ('global_notification_quote_rfq_title', 7, 'Ru', 'Ru - Vous avez reçu un nouveau devis', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_days_ago', 1, 'En', 'En - Il y a {0} jours', now(), now(), 'Aleksi'),
 ('global_notification_days_ago', 2, 'En', 'En - Il y a {0} jours', now(), now(), 'Aleksi'), 
 ('global_notification_days_ago', 3, 'En', 'En - Il y a {0} jours', now(), now(), 'Aleksi'), 
@@ -3837,7 +2634,7 @@ VALUES('global_notification_days_ago', 1, 'En', 'En - Il y a {0} jours', now(), 
 ('global_notification_days_ago', 5, 'Ru', 'Ru - Il y a {0} jours', now(), now(), 'Aleksi'), 
 ('global_notification_days_ago', 6, 'Ru', 'Ru - Il y a {0} jours', now(), now(), 'Aleksi'), 
 ('global_notification_days_ago', 7, 'Ru', 'Ru - Il y a {0} jours', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_reply_buyer', 1, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'),
 ('global_notification_reply_buyer', 2, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_reply_buyer', 3, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
@@ -3901,7 +2698,7 @@ VALUES('global_notification_reply_buyer', 1, 'En', 'En - Répondre à l''acheteu
 ('global_notification_reply_buyer', 5, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_reply_buyer', 6, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_reply_buyer', 7, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_day', 2, 'En', 'En - il y a 1 jour', now(), now(), 'Aleksi'), 
 ('global_notification_day', 3, 'En', 'En - il y a 1 jour', now(), now(), 'Aleksi'), 
 ('global_notification_day', 4, 'En', 'En - il y a 1 jour', now(), now(), 'Aleksi'), 
@@ -3964,7 +2761,7 @@ VALUES('global_notification_day', 2, 'En', 'En - il y a 1 jour', now(), now(), '
 ('global_notification_day', 5, 'Ru', 'Ru - il y a 1 jour', now(), now(), 'Aleksi'), 
 ('global_notification_day', 6, 'Ru', 'Ru - il y a 1 jour', now(), now(), 'Aleksi'), 
 ('global_notification_day', 7, 'Ru', 'Ru - il y a 1 jour', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_day_less', 2, 'En', 'En - il y a moins de 24 heures', now(), now(), 'Aleksi'), 
 ('global_notification_day_less', 3, 'En', 'En - il y a moins de 24 heures', now(), now(), 'Aleksi'), 
 ('global_notification_day_less', 4, 'En', 'En - il y a moins de 24 heures', now(), now(), 'Aleksi'), 
@@ -4027,7 +2824,7 @@ VALUES('global_notification_day_less', 2, 'En', 'En - il y a moins de 24 heures'
 ('global_notification_day_less', 5, 'Ru', 'Ru - il y a moins de 24 heures', now(), now(), 'Aleksi'), 
 ('global_notification_day_less', 6, 'Ru', 'Ru - il y a moins de 24 heures', now(), now(), 'Aleksi'), 
 ('global_notification_day_less', 7, 'Ru', 'Ru - il y a moins de 24 heures', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_lead_request_url_label', 1, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'),
 ('global_notification_lead_request_url_label', 2, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_lead_request_url_label', 3, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
@@ -4091,7 +2888,7 @@ VALUES('global_notification_lead_request_url_label', 1, 'En', 'En - Répondre à
 ('global_notification_lead_request_url_label', 5, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_lead_request_url_label', 6, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_lead_request_url_label', 7, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_lead_rfq_url_label', 1, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'),
 ('global_notification_lead_rfq_url_label', 2, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_lead_rfq_url_label', 3, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
@@ -4155,7 +2952,7 @@ VALUES('global_notification_lead_rfq_url_label', 1, 'En', 'En - Répondre à l''
 ('global_notification_lead_rfq_url_label', 5, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_lead_rfq_url_label', 6, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_lead_rfq_url_label', 7, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_message_request_url_label', 1, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'),
 ('global_notification_message_request_url_label', 2, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_message_request_url_label', 3, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
@@ -4219,7 +3016,7 @@ VALUES('global_notification_message_request_url_label', 1, 'En', 'En - Répondre
 ('global_notification_message_request_url_label', 5, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_message_request_url_label', 6, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_message_request_url_label', 7, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_message_rfq_url_label', 1, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'),
 ('global_notification_message_rfq_url_label', 2, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_message_rfq_url_label', 3, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
@@ -4283,7 +3080,7 @@ VALUES('global_notification_message_rfq_url_label', 1, 'En', 'En - Répondre à 
 ('global_notification_message_rfq_url_label', 5, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_message_rfq_url_label', 6, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_message_rfq_url_label', 7, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_quote_request_url_label', 1, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'),
 ('global_notification_quote_request_url_label', 2, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_quote_request_url_label', 3, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
@@ -4347,7 +3144,7 @@ VALUES('global_notification_quote_request_url_label', 1, 'En', 'En - Répondre �
 ('global_notification_quote_request_url_label', 5, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_quote_request_url_label', 6, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_quote_request_url_label', 7, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_quote_rfq_url_label', 1, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'),
 ('global_notification_quote_rfq_url_label', 2, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_quote_rfq_url_label', 3, 'En', 'En - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
@@ -4411,7 +3208,7 @@ VALUES('global_notification_quote_rfq_url_label', 1, 'En', 'En - Répondre à l'
 ('global_notification_quote_rfq_url_label', 5, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_quote_rfq_url_label', 6, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi'), 
 ('global_notification_quote_rfq_url_label', 7, 'Ru', 'Ru - Répondre à l''acheteur', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_notification_any_notification', 1, 'En', 'En - Aucune notification', now(), now(), 'Aleksi'),
 ('global_notification_any_notification', 2, 'En', 'En - Aucune notification', now(), now(), 'Aleksi'), 
 ('global_notification_any_notification', 3, 'En', 'En - Aucune notification', now(), now(), 'Aleksi'), 
@@ -4475,7 +3272,7 @@ VALUES('global_notification_any_notification', 1, 'En', 'En - Aucune notificatio
 ('global_notification_any_notification', 5, 'Ru', 'Ru - Aucune notification', now(), now(), 'Aleksi'), 
 ('global_notification_any_notification', 6, 'Ru', 'Ru - Aucune notification', now(), now(), 'Aleksi'), 
 ('global_notification_any_notification', 7, 'Ru', 'Ru - Aucune notification', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_url_faq_distributor_default', 1, 'En', 'https://virtual-expo.force.com/Distributor/s/', now(), now(), 'Aleksi'),
 ('global_url_faq_distributor_default', 2, 'En', 'https://virtual-expo.force.com/Distributor/s/', now(), now(), 'Aleksi'), 
 ('global_url_faq_distributor_default', 3, 'En', 'https://virtual-expo.force.com/Distributor/s/', now(), now(), 'Aleksi'), 
@@ -4539,7 +3336,7 @@ VALUES('global_url_faq_distributor_default', 1, 'En', 'https://virtual-expo.forc
 ('global_url_faq_distributor_default', 5, 'Ru', 'https://virtual-expo.force.com/Distributor/s/', now(), now(), 'Aleksi'), 
 ('global_url_faq_distributor_default', 6, 'Ru', 'https://virtual-expo.force.com/Distributor/s/', now(), now(), 'Aleksi'), 
 ('global_url_faq_distributor_default', 7, 'Ru', 'https://virtual-expo.force.com/Distributor/s/', now(), now(), 'Aleksi');
-INSERT INTO common.InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
+INSERT INTO InternationalizationLabels (`key`, siteId, langKey, value, creationDate, lastModDate, authorId) 
 VALUES('global_access_denied', 1, 'En', 'En - Accès non autorisé', now(), now(), 'Aleksi'),
 ('global_access_denied', 2, 'En', 'En - Accès non autorisé', now(), now(), 'Aleksi'), 
 ('global_access_denied', 3, 'En', 'En - Accès non autorisé', now(), now(), 'Aleksi'), 
