@@ -12,6 +12,8 @@
 
 
     <ui:define name="center">
+        <p:messages id="messages" globalOnly="true" showDetail="true" skipDetailIfEqualsSummary="true" closable="true"
+                    styleClass="m-5" ><p:autoUpdate/></p:messages>
         <p:outputPanel styleClass="card m-5">
             <p:outputPanel styleClass="text-center p-3">
                 <p:button  value="#{msg['modsi.sc.bo.index.form.button.article.add']}" href="articleForm.xhtml"/>
