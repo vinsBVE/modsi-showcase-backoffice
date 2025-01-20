@@ -45,10 +45,10 @@ public class ModsiShowcaseBackofficeConfiguration {
     @Profile ("inmemoryauthentication")
     public UserDetailsService userDetailsService() {
         List<Organization> organizations = Arrays.asList(
-                new Organization(Site.DI, 46l, OrganizationType.CUSTOMER, ""),
-                new Organization(Site.ME, 67419l, OrganizationType.CUSTOMER, ""),
-                new Organization(Site.VE, 5l, OrganizationType.COM_AGENCY, ""),
-                new Organization(Site.VE, 3796190l, OrganizationType.DISTRIBUTOR, ""));
+                new Organization(Site.DI, 46l, OrganizationType.CUSTOMER, "", ""),
+                new Organization(Site.ME, 67419l, OrganizationType.CUSTOMER, "", ""),
+                new Organization(Site.VE, 5l, OrganizationType.COM_AGENCY, "", ""),
+                new Organization(Site.VE, 3796190l, OrganizationType.DISTRIBUTOR, "", ""));
 
         VeUserDetails customer = VeUser.veUserBuilder().username("customer").password(passwordEncoder().encode("customer"))
                 .locale(Locale.ENGLISH).organizations(organizations).build();
@@ -57,7 +57,7 @@ public class ModsiShowcaseBackofficeConfiguration {
                 .roles("internal").build();
 
         List<Organization> organizationsCA = Arrays.asList(
-                new Organization(Site.VE, 5l, OrganizationType.COM_AGENCY, "")
+                new Organization(Site.VE, 5l, OrganizationType.COM_AGENCY, "", "")
         );
         VeUserDetails comagency = VeUser.veUserBuilder().username("comagency").password(passwordEncoder().encode("comagency"))
                 .locale(Locale.ENGLISH).organizations(organizationsCA).build();
