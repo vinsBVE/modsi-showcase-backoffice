@@ -3,6 +3,7 @@ package com.ve.modsi.showcase.backoffice.controller;
 import com.ve.modsi.showcase.backoffice.dto.ArticleModel;
 import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
 import com.ve.modsi.showcase.rest.client.api.model.ArticleSave;
+import com.ve.sb.starter.layout.bo.constant.BackofficeConstants;
 import jakarta.annotation.PostConstruct;
 import jakarta.faces.context.FacesContext;
 import jakarta.faces.context.Flash;
@@ -53,9 +54,9 @@ public class ArticleController extends CommonController implements Serializable 
      * Construction dynamique du fil d'ariane en fonction s'il s'agit d'un ajout d'article ou bien d'une mise en joute
      */
     public void setBreadcrumb() {
-        FacesContext.getCurrentInstance().getExternalContext().getRequestMap().put("value", StringUtils.defaultIfBlank(
+        FacesContext.getCurrentInstance().getExternalContext().getRequestMap().put(BackofficeConstants.BREADCRUMB_VALUE, StringUtils.defaultIfBlank(
                 this.articleModel.getArticleRead().getTitle(), "modsi.sc.bo.breadcrumb.article.add"));
-        FacesContext.getCurrentInstance().getExternalContext().getRequestMap().put("outcome", "currentPage");
+        FacesContext.getCurrentInstance().getExternalContext().getRequestMap().put(BackofficeConstants.BREADCRUMB_OUTCOME, BackofficeConstants.BREADCRUMB_CURRENT_PAGE);
     }
 
     /**
