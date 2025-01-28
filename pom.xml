@@ -6,12 +6,12 @@
     <parent>
         <groupId>com.ve.sb.parent</groupId>
         <artifactId>ve-web-pom-sb-parent</artifactId>
-        <version>2.12.0-feature-modsi-83379-m1-csbo-SNAPSHOT</version>
+        <version>2.12.0-feature-modsi-83379-m1-SNAPSHOT</version>
     </parent>
 
     <groupId>com.ve.modsi.showcase</groupId>
     <artifactId>modsi-showcase-backoffice</artifactId>
-    <version>1.0.0-feature-modsi-83379-m1-csbo-SNAPSHOT</version>
+    <version>1.0.0-feature-modsi-83379-m1-SNAPSHOT</version>
     <packaging>jar</packaging>
     <name>modsi-showcase-backoffice</name>
 
@@ -19,7 +19,7 @@
         <dependency>
             <groupId>com.ve.starter</groupId>
             <artifactId>bo-layout-default-starter</artifactId>
-            <version>1.0.0-feature-modsi-83379-m1-csbo-SNAPSHOT</version>
+            <version>1.0.0-feature-modsi-83379-m1-SNAPSHOT</version>
         </dependency>
 
         <dependency>
