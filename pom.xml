@@ -11,7 +11,7 @@
 
     <groupId>com.ve.modsi.showcase</groupId>
     <artifactId>modsi-showcase-backoffice</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.0</version>
     <packaging>jar</packaging>
     <name>modsi-showcase-backoffice</name>
 
@@ -31,5 +31,9 @@
 
     </dependencies>
 
+
+  <scm>
+    <tag>modsi-showcase-backoffice-1.0.0</tag>
+  </scm>
 </project>
 
