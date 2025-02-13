@@ -1,0 +1,146 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+                xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+                xmlns:p="http://primefaces.org/ui"
+                xmlns:h="http://xmlns.jcp.org/jsf/html"
+                template="/template.xhtml"
+                xmlns:c="http://xmlns.jcp.org/jsp/jstl/core"
+                xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+    <ui:param name="pageTitle" value="#{msg['modsi.sc.bo.index.page.title']}"/>
+
+
+    <ui:define name="center">
+        <p:messages id="messages" globalOnly="true" showDetail="true" skipDetailIfEqualsSummary="true" closable="true"
+                    styleClass="m-5" ><p:autoUpdate/></p:messages>
+        <p:outputPanel styleClass="card m-5">
+            <h:outputText value="#{indexController.sessiondata}" />
+
+
+            <p:outputPanel styleClass="text-center p-3">
+                <p:button  value="#{msg['modsi.sc.bo.index.form.button.article.add']}" href="articleForm.xhtml"/>
+            </p:outputPanel>
+            <p:outputPanel id="filters" styleClass="flex flex-wrap gap-3 mb-5 align-items-center ui-fluid">
+                <p:spacer styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
+                <p:outputPanel styleClass="ui-input-icon-left col-9 ms:col-3 lg:col-4 xl:col-2">
+                    <p:outputPanel styleClass="ui-input-icon-left">
+                        <i class="fa fa-search"/>
+                        <p:inputText placeholder="#{msg['global_input_search_placeholder']}" value="#{indexController.indexModel.filter.searchTerms}" disabled="#{indexController.indexModel.filter eq null}">
+                            <p:ajax event="change" partialSubmit="true" update="articles"/>
+                        </p:inputText>
+                    </p:outputPanel>
+                </p:outputPanel>
+
+                <p:outputLabel for="filter_from_date" value="#{msg['modsi.sc.bo.index.form.filter.start.date']}" styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
+                <p:outputPanel styleClass="ui-input-icon-left col-9 ms:col-3 lg:col-4 xl:col-3">
+                    <p:datePicker id="filter_from_date"
+                                  showIcon="true"
+                                  pattern="yyyy-MM-dd"
+                                  disabled="#{indexController.indexModel.filter eq null}"
+                                  value="#{indexController.indexModel.filter.startDate}">
+                        <p:ajax event="change" partialSubmit="true" update="articles" />
+                    </p:datePicker>
+                </p:outputPanel>
+
+                <p:outputLabel for="filter_to_date" value="#{msg['modsi.sc.bo.index.form.filter.end.date']}" styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
+                <p:outputPanel styleClass="col-9 ms:col-3 lg:col-4 xl:col-3">
+                    <p:datePicker id="filter_to_date"
+                                  showIcon="true"
+                                  pattern="yyyy-MM-dd"
+                                  disabled="#{indexController.indexModel.filter eq null}"
+                                  value="#{indexController.indexModel.filter.endDate}" >
+                        <p:ajax event="change" partialSubmit="true" update="articles"/>
+                    </p:datePicker>
+                </p:outputPanel>
+
+                <p:outputLabel for="category" value="#{msg['modsi.sc.bo.index.form.filter.category']}" styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
+                <p:outputPanel styleClass="col-9 ms:col-3 lg:col-4 xl:col-2">
+                    <p:selectOneMenu id="category" value="#{indexController.indexModel.filter.categoryId}">
+                        <f:selectItem itemLabel="#{msg['global_input_selection_placeholder']}" itemValue="#{null}" />
+                        <f:selectItems var="category" value="#{indexController.indexModel.categories}" itemLabel="#{category.label}" itemValue="#{category.id}"/>
+                        <p:ajax event="change" partialSubmit="true" update="articles sub_category_list" listener="#{indexController.loadSubCategories}"/>
+                    </p:selectOneMenu>
+                </p:outputPanel>
+
+                <p:outputLabel for="sub_category_list" value="#{msg['modsi.sc.bo.index.form.filter.subcategory']}" styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
+                <p:outputPanel styleClass="col-9 ms:col-3 lg:col-4 xl:col-3">
+                    <p:selectOneMenu id="sub_category_list" value="#{indexController.indexModel.filter.subCategoryId}">
+                        <f:selectItem itemLabel="#{msg['global_input_selection_placeholder']}" itemValue="#{null}" />
+                        <f:selectItems var="subCategory" value="#{indexController.indexModel.subCategories}" itemLabel="#{subCategory.label}" itemValue="#{subCategory.id}"/>
+                        <p:ajax event="change" partialSubmit="true" update="articles"/>
+                    </p:selectOneMenu>
+                </p:outputPanel>
+
+                <p:spacer styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
+                <p:outputPanel styleClass="col-9 ms:col-3 lg:col-3 xl:col-3">
+                    <p:selectOneMenu value="#{indexController.indexModel.filter.active}" disabled="#{indexController.indexModel.filter eq null}">
+                        <f:selectItem itemLabel="#{msg['modsi.sc.bo.index.form.filter.active.placeholder']}" itemValue="#{null}"/>
+                        <f:selectItem itemLabel="#{msg['global_label_yes']}" itemValue="true"/>
+                        <f:selectItem itemLabel="#{msg['global_label_no']}" itemValue="false"/>
+                        <p:ajax event="change" partialSubmit="true" update="articles"/>
+                    </p:selectOneMenu>
+                </p:outputPanel>
+            </p:outputPanel>
+        </p:outputPanel>
+
+        <h:form id="articles_form" prependId="false" styleClass="p-3">
+            <p:dataGrid var="article" id="articles"
+                        value="#{indexController.indexModel.articles}"
+                        paginator="true" paginatorPosition="bottom"
+                        columns="4" layout="grid" rows="12"
+                        paginatorTemplate="{CurrentPageReport} {FirstPageLink} {PreviousPageLink} {PageLinks} {NextPageLink} {LastPageLink} {RowsPerPageDropdown}"
+                        emptyMessage="Pas d'articles trouvés suite à votre sélection">
+                <p:panelGrid columns="1" styleClass="text-center" id="articles_pg">
+                    <p:outputPanel>
+                        <p:outputPanel layout="inline">
+                            <p:spacer height="20" width="10" />
+                            <p:commandButton icon="fa fa-pencil" actionListener="#{indexController.redirect(article.id)}" partialSubmit="true"
+                                             styleClass="ui-badge ui-button-success ui-button-flat ve-hover-action" />
+                            <p:commandButton icon="fa fa-trash" partialSubmit="true"
+                                             actionListener="#{indexController.loadSelectedArticle(article)}"
+                                             update=":delete_article_form" oncomplete="PF('delete_article_dialog').show()"
+                                             styleClass="ui-badge ui-button-danger ui-button-flat ve-hover-action"/>
+                        </p:outputPanel>
+                        <p:badge severity="#{article.active ?'success':'danger'}" value="#{article.active?'&#x2713;':'X'}">
+                            <p:graphicImage url="#{article.imageUrl}" width="50%" height="50%"/>
+                        </p:badge>
+                        <p:outputLabel value="#{article.title}"  />
+                    </p:outputPanel>
+                </p:panelGrid>
+            </p:dataGrid>
+        </h:form>
+
+
+        <p:dialog id="delete_article" widgetVar="delete_article_dialog" showEffect="fade" closable="true" responsive="true" modal="true" width="">
+            <f:facet name="header" >
+                <h:outputText value="#{msg['modsi.sc.bo.index.form.dialog.delete.header']}"/>
+            </f:facet>
+            <h:form id="delete_article_form" prependId="false">
+                <p:outputPanel id="delete_article_pg" styleClass="text-center">
+                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.index.form.dialog.delete.label']}" id="delete_article_pg_label" >
+                        <f:param value="#{indexController.indexModel.selectedArticle.id}" />
+                        <f:param value="#{indexController.indexModel.selectedArticle.title}" />
+                    </h:outputFormat>
+
+                    <p:spacer styleClass="h-3rem" width="100%" />
+
+                    <p:commandButton value="#{msg['global_button_cancel']}"
+                                     onclick="PF('delete_article_dialog').hide()"
+                                     styleClass="ui-button-danger mr-2 mb-2" />
+
+                    <p:spacer styleClass="w-2" />
+
+                    <p:commandButton value="#{msg['global_button_confirm']}"
+                                     actionListener="#{indexController.deleteArticle()}"
+                                     oncomplete="PF('delete_article_dialog').hide()"
+                                     process="delete_article"
+                                     update="articles"
+                                     partialSubmit="true"
+                                     styleClass="ui-button-success mr-2 mb-2"/>
+                </p:outputPanel>
+            </h:form>
+        </p:dialog>
+
+    </ui:define>
+</ui:composition>
