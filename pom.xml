@@ -19,14 +19,14 @@
         <dependency>
             <groupId>com.ve.starter</groupId>
             <artifactId>bo-layout-default-starter</artifactId>
-            <version>1.1.0-feature-modsi-89707-m1-SNAPSHOT</version>
+            <version>1.1.0</version>
         </dependency>
 
         <dependency>
             <groupId>com.ve.modsi.showcase</groupId>
             <artifactId>modsi-showcase-rest</artifactId>
             <classifier>client-api</classifier>
-            <version>1.0.0</version>
+            <version>1.1.0-feature-modsi-89707-m1-SNAPSHOT</version>
         </dependency>
 
     </dependencies>
