@@ -4,7 +4,6 @@ import com.ve.sb.starter.common.context.enumeration.Site;
 import com.ve.sb.starter.common.enumeration.OrganizationType;
 import com.ve.sb.starter.security.authorization.AuthBackofficeAuthorizationManager;
 import com.ve.sb.starter.security.dto.Organization;
-import com.ve.sb.starter.security.helper.UserContextHelper;
 import com.ve.sb.starter.security.userdetails.VeInMemoryUserDetailsManager;
 import com.ve.sb.starter.security.userdetails.VeUser;
 import com.ve.sb.starter.security.userdetails.VeUserDetails;
@@ -35,9 +34,9 @@ public class ModsiShowcaseBackofficeConfiguration {
      * @return {@link Customizer}
      */
     @Bean
-    public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations(UserContextHelper userContextHelper) {
+    public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations() {
         return (authorize) -> authorize
-                .requestMatchers("/*.xhtml").access(new AuthBackofficeAuthorizationManager(userContextHelper));
+                .requestMatchers("/*.xhtml").access(new AuthBackofficeAuthorizationManager());
 
     }
 
