@@ -4,21 +4,23 @@ import com.ve.sb.starter.common.context.enumeration.Site;
 import com.ve.sb.starter.common.enumeration.OrganizationType;
 import com.ve.sb.starter.security.authorization.AuthBackofficeAuthorizationManager;
 import com.ve.sb.starter.security.dto.Organization;
-import com.ve.sb.starter.security.userdetails.VeInMemoryUserDetailsManager;
-import com.ve.sb.starter.security.userdetails.VeUser;
-import com.ve.sb.starter.security.userdetails.VeUserDetails;
+import com.ve.sb.starter.security.userdetail.VeInMemoryUserDetailsManager;
+import com.ve.sb.starter.security.userdetail.VeUser;
+import com.ve.sb.starter.security.userdetail.VeUserDetails;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Profile;
+import org.springframework.security.authorization.AuthorizationManager;
 import org.springframework.security.config.Customizer;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configurers.AuthorizeHttpRequestsConfigurer;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.crypto.factory.PasswordEncoderFactories;
 import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.security.web.access.intercept.RequestAuthorizationContext;
 
 /**
  * Gestion des accès aux différents path de l'application
@@ -36,8 +38,13 @@ public class ModsiShowcaseBackofficeConfiguration {
     @Bean
     public Customizer<AuthorizeHttpRequestsConfigurer<HttpSecurity>.AuthorizationManagerRequestMatcherRegistry> authorizations() {
         return (authorize) -> authorize
-                .requestMatchers("/*.xhtml").access(new AuthBackofficeAuthorizationManager());
+                .requestMatchers("/*.xhtml").access(this.authBackofficeAuthorizationManager());
 
+    }
+
+    @Bean
+    public AuthorizationManager<RequestAuthorizationContext> authBackofficeAuthorizationManager() {
+        return new AuthBackofficeAuthorizationManager();
     }
 
     @Bean
