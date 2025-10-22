@@ -115,14 +115,13 @@
                                          rendered="#{articleController.articleModel.articleRead.id ne null}"
                                          oncomplete="PF('delete_article_dialog').show()"
                                          icon="fa fa-trash"
-                                         styleClass="ui-button-danger mr-2 mb-2" />
+                                         styleClass="ui-button-danger mr-8" />
 
-                        <p:spacer styleClass="w-2" />
                         <p:commandButton  value="#{articleController.articleModel.articleRead.id ne null?msg['global_button_save']:msg['global_button_add']}"
                                           actionListener="#{articleController.save}"
                                           update="article_form:article"
                                           icon="fa fa-save"
-                                          styleClass="ui-button-success mr-2 mb-2" />
+                                          styleClass="ui-button-success" />
                     </p:outputPanel>
                 </p:outputPanel>
             </p:outputPanel>
@@ -134,24 +133,20 @@
             </f:facet>
             <h:form id="delete_article_form" prependId="false">
                 <p:outputPanel id="delete_article_pg" styleClass="text-center">
-                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.article.form.dialog.delete.content']}" id="delete_article_pg_label" >
+                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.article.form.dialog.delete.content']}" id="delete_article_pg_label" styleClass="h-3rem w-full f-left">
                         <f:param value="#{articleController.articleModel.articleRead.id}" />
                     </h:outputFormat>
 
-                    <p:spacer styleClass="h-3rem" width="100%" />
-
                     <p:commandButton value="#{msg['global_button_cancel']}"
                                      onclick="PF('delete_article_dialog').hide()"
-                                     styleClass="ui-button-danger mr-2 mb-2" />
-
-                    <p:spacer styleClass="w-2" />
+                                     styleClass="ui-button-danger mr-8" />
 
                     <p:commandButton value="#{msg['global_button_confirm']}"
                                      actionListener="#{articleController.deleteArticle(articleController.articleModel.articleRead.id)}"
                                      oncomplete="PF('delete_article_dialog').hide()"
                                      process="delete_article"
                                      partialSubmit="true"
-                                     styleClass="ui-button-success mr-2 mb-2"/>
+                                     styleClass="ui-button-success"/>
                 </p:outputPanel>
             </h:form>
         </p:dialog>

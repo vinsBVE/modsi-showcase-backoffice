@@ -22,7 +22,7 @@
                 <p:button  value="#{msg['modsi.sc.bo.index.form.button.article.add']}" href="articleForm.xhtml"/>
             </p:outputPanel>
             <p:outputPanel id="filters" styleClass="flex flex-wrap gap-3 mb-5 align-items-center ui-fluid">
-                <p:spacer styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
+                <p:outputPanel styleClass="col-2 ms:col-1 lg:col-1 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="ui-input-icon-left col-9 ms:col-3 lg:col-4 xl:col-2">
                     <p:outputPanel styleClass="ui-input-icon-left">
                         <i class="fa fa-search"/>
@@ -72,7 +72,7 @@
                     </p:selectOneMenu>
                 </p:outputPanel>
 
-                <p:spacer styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
+                <p:outputPanel styleClass="col-2 ms:col-1 lg:col-2 xl:col-1 text-right"/>
                 <p:outputPanel styleClass="col-9 ms:col-3 lg:col-3 xl:col-3">
                     <p:selectOneMenu value="#{indexController.indexModel.filter.active}" disabled="#{indexController.indexModel.filter eq null}">
                         <f:selectItem itemLabel="#{msg['modsi.sc.bo.index.form.filter.active.placeholder']}" itemValue="#{null}"/>
@@ -93,8 +93,8 @@
                         emptyMessage="Pas d'articles trouvés suite à votre sélection">
                 <p:panelGrid columns="1" styleClass="text-center" id="articles_pg">
                     <p:outputPanel>
-                        <p:outputPanel layout="inline">
-                            <p:spacer height="20" width="10" />
+                        <p:outputPanel >
+                            <p:outputPanel styleClass="h-2rem w-1rem f-left" />
                             <p:commandButton icon="fa fa-pencil" actionListener="#{indexController.redirect(article.id)}" partialSubmit="true"
                                              styleClass="ui-badge ui-button-success ui-button-flat ve-hover-action" />
                             <p:commandButton icon="fa fa-trash" partialSubmit="true"
@@ -118,18 +118,14 @@
             </f:facet>
             <h:form id="delete_article_form" prependId="false">
                 <p:outputPanel id="delete_article_pg" styleClass="text-center">
-                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.index.form.dialog.delete.label']}" id="delete_article_pg_label" >
+                    <h:outputFormat escape="false" value="#{msg['modsi.sc.bo.index.form.dialog.delete.label']}" id="delete_article_pg_label" styleClass="h-3rem w-full f-left">
                         <f:param value="#{indexController.indexModel.selectedArticle.id}" />
                         <f:param value="#{indexController.indexModel.selectedArticle.title}" />
                     </h:outputFormat>
 
-                    <p:spacer styleClass="h-3rem" width="100%" />
-
                     <p:commandButton value="#{msg['global_button_cancel']}"
                                      onclick="PF('delete_article_dialog').hide()"
-                                     styleClass="ui-button-danger mr-2 mb-2" />
-
-                    <p:spacer styleClass="w-2" />
+                                     styleClass="ui-button-danger mr-8" />
 
                     <p:commandButton value="#{msg['global_button_confirm']}"
                                      actionListener="#{indexController.deleteArticle()}"
@@ -137,7 +133,7 @@
                                      process="delete_article"
                                      update="articles"
                                      partialSubmit="true"
-                                     styleClass="ui-button-success mr-2 mb-2"/>
+                                     styleClass="ui-button-success"/>
                 </p:outputPanel>
             </h:form>
         </p:dialog>
