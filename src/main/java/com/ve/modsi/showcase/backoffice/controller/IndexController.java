@@ -2,9 +2,8 @@ package com.ve.modsi.showcase.backoffice.controller;
 
 import com.ve.modsi.showcase.backoffice.dto.FilterDto;
 import com.ve.modsi.showcase.backoffice.dto.IndexModel;
-import com.ve.modsi.showcase.backoffice.dto.LazyArticleReadDataModel;
-import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
-import com.ve.modsi.showcase.rest.client.api.model.ArticleSave;
+import com.ve.modsi.showcase.backoffice.dto.LazyArticleDataModel;
+import com.ve.modsi.showcase.rest.client.api.model.Article;
 import com.ve.sb.starter.web.util.VeServletUtils;
 import jakarta.annotation.PostConstruct;
 import jakarta.faces.component.UIInput;
@@ -52,8 +51,8 @@ public class IndexController extends CommonController implements Serializable {
         // Initialisation du model
         this.indexModel = new IndexModel();
         this.indexModel.setFilter(filterDto);
-        this.indexModel.setArticles(new LazyArticleReadDataModel(filterDto));
-        this.indexModel.setCategories(this.getServiceLocator().getCategoryControllerApi().internalCategoriesGet(null, null));
+        this.indexModel.setArticles(new LazyArticleDataModel(filterDto));
+        this.indexModel.setCategories(this.getServiceLocator().getCategoryControllerApi().internalCategoriesGet(null, null, null, 0, null, Integer.MAX_VALUE, null, null).getContent());
 
     }
 
@@ -65,7 +64,7 @@ public class IndexController extends CommonController implements Serializable {
             this.indexModel.getSubCategories().clear();
         } else {
             this.indexModel.setSubCategories(
-                    this.getServiceLocator().getSubCategoryControllerApi().internalSubcategoriesCategoryCategoryidGet(
+                    this.getServiceLocator().getSubCategoryControllerApi().internalCategoriesCategoryidCategoriesGet(
                             this.indexModel.getFilter().getCategoryId(), null, 0, null, Integer.MAX_VALUE, new ArrayList<>()).getContent());
         }
         this.indexModel.getFilter().setSubCategoryId(null);
@@ -77,7 +76,7 @@ public class IndexController extends CommonController implements Serializable {
      *
      * @param selectedArticle
      */
-    public void loadSelectedArticle(ArticleRead selectedArticle) {
+    public void loadSelectedArticle(Article selectedArticle) {
         this.indexModel.setSelectedArticle(selectedArticle);
     }
 
@@ -102,14 +101,14 @@ public class IndexController extends CommonController implements Serializable {
     /**
      * Mise à jour d'un article par l'intermédiaire des checkboxes.
      *
-     * @param articleRead
+     * @param article
      */
-    public void updateArticle(ArticleRead articleRead) {
+    public void updateArticle(Article article) {
         try {
-            this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(this.getArticleSave(articleRead), articleRead.getId(), null, null);
-            this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article n°" + articleRead.getId() + " a été mis à jour avec succès.");
+            this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(article, article.getId(), null, null);
+            this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article n°" + article.getId() + " a été mis à jour avec succès.");
         } catch (Exception e) {
-            this.getServiceLocator().getJsfHelper().addInfoMessage("Erreur", "Une erreur est survenue lors de la mise à jour de l'article n°" + articleRead.getId() + ".");
+            this.getServiceLocator().getJsfHelper().addInfoMessage("Erreur", "Une erreur est survenue lors de la mise à jour de l'article n°" + article.getId() + ".");
 
         }
     }
@@ -121,34 +120,14 @@ public class IndexController extends CommonController implements Serializable {
      */
     public void updateArticles(AjaxBehaviorEvent event) {
         final Boolean value = (Boolean) ((UIInput) event.getComponent()).getValue();
-        for (ArticleRead articleRead : this.indexModel.getArticles().getArticleReads()) {
-            ArticleSave articleSave = this.getArticleSave(articleRead);
-            articleSave.setActive(value);
+        for (Article article : this.indexModel.getArticles().getArticles()) {
+            article.setActive(value);
             try {
-                this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(articleSave, articleRead.getId(), null, null);
+                this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(article, article.getId(), null, null);
             } catch (Exception e) {
-                this.getServiceLocator().getJsfHelper().addErrorMessage("Erreur", "Une erreur est survenue lors de la mise à jour de l'article n°" + articleRead.getId() + ".");
+                this.getServiceLocator().getJsfHelper().addErrorMessage("Erreur", "Une erreur est survenue lors de la mise à jour de l'article n°" + article.getId() + ".");
             }
         }
-    }
-
-    /**
-     * Mapping vers l'objet à sauvegarder.
-     *
-     * @param articleRead
-     *
-     * @return {@link ArticleSave}
-     */
-    private ArticleSave getArticleSave(ArticleRead articleRead) {
-        ArticleSave articleSave = new ArticleSave();
-        articleSave.setActive(articleRead.getActive());
-        articleSave.setCreatedBy(articleRead.getCreatedBy());
-        articleSave.setImageUrl(articleRead.getImageUrl());
-        articleSave.setSubCategoryId(articleRead.getSubCategoryId());
-        articleSave.setSubTitle(articleRead.getSubTitle());
-        articleSave.setTitle(articleRead.getTitle());
-        articleSave.setDescription(articleRead.getDescription());
-        return articleSave;
     }
 
     public IndexModel getIndexModel() {

@@ -1,8 +1,7 @@
 package com.ve.modsi.showcase.backoffice.controller;
 
 import com.ve.modsi.showcase.backoffice.dto.ArticleModel;
-import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
-import com.ve.modsi.showcase.rest.client.api.model.ArticleSave;
+import com.ve.modsi.showcase.rest.client.api.model.Article;
 import com.ve.sb.starter.layout.bo.constant.BackofficeConstants;
 import jakarta.annotation.PostConstruct;
 import jakarta.faces.context.FacesContext;
@@ -41,13 +40,13 @@ public class ArticleController extends CommonController implements Serializable 
         String articleId = (String) this.getServiceLocator().getJsfHelper().getRequestParameter("articleId");
         String subCategoryId = (String) this.getServiceLocator().getJsfHelper().getRequestParameter("subCategoryId");
         // Récupération de l'article associé
-        ArticleRead articleRead = StringUtils.isNotBlank(articleId)
-                                  ? this.getServiceLocator().getArticleControllerApi().internalArticlesIdGet(Long.valueOf(articleId), null, null) : new ArticleRead();
+        Article article = StringUtils.isNotBlank(articleId)
+                          ? this.getServiceLocator().getArticleControllerApi().internalArticlesIdGet(Long.valueOf(articleId), null, null) : new Article();
 
         // Initialisation du model
-        this.articleModel = new ArticleModel(articleRead);
-        this.articleModel.setCategoriesAndTransform(this.getServiceLocator().getCategoryControllerApi().internalCategoriesGet(null, null));
-        this.articleModel.setSubCategorySelection(articleRead.getSubCategoryId() == null ? NumberUtils.createLong(subCategoryId) : articleRead.getSubCategoryId());
+        this.articleModel = new ArticleModel(article);
+        this.articleModel.setCategories(this.getServiceLocator().getCategoryService().getSelectItemCategories());
+        this.articleModel.setSubCategorySelection(article.getSubCategoryId() == null ? NumberUtils.createLong(subCategoryId) : article.getSubCategoryId());
     }
 
     /**
@@ -55,7 +54,7 @@ public class ArticleController extends CommonController implements Serializable 
      */
     public void setBreadcrumb() {
         FacesContext.getCurrentInstance().getExternalContext().getRequestMap().put(BackofficeConstants.BREADCRUMB_VALUE, StringUtils.defaultIfBlank(
-                this.articleModel.getArticleRead().getTitle(), "modsi.sc.bo.breadcrumb.article.add"));
+                this.articleModel.getArticle().getTitle(), "modsi.sc.bo.breadcrumb.article.add"));
         FacesContext.getCurrentInstance().getExternalContext().getRequestMap().put(BackofficeConstants.BREADCRUMB_OUTCOME, BackofficeConstants.BREADCRUMB_CURRENT_PAGE);
     }
 
@@ -63,22 +62,15 @@ public class ArticleController extends CommonController implements Serializable 
      * Sauvegarde de l'article.
      */
     public void save() {
-        ArticleSave articleSave = new ArticleSave();
-        articleSave.setActive(this.articleModel.getArticleRead().getActive());
-        articleSave.setImageUrl(this.articleModel.getArticleRead().getImageUrl());
-        articleSave.setSubCategoryId(this.articleModel.getSubCategorySelection());
-        articleSave.setSubTitle(this.articleModel.getArticleRead().getSubTitle());
-        articleSave.setTitle(this.articleModel.getArticleRead().getTitle());
-        articleSave.setDescription(this.articleModel.getArticleRead().getDescription());
-        articleSave.setCreatedBy(this.articleModel.getArticleRead().getCreatedBy());
-        if (this.articleModel.getArticleRead().getId() == null) {
-            articleSave.setCreatedBy("BO");
-            this.getServiceLocator().getArticleControllerApi().internalArticlesPost(articleSave, null, null);
-            this.articleModel.setArticleRead(new ArticleRead());
+        if (this.articleModel.getArticle().getId() == null) {
+            this.articleModel.getArticle().setCreatedBy("BO");
+            this.articleModel.getArticle().setSubCategoryId(this.articleModel.getSubCategorySelection());
+            this.getServiceLocator().getArticleControllerApi().internalArticlesPost(this.articleModel.getArticle(), null, null);
+            this.articleModel.setArticle(new Article());
             this.articleModel.setSubCategorySelection(null);
             this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article a été créé avec succès");
         } else {
-            this.articleModel.setArticleRead(this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(articleSave, this.articleModel.getArticleRead().getId(), null, null));
+            this.articleModel.setArticle(this.getServiceLocator().getArticleControllerApi().internalArticlesIdPut(this.articleModel.getArticle(), this.articleModel.getArticle().getId(), null, null));
             this.getServiceLocator().getJsfHelper().addInfoMessage("Succès", "L'article a été modifié avec succès");
         }
 
