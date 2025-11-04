@@ -1,8 +1,8 @@
 package com.ve.modsi.showcase.backoffice.dto;
 
 import com.ve.modsi.showcase.backoffice.service.ServiceLocator;
-import com.ve.modsi.showcase.rest.client.api.model.ArticleRead;
-import com.ve.modsi.showcase.rest.client.api.model.PageArticleRead;
+import com.ve.modsi.showcase.rest.client.api.model.Article;
+import com.ve.modsi.showcase.rest.client.api.model.PageArticle;
 import com.ve.sb.starter.web.constant.WebConstants;
 import com.ve.sb.starter.web.enumeration.Order;
 import jakarta.faces.context.FacesContext;
@@ -19,13 +19,13 @@ import org.springframework.web.jsf.FacesContextUtils;
  *
  * @author alexis.guiberteau
  */
-public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
+public class LazyArticleDataModel extends LazyDataModel<Article> {
 
     private static final long serialVersionUID = -985960016575844282L;
 
     private FilterDto filter;
 
-    private List<ArticleRead> articleReads;
+    private List<Article> articles;
 
     private boolean allArticlesActive;
 
@@ -33,7 +33,7 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
     public int count(Map<String, FilterMeta> filterBy) {
         int count = 0;
         if (this.filter != null) {
-            count = this.getServiceLocator().getArticleControllerApi().internalArticlesListGet(this.filter.getActive(),
+            count = this.getServiceLocator().getArticleControllerApi().internalArticlesGet(this.filter.getActive(),
                     this.filter.getCategoryId(), this.filter.getEndDate(), null, 0, this.filter.getSearchTerms(), null, 1,
                     new ArrayList<>(), this.filter.getStartDate(), this.filter.getSubCategoryId()).getTotalElements().intValue();
         }
@@ -51,25 +51,25 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
      * @return {@link List}
      */
     @Override
-    public List<ArticleRead> load(int first, int pageSize, Map<String, SortMeta> sortBy, Map<String, FilterMeta> filterBy) {
-        this.articleReads = new ArrayList<>();
+    public List<Article> load(int first, int pageSize, Map<String, SortMeta> sortBy, Map<String, FilterMeta> filterBy) {
+        this.articles = new ArrayList<>();
         if (this.filter != null) {
             final List<String> orders = sortBy.entrySet().stream().map(sort -> sort.getKey() + "," + Order.fromSortOrder(sort.getValue().getOrder())).toList();
-            PageArticleRead pageArticleRead = this.getServiceLocator().getArticleControllerApi().internalArticlesListGet(this.filter.getActive(),
+            PageArticle pageArticle = this.getServiceLocator().getArticleControllerApi().internalArticlesGet(this.filter.getActive(),
                     this.filter.getCategoryId(), this.filter.getEndDate(), null, first / pageSize, this.filter.getSearchTerms(), null, pageSize,
                     orders, this.filter.getStartDate(), this.filter.getSubCategoryId());
-            this.articleReads = pageArticleRead.getContent();
+            this.articles = pageArticle.getContent();
 
         }
-        this.allArticlesActive = this.articleReads.stream().allMatch(article -> article.isActive());
-        return this.articleReads;
+        this.allArticlesActive = this.articles.stream().allMatch(article -> article.isActive());
+        return this.articles;
     }
 
     @Override
-    public ArticleRead getRowData(String rowKey) {
-        for (ArticleRead articleRead : this.articleReads) {
-            if (articleRead.getId().equals(NumberUtils.createLong(rowKey))) {
-                return articleRead;
+    public Article getRowData(String rowKey) {
+        for (Article article : this.articles) {
+            if (article.getId().equals(NumberUtils.createLong(rowKey))) {
+                return article;
             }
         }
 
@@ -77,11 +77,11 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
     }
 
     @Override
-    public String getRowKey(ArticleRead articleRead) {
-        return String.valueOf(articleRead.getId());
+    public String getRowKey(Article article) {
+        return String.valueOf(article.getId());
     }
 
-    public LazyArticleReadDataModel(FilterDto filterDto) {
+    public LazyArticleDataModel(FilterDto filterDto) {
         this.filter = filterDto;
     }
 
@@ -98,8 +98,8 @@ public class LazyArticleReadDataModel extends LazyDataModel<ArticleRead> {
      *
      * @return la propriété articleReads
      */
-    public List<ArticleRead> getArticleReads() {
-        return this.articleReads;
+    public List<Article> getArticles() {
+        return this.articles;
     }
 
     /**
