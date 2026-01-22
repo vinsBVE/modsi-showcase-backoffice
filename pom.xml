@@ -11,7 +11,7 @@
 
     <groupId>com.ve.modsi.showcase</groupId>
     <artifactId>modsi-showcase-backoffice</artifactId>
-    <version>1.3.0-feature-sso-93889-SNAPSHOT</version>
+    <version>1.4.0-feature-sso-93889-SNAPSHOT</version>
     <packaging>jar</packaging>
     <name>modsi-showcase-backoffice</name>
 
